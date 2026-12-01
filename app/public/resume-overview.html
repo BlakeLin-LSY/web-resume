@@ -25,12 +25,10 @@ section[id],article[id],details[id]{scroll-margin-top:var(--header-offset,100px)
 [lang="en"]{letter-spacing:-.012em;font-feature-settings:"cv02","cv03","cv04","cv11"}
 [lang="en"] h1,[lang="en"] h2,[lang="en"] h3{letter-spacing:-.035em;line-height:1.2}
 [lang="en"] .resume-lead{letter-spacing:-.015em;line-height:1.56}
-[lang="en"] .resume-triad-text,[lang="en"] .resume-pov-desc,[lang="en"] .resume-contract-desc{text-wrap:pretty;hyphens:manual;line-height:1.55}
 
 [lang="zh-TW"]{letter-spacing:.022em;line-height:1.72;font-feature-settings:"palt"}
 [lang="zh-TW"] h1,[lang="zh-TW"] h2,[lang="zh-TW"] h3{letter-spacing:.015em;line-height:1.36;text-wrap:balance}
 [lang="zh-TW"] .resume-lead{letter-spacing:.02em;line-height:1.75}
-[lang="zh-TW"] .resume-triad-text,[lang="zh-TW"] .resume-pov-desc,[lang="zh-TW"] .resume-contract-desc{line-height:1.68;letter-spacing:.018em;text-align:left;text-justify:inter-ideograph}
 
 html.resume-enhanced[data-reading-language=en] [data-resume-locale="zh-TW"],html.resume-enhanced[data-reading-language="zh-TW"] [data-resume-locale=en]{display:none!important}
 [data-js-control]{display:none}
@@ -334,59 +332,22 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 }
 
 /* --- Reader Lens Controller & Perspective Projections --- */
-.resume-lens-selector{display:inline-flex;align-items:center;background:var(--resume-tint);border:1px solid var(--resume-border);border-radius:6px;padding:2px;gap:2px}
-.resume-lens-selector button{border:none;background:transparent;color:var(--resume-muted);font-size:.73rem;font-weight:600;padding:4px 8px;border-radius:4px;cursor:pointer;transition:all .15s;white-space:nowrap}
-.resume-lens-selector button:hover{color:var(--resume-text)}
-.resume-lens-selector button[aria-pressed="true"]{background:var(--resume-panel);color:var(--resume-accent);box-shadow:0 1px 3px rgba(0,0,0,0.08);font-weight:700}
 
 /* Perspective Spotlight Card (Multi-Dimensional Lens) */
-.resume-pov-stack{margin:0 0 20px;display:flex;flex-direction:column;gap:12px}
-.resume-pov-badge{display:none}
-.resume-pov-card{padding:16px 18px;border-radius:10px;background:var(--resume-panel);border:1px solid var(--resume-border);box-shadow:0 2px 8px rgba(0,0,0,0.03);animation:resumeFadeIn .2s ease-in-out}
 @keyframes resumeFadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
-.resume-pov-card-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--resume-border)}
-.resume-pov-pill{font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px}
-.resume-pov-role-title{font-size:.83rem;font-weight:700;color:var(--resume-text)}
-.resume-pov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.resume-pov-col{display:flex;flex-direction:column;gap:5px;background:var(--resume-tint);padding:10px 12px;border-radius:6px;border:1px solid var(--resume-border);min-width:0}
-.resume-pov-section-label{font-size:.67rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
-.resume-pov-desc{font-size:.82rem;line-height:1.5;color:var(--resume-text);margin:0;font-weight:500;overflow-wrap:break-word}
-.resume-pov-text{font-size:.84rem;line-height:1.55;color:var(--resume-text);margin:0}
 
 /* Differentiated Role Color Identities */
-.resume-pov-card[data-pov="staff"]{border-left:4px solid var(--resume-accent)}
-.resume-pov-card[data-pov="staff"] .resume-pov-pill{background:var(--resume-accent);color:var(--resume-action-text)}
-.resume-pov-card[data-pov="staff"] .resume-pov-section-label{color:var(--resume-accent)}
 
-.resume-pov-card[data-pov="em"]{border-left:4px solid #3b7c6b}
-.resume-pov-card[data-pov="em"] .resume-pov-pill{background:#3b7c6b;color:#fff}
-.resume-pov-card[data-pov="em"] .resume-pov-section-label{color:#3b7c6b}
 
-.resume-pov-card[data-pov="recruiter"]{border-left:4px solid #b87b33}
-.resume-pov-card[data-pov="recruiter"] .resume-pov-pill{background:#b87b33;color:#fff}
-.resume-pov-card[data-pov="recruiter"] .resume-pov-section-label{color:#b87b33}
 
 /* Dark Theme Role Contrast Boosts */
-:root[data-reading-theme=dark] .resume-pov-card[data-pov="recruiter"] .resume-pov-section-label{color:#f0ad5e}
-:root[data-reading-theme=dark] .resume-pov-card[data-pov="em"] .resume-pov-section-label{color:#6fc7af}
 :root[data-reading-theme=dark] .resume-ab-a{background:linear-gradient(135deg,rgba(210,101,91,0.12) 0%,var(--resume-panel) 100%)}
 :root[data-reading-theme=dark] .resume-ab-b{background:linear-gradient(135deg,rgba(79,172,116,0.12) 0%,var(--resume-panel) 100%)}
 
 /* Active Lens Optical Coupling & Spotlight */
-html[data-resume-lens="all"] .resume-pov-badge,
-html:not([data-resume-lens]) .resume-pov-badge,
-html[data-resume-lens="staff"] .resume-pov-badge[data-pov="staff"],
-html[data-resume-lens="em"] .resume-pov-badge[data-pov="em"],
-html[data-resume-lens="recruiter"] .resume-pov-badge[data-pov="recruiter"]{display:block}
 
-html[data-resume-lens="staff"] .resume-triad-item:nth-child(2){border-color:var(--resume-accent);box-shadow:0 0 0 1px var(--resume-accent)}
-html[data-resume-lens="staff"] .resume-stage-box{outline:2px solid var(--resume-accent);border-radius:10px}
-html[data-resume-lens="staff"] .resume-duel-drawer{border-color:var(--resume-accent);box-shadow:0 0 10px rgba(40,92,77,0.12)}
 
-html[data-resume-lens="em"] .resume-block-badge{background:#3b7c6b!important;color:#fff!important;box-shadow:0 0 8px rgba(59,124,107,0.25)}
 
-html[data-resume-lens="recruiter"] .resume-ab-ribbon{border-color:#b87b33!important;box-shadow:0 0 10px rgba(184,123,51,0.18)}
-html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;font-weight:700}
 
 /* --- Scope and limits card --- */
 .resume-intent-contract-card{margin:0 0 20px;border:1px solid var(--resume-border);border-radius:8px;background:var(--resume-panel);overflow:hidden;transition:border-color .2s}
@@ -445,12 +406,10 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 .resume-ab-b .resume-ab-badge{background:rgba(79,172,116,0.18);color:var(--resume-accent);border:1px solid rgba(79,172,116,0.4)}
 .resume-ab-text{color:var(--resume-text);font-weight:600;font-size:.82rem;line-height:1.42;overflow-wrap:break-word}
 .resume-ab-sep{display:flex;align-items:center;justify-content:center;color:var(--resume-accent);font-weight:800;font-size:1.15rem;user-select:none;opacity:.85}
-.resume-pov-icon{margin-right:4px;font-size:.78rem;display:inline-block;vertical-align:-1px}
 
 @media(max-width:860px){
   .resume-ab-ribbon{grid-template-columns:1fr;gap:8px;padding:10px}
   .resume-ab-sep{transform:rotate(90deg);padding:2px 0}
-  .resume-pov-grid{grid-template-columns:1fr;gap:8px}
 }
 
 
@@ -478,19 +437,19 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <span class="resume-rail-kicker">WHAT I BRING</span>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">GPU waiting on data</span>
+          <span class="resume-rail-num">3 h → 20 min</span>
           <span class="resume-rail-title">I find the real bottleneck</span>
-          <p class="resume-rail-desc">A slow PhysicsNeMo training run looked like a GPU problem. The GPU was waiting on the data loader; I traced it there, set the direction for the rewrite and checked the result (DynaSafe).</p>
+          <p class="resume-rail-desc">One PhysicsNeMo training epoch took 3 hours and looked like a GPU problem. The GPU was waiting on the data loader; I traced it there and directed the rewrite, and an epoch dropped to 18–20 minutes (DynaSafe).</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">12 pairs</span>
           <span class="resume-rail-title">Computer vision that reached the factory</span>
-          <p class="resume-rail-desc">I contributed C++/Python 3D measurement to a team that took a 12-stereo-pair line from MVP to factory-ready testing (MetGauge).</p>
+          <p class="resume-rail-desc">I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge).</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">69.5%</span>
-          <span class="resume-rail-title">I direct AI agents and accept their output</span>
-          <p class="resume-rail-desc">At DynaSafe a Claude agent rewrote the loader; I set the scope and direction and checked the result. Side project: my CLI windowphase cut input tokens by 69.5% in a 28-run trial.</p>
+          <span class="resume-rail-num">148 / 148</span>
+          <span class="resume-rail-title">I direct AI agents and own the result</span>
+          <p class="resume-rail-desc">In my Agent Ticket Kanban, an agent's work is DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. At DynaSafe, a Claude agent wrote the loader change I directed.</p>
         </div>
       </div>
     </div>
@@ -511,19 +470,19 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <span class="resume-rail-kicker">我能帶來的</span>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">GPU 閒置</span>
+          <span class="resume-rail-num">3 小時 → 20 分鐘</span>
           <span class="resume-rail-title">找出真正的瓶頸</span>
-          <p class="resume-rail-desc">PhysicsNeMo 訓練慢，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段，決定改寫方向並驗收結果（DynaSafe）。</p>
+          <p class="resume-rail-desc">PhysicsNeMo 訓練一個 epoch 要 3 小時，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段並主導改寫，一個 epoch 降到 18–20 分鐘（DynaSafe）。</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">12 組</span>
           <span class="resume-rail-title">走進工廠的電腦視覺</span>
-          <p class="resume-rail-desc">我參與 C++/Python 3D 量測，團隊把 12 組立體相機產線從 MVP 推進到工廠測試（MetGauge）。</p>
+          <p class="resume-rail-desc">我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">69.5%</span>
-          <span class="resume-rail-title">我指揮 AI agent，並驗收產出</span>
-          <p class="resume-rail-desc">在 DynaSafe，Claude agent 改寫載入器，範圍、方向與驗收由我負責。個人專案：我的 CLI 工具 windowphase 在 28 次實測中減少 69.5% 輸入 token。</p>
+          <span class="resume-rail-num">148 / 148</span>
+          <span class="resume-rail-title">我指揮 AI agent，結果由我把關</span>
+          <p class="resume-rail-desc">在我的 Agent Ticket Kanban 裡，agent 的工作必須通過獨立檢查並經我核准才算 DONE；148 條安全規則任何一條被關掉，測試都會變紅。在 DynaSafe，Claude agent 依我的方向改寫載入器。</p>
         </div>
       </div>
     </div>
@@ -601,25 +560,19 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <h2>Cases from my jobs</h2>
         <p class="resume-section-intro">A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.</p>
       </div>
-      <div class="resume-lens-wrap"><div class="resume-lens-selector" role="group" aria-label="Perspective Lens">
-    <button type="button" data-resume-lens="all" aria-pressed="true" title="Universal (All)">All</button>
-    <button type="button" data-resume-lens="staff" aria-pressed="false" title="Staff Architect: Focus: root-cause diagnosis, system boundaries, and invariants">Architect</button>
-    <button type="button" data-resume-lens="em" aria-pressed="false" title="Engineering Manager: Focus: delivery, review of agent-written code, and automated checks">Eng Lead</button>
-    <button type="button" data-resume-lens="recruiter" aria-pressed="false" title="CTO / Technical Founder: Focus: physics background, production computer vision, and AI-agent engineering">CTO</button>
-  </div></div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-proof-id="dynasafe">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">DynaSafe Corp. · Senior AI Engineer · Jan 2026 – Apr 2026</span>
-          <span class="resume-block-badge">GPU idle time traced to the loader</span>
+          <span class="resume-block-badge">Epoch: 3 h to 18–20 min</span>
         </div>
         <h3 class="resume-block-title">Training data-path diagnosis</h3>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
       <span class="resume-ab-badge">PROBLEM</span>
-      <span class="resume-ab-text">GPU idle time during CFD surrogate training</span>
+      <span class="resume-ab-text">A 3-hour training epoch with the GPU mostly idle</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-link">
@@ -629,7 +582,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">RESULT</span>
-      <span class="resume-ab-text">Training and data streaming took less time, and the GPU waited less</span>
+      <span class="resume-ab-text">An epoch dropped from 3 hours to 18–20 minutes</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -719,7 +672,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">Problem</span>
-          <p class="resume-triad-text">A PhysicsNeMo training workflow for data-center heat-flow simulation spent much of its time with the GPU waiting for data.</p>
+          <p class="resume-triad-text">One training epoch of a PhysicsNeMo data-center heat-flow model took 3 hours, with the GPU mostly waiting for data.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">What I did</span>
@@ -730,69 +683,6 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <p class="resume-triad-text">Changed only how training data was loaded. The OpenFOAM solver and the model stayed as they were.</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">Three reviewer perspectives</span><span class="resume-duel-pill">Architect · Eng Lead · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ARCHITECT PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it works</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">Is a slow training run a model problem or a data-path problem?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Traced GPU idle time to the simulation-data loader and set the direction for a Claude-assisted rewrite.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Overall training time, data-streaming time, and GPU idle time dropped after the loader change.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ENG LEAD PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it was delivered</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How do you use an AI coding agent without losing control of the result?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">I kept problem definition, direction and acceptance; the agent made the code change.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Raised the data-validation risk to management instead of reporting a fast model as a finished one.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / FOUNDER PERSPECTIVE</span>
-          <span class="resume-pov-role-title">Scope and value</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How quickly can you become useful in an unfamiliar domain?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Learned OpenFOAM data generation and PhysicsNeMo training, then built and adapted a Morpheus PCAP anomaly workflow, each within about a month.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Two working workflows, documented and handed off.</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">Scope and limits</span>
@@ -846,7 +736,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">Answer</span>
         </div>
-        <p class="resume-duel-text">I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.</p>
+        <p class="resume-duel-text">I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.</p>
       </div>
     </div>
   </div>
@@ -962,80 +852,17 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">Problem</span>
-          <p class="resume-triad-text">3D measurement from a high mounting height, stitched across a large field of view from 12 stereo camera pairs.</p>
+          <p class="resume-triad-text">3D measurement from a high mounting height across 12 stereo camera pairs. The real site could not be reproduced in the office, so the first field test ran at the customer&#39;s site.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">What I did</span>
-          <p class="resume-triad-text">Contributed C++/Python 3D-measurement work to the 12-pair line.</p>
+          <p class="resume-triad-text">Owned the vision system end to end: camera, laser and lens setup, stereo-pair positions and angles, calibration, system design, specifications, algorithms and the PoC.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">Scope</span>
-          <p class="resume-triad-text">Team project. It covered system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.</p>
+          <p class="resume-triad-text">Electrical control and mechanical design were done by others; the team took the MVP to factory testing.</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">Three reviewer perspectives</span><span class="resume-duel-pill">Architect · Eng Lead · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ARCHITECT PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it works</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How do 12 stereo pairs produce one trustworthy measurement?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Calibration, stitching and test specifications had to agree before the line could enter factory testing.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">The team advanced the MVP to factory-ready production testing.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ENG LEAD PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it was delivered</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How do software iteration and hardware tuning stay in step?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Test specifications and result analysis gave the hardware partners a concrete target to tune against.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Reached the production-testing stage before product launch.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / FOUNDER PERSPECTIVE</span>
-          <span class="resume-pov-role-title">Scope and value</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">What industrial computer-vision work have you done?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">C++/Python 3D measurement on a 12-stereo-pair line, after earlier AOI and RealSense measurement roles.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Production-line computer vision at three employers: AOI, RealSense measurement, and 3D measurement.</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">Scope and limits</span>
@@ -1048,12 +875,12 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-contract-row resume-contract-nongoals">
       <span class="resume-contract-tag">OUT OF SCOPE</span>
       <ul class="resume-contract-list">
-        <li>Modifying conveyor mechanical assemblies on the production line</li><li>Designing custom camera sensor hardware</li>
+        <li>Electrical control</li><li>Mechanical design</li>
       </ul>
     </div>
     <div class="resume-contract-row resume-contract-failure">
       <span class="resume-contract-tag">WHEN IT FAILS</span>
-      <p class="resume-contract-desc">If vibration or temperature moves a camera beyond calibration tolerance, recalibrate before trusting the measurement.</p>
+      <p class="resume-contract-desc">On site, calibration never reached agreement with the customer; communication and the site&#39;s physical limits were the blockers.</p>
     </div>
   </div>
 </details>
@@ -1076,7 +903,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">Answer</span>
         </div>
-        <p class="resume-duel-text">Perspective distortion and seams between camera views. Calibration across all 12 pairs had to hold before any stitched measurement meant anything.</p>
+        <p class="resume-duel-text">Perspective distortion and seams between camera views, and no way to reproduce the real site in the office. Calibration across all 12 pairs had to hold, and the first real test of that was at the customer&#39;s site.</p>
       </div>
     </div><div class="resume-duel-exchange">
       <div class="resume-duel-bubble resume-duel-challenger">
@@ -1089,7 +916,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">Answer</span>
         </div>
-        <p class="resume-duel-text">I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone.</p>
+        <p class="resume-duel-text">Everything in the vision system except electrical control and mechanical design was mine. Taking the MVP to factory testing was a team milestone.</p>
       </div>
     </div>
   </div>
@@ -1102,25 +929,19 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <h2>職場案例</h2>
         <p class="resume-section-intro">一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。</p>
       </div>
-      <div class="resume-lens-wrap"><div class="resume-lens-selector" role="group" aria-label="審查視角">
-    <button type="button" data-resume-lens="all" aria-pressed="true" title="全視角">全視角</button>
-    <button type="button" data-resume-lens="staff" aria-pressed="false" title="系統架構師: 聚焦：根本原因診斷、系統邊界與不變量">架構師</button>
-    <button type="button" data-resume-lens="em" aria-pressed="false" title="工程主管: 聚焦：交付、審查 agent 產出的程式碼與自動化檢查">工程主管</button>
-    <button type="button" data-resume-lens="recruiter" aria-pressed="false" title="CTO / 技術創辦人: 聚焦：物理背景、量產電腦視覺與 AI agent 工程">CTO</button>
-  </div></div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-proof-id="dynasafe">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">DynaSafe Corp. · Senior AI Engineer · 2026年1月 – 2026年4月</span>
-          <span class="resume-block-badge">GPU 閒置定位到資料載入器</span>
+          <span class="resume-block-badge">每個 epoch：3 小時降到 18–20 分鐘</span>
         </div>
         <h3 class="resume-block-title">訓練資料路徑診斷</h3>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
       <span class="resume-ab-badge">問題</span>
-      <span class="resume-ab-text">CFD 代理模型訓練期間 GPU 閒置</span>
+      <span class="resume-ab-text">訓練一個 epoch 要 3 小時，GPU 大多閒置</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-link">
@@ -1130,7 +951,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">結果</span>
-      <span class="resume-ab-text">訓練與資料串流耗時縮短，GPU 等待變少</span>
+      <span class="resume-ab-text">一個 epoch 從 3 小時降到 18–20 分鐘</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -1220,7 +1041,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">問題</span>
-          <p class="resume-triad-text">資料中心熱流模擬的 PhysicsNeMo 訓練流程中，GPU 有大量時間在等待資料。</p>
+          <p class="resume-triad-text">PhysicsNeMo 資料中心熱流模型訓練一個 epoch 要 3 小時，GPU 大部分時間在等資料。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">做法</span>
@@ -1231,69 +1052,6 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <p class="resume-triad-text">只改了訓練資料的載入方式；OpenFOAM 求解器與模型維持原樣。</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">三種審查視角</span><span class="resume-duel-pill">架構師 · 工程主管 · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">系統架構師視角</span>
-          <span class="resume-pov-role-title">運作方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">訓練慢，是模型的問題，還是資料路徑的問題？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">把 GPU 閒置追到模擬資料載入器，並決定 Claude 協助改寫的方向。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">載入器改寫後，整體訓練、資料串流耗時與 GPU 閒置都下降。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">工程主管視角</span>
-          <span class="resume-pov-role-title">交付方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">使用 AI coding agent 時，如何仍掌握結果？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">問題定義、方向與驗收由我負責；程式修改由 agent 執行。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">向主管提出資料驗證風險，而不是把訓練變快當成完成。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / 創辦人視角</span>
-          <span class="resume-pov-role-title">範圍與價值</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">進入陌生領域後，你多快能有產出？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">學會 OpenFOAM 資料生成與 PhysicsNeMo 訓練，也建立並調整 Morpheus PCAP 異常偵測流程，各約一個月內完成。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">兩條可運作的流程，已文件化並完成交接。</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">範圍與限制</span>
@@ -1347,7 +1105,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">回答</span>
         </div>
-        <p class="resume-duel-text">我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。</p>
+        <p class="resume-duel-text">我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。</p>
       </div>
     </div>
   </div>
@@ -1463,80 +1221,17 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">問題</span>
-          <p class="resume-triad-text">在高安裝高度下，以 12 組立體相機拼接大視野進行 3D 量測。</p>
+          <p class="resume-triad-text">高安裝高度、12 組立體相機的 3D 量測。辦公室無法重現實際場域，第一次實地測試就在客戶端。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">做法</span>
-          <p class="resume-triad-text">參與 12 組立體相機產線的 C++/Python 3D 量測開發。</p>
+          <p class="resume-triad-text">從頭到尾負責視覺系統：相機、雷射與鏡頭配置、雙目相機相對位置與角度、標定、系統設計、規格實作、演算法與 PoC。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">範圍</span>
-          <p class="resume-triad-text">團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。</p>
+          <p class="resume-triad-text">電控與機構設計由其他人負責；團隊把 MVP 推進到工廠測試。</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">三種審查視角</span><span class="resume-duel-pill">架構師 · 工程主管 · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">系統架構師視角</span>
-          <span class="resume-pov-role-title">運作方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">12 組立體相機如何產出一個可信的量測？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">標定、拼接與測試規格必須彼此一致，產線才能進入工廠測試。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">團隊將 MVP 推進至可在工廠測試的階段。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">工程主管視角</span>
-          <span class="resume-pov-role-title">交付方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">軟體迭代與硬體調校如何保持同步？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">測試規格與結果分析，讓硬體夥伴有具體的調整目標。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">在產品上市前達到產線測試階段。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / 創辦人視角</span>
-          <span class="resume-pov-role-title">範圍與價值</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">你做過哪些工業電腦視覺工作？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">在 12 組立體相機產線上做 C++/Python 3D 量測；更早做過 AOI 與 RealSense 量測。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">在三家公司做過產線電腦視覺：AOI、RealSense 量測與 3D 量測。</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">範圍與限制</span>
@@ -1549,12 +1244,12 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-contract-row resume-contract-nongoals">
       <span class="resume-contract-tag">不在範圍內</span>
       <ul class="resume-contract-list">
-        <li>改造產線輸送帶的機械結構</li><li>自研專用影像感測器硬體</li>
+        <li>電控</li><li>硬體機構設計</li>
       </ul>
     </div>
     <div class="resume-contract-row resume-contract-failure">
       <span class="resume-contract-tag">失效時</span>
-      <p class="resume-contract-desc">震動或溫度若讓相機超出標定容差，先重新標定，再相信量測結果。</p>
+      <p class="resume-contract-desc">實地標定始終沒和客戶取得共識；卡住的是溝通，以及現場的物理條件限制。</p>
     </div>
   </div>
 </details>
@@ -1577,7 +1272,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">回答</span>
         </div>
-        <p class="resume-duel-text">透視畸變與相機視野之間的接縫。12 組相機的標定先要成立，拼接後的量測才有意義。</p>
+        <p class="resume-duel-text">透視畸變與相機視野之間的接縫，加上辦公室無法重現實際場域。12 組相機的標定必須成立，而第一次真正驗證就在客戶端。</p>
       </div>
     </div><div class="resume-duel-exchange">
       <div class="resume-duel-bubble resume-duel-challenger">
@@ -1590,7 +1285,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <div class="resume-duel-role">
           <span class="resume-duel-name">回答</span>
         </div>
-        <p class="resume-duel-text">我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到可在工廠測試的階段是團隊里程碑。</p>
+        <p class="resume-duel-text">視覺系統中，除了電控與機構設計，其餘都由我負責。把 MVP 推進到工廠測試是團隊的里程碑。</p>
       </div>
     </div>
   </div>
@@ -1602,31 +1297,31 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-section-header">
       <div class="resume-section-titles">
         <h2>Personal projects</h2>
-        <p class="resume-section-intro">A research reader that checks reading-time budgets and citations, and an Android voice prototype that never edits the raw recording.</p>
+        <p class="resume-section-intro">A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.</p>
       </div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">Personal project · 13 Sep 2026</span>
-          <span class="resume-block-badge">Calculated reading time 6.0 → 4.6 min</span>
+          <span class="resume-block-badge">Source-linked reading guides</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
       <span class="resume-ab-badge">PROBLEM</span>
-      <span class="resume-ab-text">Research questions produced reading plans longer than the reader had time for</span>
+      <span class="resume-ab-text">Reading papers first-hand takes hours</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-link">
       <span class="resume-ab-badge">KEY LINK</span>
-      <span class="resume-ab-text">No check on reading time before the summary was generated</span>
+      <span class="resume-ab-text">Generic summaries drop the paper&#39;s own wording and its sources</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">RESULT</span>
-      <span class="resume-ab-text">The gate blocked the 6.0-min plan (limit 5.0) and switched to a 4.6-min route</span>
+      <span class="resume-ab-text">Reading guides that keep first-hand content and link back to the source</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -1711,80 +1406,17 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">Problem</span>
-          <p class="resume-triad-text">A summary can run longer than the reader has time for, and cutting it down can drop citations.</p>
+          <p class="resume-triad-text">Reading a paper first-hand takes hours. A generic summary saves time but loses the paper&#39;s own wording and its sources.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">What I did</span>
-          <p class="resume-triad-text">Built a gate that estimates reading time from word count before generation, blocks plans over 5.0 minutes, and switches to a compact route.</p>
+          <p class="resume-triad-text">Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">Scope</span>
-          <p class="resume-triad-text">6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.</p>
+          <p class="resume-triad-text">Reading time is estimated from word count, not measured; dense or unfamiliar papers take longer.</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">Three reviewer perspectives</span><span class="resume-duel-pill">Architect · Eng Lead · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ARCHITECT PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it works</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How do you keep a multi-step research summary within the reader&#39;s time without dropping citations?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Estimated reading minutes from each route&#39;s word count, capped plans at 5.0 minutes (6.0 rerouted to 4.6), and checked citations against the source papers.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Over-length plans are blocked before generation; citation sources are recorded with SHA-256 hashes.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ENG LEAD PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it was delivered</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How can a reader trust a generated summary of a paper?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Each claim keeps a citation to its section and table in the source paper; the short briefing and the deep-proof route share the same citations.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Paper evidence is kept separate from my own inference, and saved artifacts are recorded with SHA-256 hashes.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / FOUNDER PERSPECTIVE</span>
-          <span class="resume-pov-role-title">Scope and value</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How can a research summary tool check reading time and citations before it generates anything?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Built a pre-generation check on estimated reading time, paired with citation extraction checked against paper results such as the ETH3D point-cloud comparison.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Plans over the limit stop before generation, so the reader gets a summary they can finish.</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">Scope and limits</span>
@@ -1802,7 +1434,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     </div>
     <div class="resume-contract-row resume-contract-failure">
       <span class="resume-contract-tag">WHEN IT FAILS</span>
-      <p class="resume-contract-desc">A plan over 5.0 minutes stops before generation and switches to the compact route (4.6 minutes).</p>
+      <p class="resume-contract-desc">The estimate comes from word count, so a dense or unfamiliar paper takes longer than it says.</p>
     </div>
   </div>
 </details>
@@ -1947,69 +1579,6 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <p class="resume-triad-text">Android prototype; speech recognition runs on the device.</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">Three reviewer perspectives</span><span class="resume-duel-pill">Architect · Eng Lead · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ARCHITECT PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it works</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How do you clean up a transcript without risking the original recording?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Stored the raw audio and first transcript apart from the cleanup suggestions.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Cleanup never writes over the raw recording.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">ENG LEAD PERSPECTIVE</span>
-          <span class="resume-pov-role-title">How it was delivered</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How can someone clean up a messy transcript quickly and still trust it?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">Suggested removals are highlighted with checkboxes, and the original text stays one tap away.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Every text change is one the user accepted.</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / FOUNDER PERSPECTIVE</span>
-          <span class="resume-pov-role-title">Scope and value</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">Core Question</span>
-            <p class="resume-pov-desc">How does the app keep voice data private and the original transcript intact?</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">Approach</span>
-            <p class="resume-pov-desc">App-private storage for the audio, on-device speech recognition, and cleanup that needs explicit approval.</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">Result</span>
-            <p class="resume-pov-desc">Audio is checked with a SHA-256 hash before speech recognition runs.</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">Scope and limits</span>
@@ -2081,31 +1650,31 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-section-header">
       <div class="resume-section-titles">
         <h2>個人專案</h2>
-        <p class="resume-section-intro">會在生成前檢查閱讀時間預算與引用來源的研究導讀工具，以及不改寫原始錄音的 Android 語音原型。</p>
+        <p class="resume-section-intro">把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。</p>
       </div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">個人專案 · 2026-09-13</span>
-          <span class="resume-block-badge">計算閱讀時間 6.0 → 4.6 分鐘</span>
+          <span class="resume-block-badge">附出處的導讀摘要</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
       <span class="resume-ab-badge">問題</span>
-      <span class="resume-ab-text">研究問題產生的閱讀計畫，比讀者有的時間還長</span>
+      <span class="resume-ab-text">親自讀論文要花好幾個小時</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-link">
       <span class="resume-ab-badge">關鍵環節</span>
-      <span class="resume-ab-text">生成綜述之前，沒有檢查閱讀時間</span>
+      <span class="resume-ab-text">一般摘要丟掉原文說法與出處</span>
     </div>
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">結果</span>
-      <span class="resume-ab-text">閘門攔下 6.0 分鐘的計畫（上限 5.0），改走 4.6 分鐘路線</span>
+      <span class="resume-ab-text">保留第一手內容、連回原始出處的導讀摘要</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -2190,80 +1759,17 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">問題</span>
-          <p class="resume-triad-text">綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。</p>
+          <p class="resume-triad-text">親自讀一篇論文要好幾個小時；一般摘要省時間，卻丟掉原文的說法與出處。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">做法</span>
-          <p class="resume-triad-text">做了一道閘門：生成前依字數估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線。</p>
+          <p class="resume-triad-text">做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">範圍</span>
-          <p class="resume-triad-text">6.0 至 4.6 分鐘是計算出的閱讀時間預算，不是實測閱讀時間，也不是執行加速。</p>
+          <p class="resume-triad-text">閱讀時間依字數估計，不是實測；艱深或陌生領域的論文會讀更久。</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">三種審查視角</span><span class="resume-duel-pill">架構師 · 工程主管 · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">系統架構師視角</span>
-          <span class="resume-pov-role-title">運作方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">多步驟的研究綜述，如何不超出讀者的時間，又不漏掉引證？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">依各路線字數估計閱讀分鐘，計畫上限 5.0 分鐘（6.0 改走 4.6），並將引證與原論文比對。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">超時計畫在生成前被攔下；引文來源以 SHA-256 雜湊值記錄。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">工程主管視角</span>
-          <span class="resume-pov-role-title">交付方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">讀者要怎麼相信自動產生的論文綜述？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">每個論點都保留原論文的章節與表格出處；簡短導讀與深入推導兩條路線共用同一組引證。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">論文證據與我的推論分開呈現；保存的成品以 SHA-256 雜湊值記錄。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / 創辦人視角</span>
-          <span class="resume-pov-role-title">範圍與價值</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">研究綜述工具如何在生成前就檢查閱讀時間與引證？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">建立生成前的閱讀時間檢查，並結合引證抽取，與 ETH3D 點雲比較等論文數據核對。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">超過上限的計畫在生成前就停下，讀者拿到的是讀得完的綜述。</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">範圍與限制</span>
@@ -2281,7 +1787,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     </div>
     <div class="resume-contract-row resume-contract-failure">
       <span class="resume-contract-tag">失效時</span>
-      <p class="resume-contract-desc">超過 5.0 分鐘的計畫在生成前停下，改走精簡路線（4.6 分鐘）。</p>
+      <p class="resume-contract-desc">估計只看字數，艱深或陌生領域的論文會比估計讀得更久。</p>
     </div>
   </div>
 </details>
@@ -2426,69 +1932,6 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <p class="resume-triad-text">Android 原型；語音辨識在裝置上執行。</p>
         </div>
       </div>
-      <details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">三種審查視角</span><span class="resume-duel-pill">架構師 · 工程主管 · CTO</span></span></summary>
-  <div class="resume-pov-stack">
-    <div class="resume-pov-badge resume-pov-card" data-pov="staff">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">系統架構師視角</span>
-          <span class="resume-pov-role-title">運作方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">要怎麼清理逐字稿，又不冒險動到原始錄音？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">把原始錄音與第一版逐字稿，和清理建議分開存放。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">清理不會覆寫原始錄音。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="em">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">工程主管視角</span>
-          <span class="resume-pov-role-title">交付方式</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">要怎麼快速整理凌亂的逐字稿，又能信任結果？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">建議刪除的字句以勾選框標出，原始文字隨時可以對照。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">每一處文字修改都經過使用者確認。</p>
-          </div>
-        </div>
-      </div><div class="resume-pov-badge resume-pov-card" data-pov="recruiter">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">CTO / 創辦人視角</span>
-          <span class="resume-pov-role-title">範圍與價值</span>
-        </div>
-        <div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">核心審查問題</span>
-            <p class="resume-pov-desc">這個 app 如何保護語音資料，並保留原始逐字稿？</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">做法</span>
-            <p class="resume-pov-desc">音訊放在 app 私有儲存區，語音辨識在裝置上執行，清理需要明確確認。</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">結果</span>
-            <p class="resume-pov-desc">語音辨識前，以 SHA-256 雜湊值檢查音訊。</p>
-          </div>
-        </div>
-      </div>
-  </div>
-</details>
       <details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">範圍與限制</span>
@@ -2569,13 +2012,13 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban, a state-machine task dispatcher with a 958-test suite, and windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial.</p>
+        <p>Agent Ticket Kanban, a dispatcher that hands tickets to AI agents and marks one DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban 狀態機任務派發系統（958 項測試），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准，才標記為 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。windowphase：上下文注入 CLI，28 次實測輸入 token 減少 69.5%。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >
@@ -2583,23 +2026,37 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>DynaSafe Corp.<span>Senior AI Engineer</span></h3>
           <p class="resume-date">Jan 2026 – Apr 2026</p>
         </div>
-        <p>Traced GPU idle time in a PhysicsNeMo training run to its data loader; reviewed a Claude-assisted rewrite.</p>
+        <p>Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.</p>
         <p class="resume-note">Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input.</p>
         <details>
           <summary>Work details</summary>
-          <ul><li>Ran and adapted PhysicsNeMo training for an OpenFOAM data-center heat-flow use case.</li><li>Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted.</li></ul>
+          <ul><li>Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.</li><li>Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted.</li></ul>
         </details>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>DynaSafe Corp.<span>Senior AI Engineer</span></h3>
           <p class="resume-date">2026年1月 – 2026年4月</p>
         </div>
-        <p>把 PhysicsNeMo 訓練的 GPU 閒置追到資料載入器，並審查 Claude 協助完成的改寫。</p>
+        <p>把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。</p>
         <p class="resume-note">使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。</p>
         <details>
           <summary>工作細節</summary>
-          <ul><li>針對 OpenFOAM 資料中心熱流案例，執行並調整 PhysicsNeMo 訓練流程。</li><li>提出模型可信之前，模擬資料需要熱流專家確認。</li></ul>
+          <ul><li>一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。</li><li>提出模型可信之前，模擬資料需要熱流專家確認。</li></ul>
         </details>
+      </div>
+    </article><article class="resume-career resume-break" data-break-id="career-exploration">
+      <div lang="en" data-resume-locale="en" >
+        <div class="resume-career-heading">
+          <h3>Career exploration</h3>
+          <p class="resume-date">Sep 2024 – Dec 2025</p>
+        </div>
+        <p>Pursued longer-term goals and personal exploration; later prepared for interviews and took online courses.</p>
+      </div><div lang="zh-TW" data-resume-locale="zh-TW" >
+        <div class="resume-career-heading">
+          <h3>職涯探索與嘗試</h3>
+          <p class="resume-date">2024年9月 – 2025年12月</p>
+        </div>
+        <p>追求長期目標與個人探索；後段時間準備面試並修習線上課程。</p>
       </div>
     </article><article class="resume-career" id="career-metgauge" data-career-id="metgauge">
       <div lang="en" data-resume-locale="en" >
@@ -2607,16 +2064,16 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>MetGauge Co., Ltd.<span>Software Engineer</span></h3>
           <p class="resume-date">Sep 2023 – Aug 2024</p>
         </div>
-        <p>Contributed C++/Python 3D-measurement work to a 12-stereo-camera line; the team advanced the MVP to factory-ready production testing.</p>
-        <p class="resume-note">Team project covering system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.</p>
+        <p>Owned the vision system of a 12-stereo-camera 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.</p>
+        <p class="resume-note">Electrical control and mechanical design were done by others. The office could not reproduce the site, so field testing happened at the customer&#39;s site.</p>
         
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>MetGauge Co., Ltd.<span>Software Engineer</span></h3>
           <p class="resume-date">2023年9月 – 2024年8月</p>
         </div>
-        <p>參與 12 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至可在工廠測試的階段。</p>
-        <p class="resume-note">團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。</p>
+        <p>負責 12 組立體相機 3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。</p>
+        <p class="resume-note">電控與機構設計由其他人負責。辦公室無法重現現場，實地測試直接在客戶端進行。</p>
         
       </div>
     </article><article class="resume-career resume-break" data-break-id="cloud-courses">
@@ -2639,7 +2096,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>UTECHZONE Corp.<span>Algorithm Engineer</span></h3>
           <p class="resume-date">Jun 2021 – Mar 2022</p>
         </div>
-        <p>Developed C# automated optical inspection algorithms for manufacturing lines.</p>
+        <p>Developed C# AOI algorithms for PCB inspection, covering metal, color and hole defects.</p>
         <p class="resume-note">Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.</p>
         
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
@@ -2647,7 +2104,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>UTECHZONE Corp.<span>Algorithm Engineer</span></h3>
           <p class="resume-date">2021年6月 – 2022年3月</p>
         </div>
-        <p>開發 C# 自動光學檢測演算法，應用於製造產線。</p>
+        <p>開發 PCB 的 C# AOI 檢測演算法，涵蓋金屬、顏色、孔洞等瑕疵類型。</p>
         <p class="resume-note">指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。</p>
         
       </div>
@@ -2697,13 +2154,13 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban, a state-machine task dispatcher with a 958-test suite, and windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial.</p>
+        <p>Agent Ticket Kanban, a dispatcher that hands tickets to AI agents and marks one DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban 狀態機任務派發系統（958 項測試），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准，才標記為 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。windowphase：上下文注入 CLI，28 次實測輸入 token 減少 69.5%。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >
@@ -2711,23 +2168,37 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>DynaSafe Corp.<span>Senior AI Engineer</span></h3>
           <p class="resume-date">Jan 2026 – Apr 2026</p>
         </div>
-        <p>Traced GPU idle time in a PhysicsNeMo training run to its data loader; reviewed a Claude-assisted rewrite.</p>
+        <p>Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.</p>
         <p class="resume-note">Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input.</p>
         <details>
           <summary>Work details</summary>
-          <ul><li>Ran and adapted PhysicsNeMo training for an OpenFOAM data-center heat-flow use case.</li><li>Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted.</li></ul>
+          <ul><li>Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.</li><li>Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted.</li></ul>
         </details>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>DynaSafe Corp.<span>Senior AI Engineer</span></h3>
           <p class="resume-date">2026年1月 – 2026年4月</p>
         </div>
-        <p>把 PhysicsNeMo 訓練的 GPU 閒置追到資料載入器，並審查 Claude 協助完成的改寫。</p>
+        <p>把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。</p>
         <p class="resume-note">使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。</p>
         <details>
           <summary>工作細節</summary>
-          <ul><li>針對 OpenFOAM 資料中心熱流案例，執行並調整 PhysicsNeMo 訓練流程。</li><li>提出模型可信之前，模擬資料需要熱流專家確認。</li></ul>
+          <ul><li>一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。</li><li>提出模型可信之前，模擬資料需要熱流專家確認。</li></ul>
         </details>
+      </div>
+    </article><article class="resume-career resume-break" data-break-id="career-exploration">
+      <div lang="en" data-resume-locale="en" >
+        <div class="resume-career-heading">
+          <h3>Career exploration</h3>
+          <p class="resume-date">Sep 2024 – Dec 2025</p>
+        </div>
+        <p>Pursued longer-term goals and personal exploration; later prepared for interviews and took online courses.</p>
+      </div><div lang="zh-TW" data-resume-locale="zh-TW" >
+        <div class="resume-career-heading">
+          <h3>職涯探索與嘗試</h3>
+          <p class="resume-date">2024年9月 – 2025年12月</p>
+        </div>
+        <p>追求長期目標與個人探索；後段時間準備面試並修習線上課程。</p>
       </div>
     </article><article class="resume-career" id="career-metgauge" data-career-id="metgauge">
       <div lang="en" data-resume-locale="en" >
@@ -2735,16 +2206,16 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>MetGauge Co., Ltd.<span>Software Engineer</span></h3>
           <p class="resume-date">Sep 2023 – Aug 2024</p>
         </div>
-        <p>Contributed C++/Python 3D-measurement work to a 12-stereo-camera line; the team advanced the MVP to factory-ready production testing.</p>
-        <p class="resume-note">Team project covering system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.</p>
+        <p>Owned the vision system of a 12-stereo-camera 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.</p>
+        <p class="resume-note">Electrical control and mechanical design were done by others. The office could not reproduce the site, so field testing happened at the customer&#39;s site.</p>
         
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>MetGauge Co., Ltd.<span>Software Engineer</span></h3>
           <p class="resume-date">2023年9月 – 2024年8月</p>
         </div>
-        <p>參與 12 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至可在工廠測試的階段。</p>
-        <p class="resume-note">團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。</p>
+        <p>負責 12 組立體相機 3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。</p>
+        <p class="resume-note">電控與機構設計由其他人負責。辦公室無法重現現場，實地測試直接在客戶端進行。</p>
         
       </div>
     </article><article class="resume-career resume-break" data-break-id="cloud-courses">
@@ -2767,7 +2238,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>UTECHZONE Corp.<span>Algorithm Engineer</span></h3>
           <p class="resume-date">Jun 2021 – Mar 2022</p>
         </div>
-        <p>Developed C# automated optical inspection algorithms for manufacturing lines.</p>
+        <p>Developed C# AOI algorithms for PCB inspection, covering metal, color and hole defects.</p>
         <p class="resume-note">Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.</p>
         
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
@@ -2775,7 +2246,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <h3>UTECHZONE Corp.<span>Algorithm Engineer</span></h3>
           <p class="resume-date">2021年6月 – 2022年3月</p>
         </div>
-        <p>開發 C# 自動光學檢測演算法，應用於製造產線。</p>
+        <p>開發 PCB 的 C# AOI 檢測演算法，涵蓋金屬、顏色、孔洞等瑕疵類型。</p>
         <p class="resume-note">指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。</p>
         
       </div>
@@ -2977,7 +2448,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <noscript><p><span lang="en" data-resume-locale="en" >JavaScript is off; both language versions are available below.</span><span lang="zh-TW" data-resume-locale="zh-TW" >JavaScript 關閉時，下方保留兩種語言的完整內容。</span></p></noscript>
   </footer></div>
 </main><script>(function(){
-const data={"name":"Ssu-Yuan Lin (Blake)","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.","context":"Python · C++ · C# · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Save overview HTML","savePackage":"Save complete reading package","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that checks reading-time budgets and citations, and an Android voice prototype that never edits the raw recording.","snapshot":"Built in 2026.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","lensLabel":"Perspective Lens","lensAll":"Universal (All)","lensStaff":"Staff Architect","lensEm":"Engineering Manager","lensRecruiter":"CTO / Technical Founder","lensStaffShort":"Architect","lensEmShort":"Eng Lead","lensRecruiterShort":"CTO","lensStaffDesc":"Focus: root-cause diagnosis, system boundaries, and invariants","lensEmDesc":"Focus: delivery, review of agent-written code, and automated checks","lensRecruiterDesc":"Focus: physics background, production computer vision, and AI-agent engineering","lensCoreQuestion":"Core Question","lensBreakthrough":"Approach","lensVerifiedMoat":"Result","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。","context":"Python · C++ · C# · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"保存概要 HTML","savePackage":"保存完整閱讀包","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"會在生成前檢查閱讀時間預算與引用來源的研究導讀工具，以及不改寫原始錄音的 Android 語音原型。","snapshot":"2026 年製作。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺；Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","lensLabel":"審查視角","lensAll":"全視角","lensStaff":"系統架構師","lensEm":"工程主管","lensRecruiter":"CTO / 技術創辦人","lensStaffShort":"架構師","lensEmShort":"工程主管","lensRecruiterShort":"CTO","lensStaffDesc":"聚焦：根本原因診斷、系統邊界與不變量","lensEmDesc":"聚焦：交付、審查 agent 產出的程式碼與自動化檢查","lensRecruiterDesc":"聚焦：物理背景、量產電腦視覺與 AI agent 工程","lensCoreQuestion":"核心審查問題","lensBreakthrough":"做法","lensVerifiedMoat":"結果","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
+const data={"name":"Ssu-Yuan Lin (Blake)","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.","context":"Python · C++ · C# · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Save overview HTML","savePackage":"Save complete reading package","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.","snapshot":"Built in 2026.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","lensLabel":"Perspective Lens","lensAll":"Universal (All)","lensStaff":"Staff Architect","lensEm":"Engineering Manager","lensRecruiter":"CTO / Technical Founder","lensStaffShort":"Architect","lensEmShort":"Eng Lead","lensRecruiterShort":"CTO","lensStaffDesc":"Focus: root-cause diagnosis, system boundaries, and invariants","lensEmDesc":"Focus: delivery, review of agent-written code, and automated checks","lensRecruiterDesc":"Focus: physics background, production computer vision, and AI-agent engineering","lensCoreQuestion":"Core Question","lensBreakthrough":"Approach","lensVerifiedMoat":"Result","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。","context":"Python · C++ · C# · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"保存概要 HTML","savePackage":"保存完整閱讀包","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。","snapshot":"2026 年製作。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺；Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","lensLabel":"審查視角","lensAll":"全視角","lensStaff":"系統架構師","lensEm":"工程主管","lensRecruiter":"CTO / 技術創辦人","lensStaffShort":"架構師","lensEmShort":"工程主管","lensRecruiterShort":"CTO","lensStaffDesc":"聚焦：根本原因診斷、系統邊界與不變量","lensEmDesc":"聚焦：交付、審查 agent 產出的程式碼與自動化檢查","lensRecruiterDesc":"聚焦：物理背景、量產電腦視覺與 AI agent 工程","lensCoreQuestion":"核心審查問題","lensBreakthrough":"做法","lensVerifiedMoat":"結果","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
 const root=document.documentElement,header=document.querySelector('.resume-header'),nav=document.getElementById('resume-navigation');
 const menu=document.querySelector('[data-resume-menu]'),themeButton=document.querySelector('[data-resume-theme]');
 const languageButtons=document.querySelectorAll('[data-resume-language]');

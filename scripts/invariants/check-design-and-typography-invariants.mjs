@@ -31,19 +31,6 @@ export async function checkDesignAndTypographyInvariants() {
     errors.push(".resume-ab-ribbon missing mobile responsive single-column fallback at 860px breakpoint");
   }
 
-  // 3. Perspective Lens 3-Column Spotlight Invariants
-  if (!layoutCss.includes('.resume-pov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))')) {
-    errors.push(".resume-pov-grid must enforce 3-column multi-dimensional perspective comparison");
-  }
-
-  // 4. Compact Lens Button Label Invariants (Header Anti-Overflow)
-  const shortLabels = [enCopy.lensStaffShort, enCopy.lensEmShort, enCopy.lensRecruiterShort];
-  for (const label of shortLabels) {
-    if (!label || label.length > 15) {
-      errors.push(`English lens short label "${label}" exceeds 15 chars; risks header overflow on laptop screens`);
-    }
-  }
-
   // 5. Traditional Chinese Label Pureness
   if (enCopy.cvOther !== "繁體中文 CV") {
     errors.push(`enCopy.cvOther must be "繁體中文 CV", got "${enCopy.cvOther}"`);

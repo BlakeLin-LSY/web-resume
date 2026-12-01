@@ -14,17 +14,9 @@ export function renderFlagshipProofModule({
   metric,
   period,
   renderAbRibbon,
-  renderPovBadges
 }) {
   const e = escapeHtml;
   const isEn = language === "en";
-
-  const lensSelector = `<div class="resume-lens-selector" role="group" aria-label="${e(copy[language].lensLabel)}">
-    <button type="button" data-resume-lens="all" aria-pressed="true" title="${e(copy[language].lensAll)}">${isEn ? "All" : "全視角"}</button>
-    <button type="button" data-resume-lens="staff" aria-pressed="false" title="${e(copy[language].lensStaff)}: ${e(copy[language].lensStaffDesc)}">${e(copy[language].lensStaffShort)}</button>
-    <button type="button" data-resume-lens="em" aria-pressed="false" title="${e(copy[language].lensEm)}: ${e(copy[language].lensEmDesc)}">${e(copy[language].lensEmShort)}</button>
-    <button type="button" data-resume-lens="recruiter" aria-pressed="false" title="${e(copy[language].lensRecruiter)}: ${e(copy[language].lensRecruiterDesc)}">${e(copy[language].lensRecruiterShort)}</button>
-  </div>`;
 
   const proofCards = profile.entry.proofIds.map(id => {
     const item = career.get(id);
@@ -33,7 +25,6 @@ export function renderFlagshipProofModule({
     const kicker = `${e(item.employer)} · ${e(item.title)} · ${e(period(item.start, item.end, language))}`;
     const badge = e(metric(item, language));
     const abRibbon = renderAbRibbon(item, language, copy);
-    const pov = renderPovBadges(item, language, copy);
     const contract = renderIntentContract(item.intentContract, language, copy);
     const duel = renderArchitectureDuel(item.mirrorDuel, language, copy);
 
@@ -61,7 +52,6 @@ export function renderFlagshipProofModule({
           <p class="resume-triad-text">${e(triad.boundary[language])}</p>
         </div>
       </div>
-      ${pov}
       ${contract}
       ${duel}
     </article>`;
@@ -73,7 +63,6 @@ export function renderFlagshipProofModule({
         <h2>${e(copy[language].proofHeading)}</h2>
         <p class="resume-section-intro">${e(copy[language].proofIntro)}</p>
       </div>
-      <div class="resume-lens-wrap">${lensSelector}</div>
     </div>
     <div class="resume-focal-stack">${proofCards}</div>
     <a class="resume-small-link" href="#experience">${e(copy[language].careerLink)} <span aria-hidden="true">↓</span></a>

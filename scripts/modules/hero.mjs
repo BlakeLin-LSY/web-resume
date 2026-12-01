@@ -21,19 +21,19 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
           <span class="resume-rail-kicker">${isEn ? "WHAT I BRING" : "我能帶來的"}</span>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">${isEn ? "GPU waiting on data" : "GPU 閒置"}</span>
+          <span class="resume-rail-num">${isEn ? "3 h → 20 min" : "3 小時 → 20 分鐘"}</span>
           <span class="resume-rail-title">${isEn ? "I find the real bottleneck" : "找出真正的瓶頸"}</span>
-          <p class="resume-rail-desc">${isEn ? "A slow PhysicsNeMo training run looked like a GPU problem. The GPU was waiting on the data loader; I traced it there, set the direction for the rewrite and checked the result (DynaSafe)." : "PhysicsNeMo 訓練慢，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段，決定改寫方向並驗收結果（DynaSafe）。"}</p>
+          <p class="resume-rail-desc">${isEn ? "One PhysicsNeMo training epoch took 3 hours and looked like a GPU problem. The GPU was waiting on the data loader; I traced it there and directed the rewrite, and an epoch dropped to 18–20 minutes (DynaSafe)." : "PhysicsNeMo 訓練一個 epoch 要 3 小時，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段並主導改寫，一個 epoch 降到 18–20 分鐘（DynaSafe）。"}</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">${isEn ? "12 pairs" : "12 組"}</span>
           <span class="resume-rail-title">${isEn ? "Computer vision that reached the factory" : "走進工廠的電腦視覺"}</span>
-          <p class="resume-rail-desc">${isEn ? "I contributed C++/Python 3D measurement to a team that took a 12-stereo-pair line from MVP to factory-ready testing (MetGauge)." : "我參與 C++/Python 3D 量測，團隊把 12 組立體相機產線從 MVP 推進到工廠測試（MetGauge）。"}</p>
+          <p class="resume-rail-desc">${isEn ? "I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge)." : "我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。"}</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">69.5%</span>
-          <span class="resume-rail-title">${isEn ? "I direct AI agents and accept their output" : "我指揮 AI agent，並驗收產出"}</span>
-          <p class="resume-rail-desc">${isEn ? "At DynaSafe a Claude agent rewrote the loader; I set the scope and direction and checked the result. Side project: my CLI windowphase cut input tokens by 69.5% in a 28-run trial." : "在 DynaSafe，Claude agent 改寫載入器，範圍、方向與驗收由我負責。個人專案：我的 CLI 工具 windowphase 在 28 次實測中減少 69.5% 輸入 token。"}</p>
+          <span class="resume-rail-num">148 / 148</span>
+          <span class="resume-rail-title">${isEn ? "I direct AI agents and own the result" : "我指揮 AI agent，結果由我把關"}</span>
+          <p class="resume-rail-desc">${isEn ? "In my Agent Ticket Kanban, an agent's work is DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. At DynaSafe, a Claude agent wrote the loader change I directed." : "在我的 Agent Ticket Kanban 裡，agent 的工作必須通過獨立檢查並經我核准才算 DONE；148 條安全規則任何一條被關掉，測試都會變紅。在 DynaSafe，Claude agent 依我的方向改寫載入器。"}</p>
         </div>
       </div>
     </div>

@@ -6,30 +6,30 @@
   ],
   "triad": {
     "challenge": {
-      "en": "A summary can run longer than the reader has time for, and cutting it down can drop citations.",
-      "zh-TW": "綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。"
+      "en": "Reading a paper first-hand takes hours. A generic summary saves time but loses the paper's own wording and its sources.",
+      "zh-TW": "親自讀一篇論文要好幾個小時；一般摘要省時間，卻丟掉原文的說法與出處。"
     },
     "solution": {
-      "en": "Built a gate that estimates reading time from word count before generation, blocks plans over 5.0 minutes, and switches to a compact route.",
-      "zh-TW": "做了一道閘門：生成前依字數估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線。"
+      "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.",
+      "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。"
     },
     "boundary": {
-      "en": "6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.",
-      "zh-TW": "6.0 至 4.6 分鐘是計算出的閱讀時間預算，不是實測閱讀時間，也不是執行加速。"
+      "en": "Reading time is estimated from word count, not measured; dense or unfamiliar papers take longer.",
+      "zh-TW": "閱讀時間依字數估計，不是實測；艱深或陌生領域的論文會讀更久。"
     }
   },
   "abTransformation": {
     "aInput": {
-      "en": "Research questions produced reading plans longer than the reader had time for",
-      "zh-TW": "研究問題產生的閱讀計畫，比讀者有的時間還長"
+      "en": "Reading papers first-hand takes hours",
+      "zh-TW": "親自讀論文要花好幾個小時"
     },
     "weakestLink": {
-      "en": "No check on reading time before the summary was generated",
-      "zh-TW": "生成綜述之前，沒有檢查閱讀時間"
+      "en": "Generic summaries drop the paper's own wording and its sources",
+      "zh-TW": "一般摘要丟掉原文說法與出處"
     },
     "bOutput": {
-      "en": "The gate blocked the 6.0-min plan (limit 5.0) and switched to a 4.6-min route",
-      "zh-TW": "閘門攔下 6.0 分鐘的計畫（上限 5.0），改走 4.6 分鐘路線"
+      "en": "Reading guides that keep first-hand content and link back to the source",
+      "zh-TW": "保留第一手內容、連回原始出處的導讀摘要"
     }
   },
   "intentContract": {
@@ -46,8 +46,8 @@
       ]
     },
     "failureConditions": {
-      "en": "A plan over 5.0 minutes stops before generation and switches to the compact route (4.6 minutes).",
-      "zh-TW": "超過 5.0 分鐘的計畫在生成前停下，改走精簡路線（4.6 分鐘）。"
+      "en": "The estimate comes from word count, so a dense or unfamiliar paper takes longer than it says.",
+      "zh-TW": "估計只看字數，艱深或陌生領域的論文會比估計讀得更久。"
     }
   },
   "mirrorDuel": [
@@ -62,65 +62,15 @@
       }
     }
   ],
-  "povHighlights": {
-    "staff": {
-      "en": "Reading-time gate that blocks over-length plans before generation",
-      "zh-TW": "在生成前攔下超時計畫的閱讀時間閘門",
-      "coreQuestion": {
-        "en": "How do you keep a multi-step research summary within the reader's time without dropping citations?",
-        "zh-TW": "多步驟的研究綜述，如何不超出讀者的時間，又不漏掉引證？"
-      },
-      "breakthrough": {
-        "en": "Estimated reading minutes from each route's word count, capped plans at 5.0 minutes (6.0 rerouted to 4.6), and checked citations against the source papers.",
-        "zh-TW": "依各路線字數估計閱讀分鐘，計畫上限 5.0 分鐘（6.0 改走 4.6），並將引證與原論文比對。"
-      },
-      "verifiedMoat": {
-        "en": "Over-length plans are blocked before generation; citation sources are recorded with SHA-256 hashes.",
-        "zh-TW": "超時計畫在生成前被攔下；引文來源以 SHA-256 雜湊值記錄。"
-      }
-    },
-    "em": {
-      "en": "Summaries a reader can check against the source paper",
-      "zh-TW": "讀者可以回頭對照原論文的綜述",
-      "coreQuestion": {
-        "en": "How can a reader trust a generated summary of a paper?",
-        "zh-TW": "讀者要怎麼相信自動產生的論文綜述？"
-      },
-      "breakthrough": {
-        "en": "Each claim keeps a citation to its section and table in the source paper; the short briefing and the deep-proof route share the same citations.",
-        "zh-TW": "每個論點都保留原論文的章節與表格出處；簡短導讀與深入推導兩條路線共用同一組引證。"
-      },
-      "verifiedMoat": {
-        "en": "Paper evidence is kept separate from my own inference, and saved artifacts are recorded with SHA-256 hashes.",
-        "zh-TW": "論文證據與我的推論分開呈現；保存的成品以 SHA-256 雜湊值記錄。"
-      }
-    },
-    "recruiter": {
-      "en": "Research summaries sized to the reader's time, with citation checks",
-      "zh-TW": "依讀者時間調整篇幅的研究綜述，附引證檢查",
-      "coreQuestion": {
-        "en": "How can a research summary tool check reading time and citations before it generates anything?",
-        "zh-TW": "研究綜述工具如何在生成前就檢查閱讀時間與引證？"
-      },
-      "breakthrough": {
-        "en": "Built a pre-generation check on estimated reading time, paired with citation extraction checked against paper results such as the ETH3D point-cloud comparison.",
-        "zh-TW": "建立生成前的閱讀時間檢查，並結合引證抽取，與 ETH3D 點雲比較等論文數據核對。"
-      },
-      "verifiedMoat": {
-        "en": "Plans over the limit stop before generation, so the reader gets a summary they can finish.",
-        "zh-TW": "超過上限的計畫在生成前就停下，讀者拿到的是讀得完的綜述。"
-      }
-    }
-  },
   "en": {
-    "summary": "I built bilingual reading routes that turn the same research into a short briefing or a deeper explanation, while keeping sources and inferences distinct.",
+    "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and links back to the source.",
     "evidence": "Personal project · 13 Sep 2026",
     "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
     "action": "Read the Study Atlas case",
     "walkthroughAction": "Try the budget-gate walkthrough"
   },
   "zh-TW": {
-    "summary": "把同一份研究整理成中英雙語、不同深度的閱讀路線，保留來源與推論的區別。",
+    "summary": "把論文整理成好讀的導讀摘要，保留第一手內容並連回原始出處。",
     "evidence": "個人專案 · 2026-09-13",
     "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
     "action": "閱讀 Study Atlas 介紹",

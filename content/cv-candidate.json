@@ -16,20 +16,20 @@
       "Profiling · Stereo camera calibration · Large FOV stitching · Test design"
     ],
     "candidateLabel": "Local review candidate",
-    "atlas": "Research reader that estimates reading time from word count before generating a summary, and switches to a shorter plan when a plan exceeds 5.0 minutes.",
+    "atlas": "Research reader that turns papers into easy-to-read guides, keeps first-hand content where possible, and links back to the source.",
     "tfx": "Android prototype that keeps the raw recording unchanged and shows transcript cleanup as suggestions you accept one by one; speech recognition runs on the device.",
     "summary": "Software and algorithm engineer with 3+ years of production experience in computer vision and hardware-software integration. Recent work: finding why ML training was slow, and building AI-agent workflows where I review and accept every change.",
     "professionalBullets": {
       "dynasafe": [
-        "Traced GPU idle time in a PhysicsNeMo CFD training workflow to its data-format loader, set the optimization direction, and reviewed a Claude-assisted rewrite; training time dropped.",
+        "Traced a 3-hour PhysicsNeMo training epoch to its data-format loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.",
         "Built and adapted an Nvidia Morpheus network-anomaly workflow on real PCAP input; adapted PhysicsNeMo for an OpenFOAM heat-flow use case."
       ],
       "metgauge": [
-        "Contributed C++/Python 3D-measurement work to a {cameraPairs}-stereo-camera line; the team advanced the MVP to factory-ready production testing.",
-        "Project scope spanned camera integration, large-FOV stitching, test specifications, and analysis with hardware collaborators."
+        "Owned the vision system of a {cameraPairs}-stereo-camera 3D measurement line: camera, laser and lens setup, stereo positions and angles, calibration, system design, algorithms and the PoC.",
+        "Electrical control and mechanical design were done by others; the team took the MVP to factory testing at the customer's site."
       ],
       "utechzone": [
-        "Developed C# automated optical inspection algorithms for manufacturing-line inspection and quality checks.",
+        "Developed C# AOI algorithms for PCB inspection, covering metal, color and hole defects.",
         "Mentored two engineers and collaborated with a cross-functional team of 10+ on integration milestones."
       ],
       "lips": [
@@ -48,20 +48,20 @@
       "效能分析 · 立體相機標定 · 大視野拼接 · 測試設計"
     ],
     "candidateLabel": "本機待審候選稿",
-    "atlas": "研究導讀工具：生成綜述前依字數估計閱讀時間，超過 5.0 分鐘就改走較短的計畫。",
+    "atlas": "研究導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。",
     "tfx": "Android 原型：原始錄音不改寫，逐字稿清理以建議呈現、逐項確認後才套用；語音辨識在裝置上執行。",
     "summary": "具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師。近期工作：找出 ML 訓練變慢的原因，以及建立由我審查並驗收每次修改的 AI agent 工作流程。",
     "professionalBullets": {
       "dynasafe": [
-        "把 PhysicsNeMo CFD 訓練流程的 GPU 閒置追到資料格式載入器，決定最佳化方向並審查 Claude 協助完成的改寫，訓練耗時下降。",
+        "把每個 epoch 3 小時的 PhysicsNeMo 訓練追到資料格式載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。",
         "以真實 PCAP 封包建立並調整 Nvidia Morpheus 網路異常偵測流程；將 PhysicsNeMo 應用於 OpenFOAM 熱流案例。"
       ],
       "metgauge": [
-        "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進到可在工廠測試的階段。",
-        "專案範圍涵蓋相機整合、大視野拼接、測試規格，以及與硬體夥伴的分析。"
+        "負責 {cameraPairs} 組立體相機 3D 量測產線的視覺系統：相機、雷射與鏡頭配置、雙目相對位置與角度、標定、系統設計、演算法與 PoC。",
+        "電控與機構設計由其他人負責；團隊在客戶端把 MVP 推進到工廠測試。"
       ],
       "utechzone": [
-        "開發 C# 自動光學檢測（AOI）演算法，用於產線檢測與品質檢查。",
+        "開發 PCB 的 C# AOI 檢測演算法，涵蓋金屬、顏色、孔洞等瑕疵類型。",
         "指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。"
       ],
       "lips": [

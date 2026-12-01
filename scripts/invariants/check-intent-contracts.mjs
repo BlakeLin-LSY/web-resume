@@ -7,7 +7,7 @@ const dataRoot = resolve(repoRoot, "content/data");
 const readJson = async (p) => JSON.parse(await readFile(p, "utf8"));
 
 export async function checkIntentContracts() {
-  console.log("▶ [Invariant Gate 6] Checking Intent Contracts, Mirror Duels, and PoV Highlights completeness...");
+  console.log("▶ [Invariant Gate 6] Checking Intent Contracts and Mirror Duels completeness...");
   let errors = [];
 
   const requiredFocalIds = [
@@ -53,18 +53,7 @@ export async function checkIntentContracts() {
         }
       }
 
-      // 3. Check povHighlights
-      if (!data.povHighlights) {
-        errors.push(`${dir}/${id}.json: missing povHighlights`);
-      } else {
-        for (const role of ["staff", "em", "recruiter"]) {
-          if (!data.povHighlights[role] || !data.povHighlights[role].en || !data.povHighlights[role]["zh-TW"]) {
-            errors.push(`${dir}/${id}.json: povHighlights.${role} missing en or zh-TW`);
-          }
-        }
-      }
-
-      console.log(`  ✓ Verified Focal Block "${id}": Invariant Contract, ${data.mirrorDuel?.length || 0} Duels, and 3 PoVs.`);
+      console.log(`  ✓ Verified Focal Block "${id}": Invariant Contract and ${data.mirrorDuel?.length || 0} Duels.`);
     } catch (err) {
       errors.push(`Failed to read/validate ${dir}/${id}.json: ${err.message}`);
     }
@@ -76,7 +65,7 @@ export async function checkIntentContracts() {
     process.exit(1);
   }
 
-  console.log("✓ All Intent Contracts, Mirror Duels, and PoV Highlights PASSED (100% verified).\n");
+  console.log("✓ All Intent Contracts and Mirror Duels PASSED (100% verified).\n");
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

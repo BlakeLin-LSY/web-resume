@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "sourceVersion": "Fourth-edition CV generated from shared site facts (cv-candidate 2026-11-27): claims aligned to career-ops claim boundaries, certification added",
-  "privacy": "Name, email, GitHub and web resume links",
+  "privacy": "Name, email, GitHub, LinkedIn and web resume links",
   "locales": {
     "en": {
       "file": "blake-lin-cv-en.pdf",
-      "bytes": 44525,
-      "sha256": "d6de0c558425a4635d0e3f5822655ccc00538265dfa7c5f9af0a6edf6192fc79",
+      "bytes": 45698,
+      "sha256": "50b7339ca0e941480ce02dbed0e22e07a3cdc29fcd0a9cd51d9e67721cf1a003",
       "pageCount": 1
     },
     "zh-TW": {
       "file": "blake-lin-cv-zh-tw.pdf",
-      "bytes": 603844,
-      "sha256": "f905f239522b512cd8afa5bc1090c738411b2b2bca0e0cfa5806f1a838bb7782",
+      "bytes": 684236,
+      "sha256": "b677608dd388894c4af42497d036767fe0c55f58df3e626a487e1a4cf0fd81c1",
       "pageCount": 1
     }
   }

@@ -52,7 +52,7 @@
       "proofIntro": "A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.",
       "careerLink": "See professional experience",
       "workHeading": "Personal projects",
-      "focus": "A research reader that checks reading-time budgets and citations, and an Android voice prototype that never edits the raw recording.",
+      "focus": "A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.",
       "snapshot": "Built in 2026.",
       "moreWork": "More work",
       "experienceHeading": "Professional experience",
@@ -136,7 +136,7 @@
       "proofIntro": "一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。",
       "careerLink": "查看專業經歷",
       "workHeading": "個人專案",
-      "focus": "會在生成前檢查閱讀時間預算與引用來源的研究導讀工具，以及不改寫原始錄音的 Android 語音原型。",
+      "focus": "把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
       "snapshot": "2026 年製作。",
       "moreWork": "更多作品",
       "experienceHeading": "專業經歷",
@@ -210,8 +210,8 @@
       ],
       "triad": {
         "challenge": {
-          "en": "A PhysicsNeMo training workflow for data-center heat-flow simulation spent much of its time with the GPU waiting for data.",
-          "zh-TW": "資料中心熱流模擬的 PhysicsNeMo 訓練流程中，GPU 有大量時間在等待資料。"
+          "en": "One training epoch of a PhysicsNeMo data-center heat-flow model took 3 hours, with the GPU mostly waiting for data.",
+          "zh-TW": "PhysicsNeMo 資料中心熱流模型訓練一個 epoch 要 3 小時，GPU 大部分時間在等資料。"
         },
         "solution": {
           "en": "Scoped the OpenFOAM data-generation dependency, traced the slowdown to the demo's data-format loader, set the optimization direction, and reviewed a Claude-assisted loader rewrite.",
@@ -224,16 +224,16 @@
       },
       "abTransformation": {
         "aInput": {
-          "en": "GPU idle time during CFD surrogate training",
-          "zh-TW": "CFD 代理模型訓練期間 GPU 閒置"
+          "en": "A 3-hour training epoch with the GPU mostly idle",
+          "zh-TW": "訓練一個 epoch 要 3 小時，GPU 大多閒置"
         },
         "weakestLink": {
           "en": "The demo's loader for the simulation data format",
           "zh-TW": "範例中模擬資料格式的載入器"
         },
         "bOutput": {
-          "en": "Training and data streaming took less time, and the GPU waited less",
-          "zh-TW": "訓練與資料串流耗時縮短，GPU 等待變少"
+          "en": "An epoch dropped from 3 hours to 18–20 minutes",
+          "zh-TW": "一個 epoch 從 3 小時降到 18–20 分鐘"
         }
       },
       "intentContract": {
@@ -273,79 +273,29 @@
             "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
           },
           "defense": {
-            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
+            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
+            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
           }
         }
       ],
-      "povHighlights": {
-        "staff": {
-          "en": "Finding the stage that limited training",
-          "zh-TW": "找出限制訓練速度的那一段",
-          "coreQuestion": {
-            "en": "Is a slow training run a model problem or a data-path problem?",
-            "zh-TW": "訓練慢，是模型的問題，還是資料路徑的問題？"
-          },
-          "breakthrough": {
-            "en": "Traced GPU idle time to the simulation-data loader and set the direction for a Claude-assisted rewrite.",
-            "zh-TW": "把 GPU 閒置追到模擬資料載入器，並決定 Claude 協助改寫的方向。"
-          },
-          "verifiedMoat": {
-            "en": "Overall training time, data-streaming time, and GPU idle time dropped after the loader change.",
-            "zh-TW": "載入器改寫後，整體訓練、資料串流耗時與 GPU 閒置都下降。"
-          }
-        },
-        "em": {
-          "en": "Bottleneck diagnosis and code-change review",
-          "zh-TW": "瓶頸診斷與程式修改審查",
-          "coreQuestion": {
-            "en": "How do you use an AI coding agent without losing control of the result?",
-            "zh-TW": "使用 AI coding agent 時，如何仍掌握結果？"
-          },
-          "breakthrough": {
-            "en": "I kept problem definition, direction and acceptance; the agent made the code change.",
-            "zh-TW": "問題定義、方向與驗收由我負責；程式修改由 agent 執行。"
-          },
-          "verifiedMoat": {
-            "en": "Raised the data-validation risk to management instead of reporting a fast model as a finished one.",
-            "zh-TW": "向主管提出資料驗證風險，而不是把訓練變快當成完成。"
-          }
-        },
-        "recruiter": {
-          "en": "Physics background applied to an unfamiliar ML domain",
-          "zh-TW": "物理背景應用於陌生的 ML 領域",
-          "coreQuestion": {
-            "en": "How quickly can you become useful in an unfamiliar domain?",
-            "zh-TW": "進入陌生領域後，你多快能有產出？"
-          },
-          "breakthrough": {
-            "en": "Learned OpenFOAM data generation and PhysicsNeMo training, then built and adapted a Morpheus PCAP anomaly workflow, each within about a month.",
-            "zh-TW": "學會 OpenFOAM 資料生成與 PhysicsNeMo 訓練，也建立並調整 Morpheus PCAP 異常偵測流程，各約一個月內完成。"
-          },
-          "verifiedMoat": {
-            "en": "Two working workflows, documented and handed off.",
-            "zh-TW": "兩條可運作的流程，已文件化並完成交接。"
-          }
-        }
-      },
       "en": {
         "proofTitle": "Training data-path diagnosis",
-        "summary": "Traced GPU idle time in a PhysicsNeMo training run to its data loader; reviewed a Claude-assisted rewrite.",
-        "result": "GPU idle time traced to the loader",
+        "summary": "Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.",
+        "result": "Epoch: 3 h to 18–20 min",
         "scope": "Model training",
         "details": [
-          "Ran and adapted PhysicsNeMo training for an OpenFOAM data-center heat-flow use case.",
+          "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.",
           "Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted."
         ],
         "boundary": "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input."
       },
       "zh-TW": {
         "proofTitle": "訓練資料路徑診斷",
-        "summary": "把 PhysicsNeMo 訓練的 GPU 閒置追到資料載入器，並審查 Claude 協助完成的改寫。",
-        "result": "GPU 閒置定位到資料載入器",
+        "summary": "把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。",
+        "result": "每個 epoch：3 小時降到 18–20 分鐘",
         "scope": "模型訓練",
         "details": [
-          "針對 OpenFOAM 資料中心熱流案例，執行並調整 PhysicsNeMo 訓練流程。",
+          "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。",
           "提出模型可信之前，模擬資料需要熱流專家確認。"
         ],
         "boundary": "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。"
@@ -365,16 +315,16 @@
       },
       "triad": {
         "challenge": {
-          "en": "3D measurement from a high mounting height, stitched across a large field of view from 12 stereo camera pairs.",
-          "zh-TW": "在高安裝高度下，以 12 組立體相機拼接大視野進行 3D 量測。"
+          "en": "3D measurement from a high mounting height across 12 stereo camera pairs. The real site could not be reproduced in the office, so the first field test ran at the customer's site.",
+          "zh-TW": "高安裝高度、12 組立體相機的 3D 量測。辦公室無法重現實際場域，第一次實地測試就在客戶端。"
         },
         "solution": {
-          "en": "Contributed C++/Python 3D-measurement work to the 12-pair line.",
-          "zh-TW": "參與 12 組立體相機產線的 C++/Python 3D 量測開發。"
+          "en": "Owned the vision system end to end: camera, laser and lens setup, stereo-pair positions and angles, calibration, system design, specifications, algorithms and the PoC.",
+          "zh-TW": "從頭到尾負責視覺系統：相機、雷射與鏡頭配置、雙目相機相對位置與角度、標定、系統設計、規格實作、演算法與 PoC。"
         },
         "boundary": {
-          "en": "Team project. It covered system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.",
-          "zh-TW": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
+          "en": "Electrical control and mechanical design were done by others; the team took the MVP to factory testing.",
+          "zh-TW": "電控與機構設計由其他人負責；團隊把 MVP 推進到工廠測試。"
         }
       },
       "abTransformation": {
@@ -398,17 +348,17 @@
         },
         "nonGoals": {
           "en": [
-            "Modifying conveyor mechanical assemblies on the production line",
-            "Designing custom camera sensor hardware"
+            "Electrical control",
+            "Mechanical design"
           ],
           "zh-TW": [
-            "改造產線輸送帶的機械結構",
-            "自研專用影像感測器硬體"
+            "電控",
+            "硬體機構設計"
           ]
         },
         "failureConditions": {
-          "en": "If vibration or temperature moves a camera beyond calibration tolerance, recalibrate before trusting the measurement.",
-          "zh-TW": "震動或溫度若讓相機超出標定容差，先重新標定，再相信量測結果。"
+          "en": "On site, calibration never reached agreement with the customer; communication and the site's physical limits were the blockers.",
+          "zh-TW": "實地標定始終沒和客戶取得共識；卡住的是溝通，以及現場的物理條件限制。"
         }
       },
       "mirrorDuel": [
@@ -418,8 +368,8 @@
             "zh-TW": "高架、大視野量測難在哪裡？"
           },
           "defense": {
-            "en": "Perspective distortion and seams between camera views. Calibration across all 12 pairs had to hold before any stitched measurement meant anything.",
-            "zh-TW": "透視畸變與相機視野之間的接縫。12 組相機的標定先要成立，拼接後的量測才有意義。"
+            "en": "Perspective distortion and seams between camera views, and no way to reproduce the real site in the office. Calibration across all 12 pairs had to hold, and the first real test of that was at the customer's site.",
+            "zh-TW": "透視畸變與相機視野之間的接縫，加上辦公室無法重現實際場域。12 組相機的標定必須成立，而第一次真正驗證就在客戶端。"
           }
         },
         {
@@ -428,76 +378,26 @@
             "zh-TW": "哪些是你做的，哪些是團隊做的？"
           },
           "defense": {
-            "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone.",
-            "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到可在工廠測試的階段是團隊里程碑。"
+            "en": "Everything in the vision system except electrical control and mechanical design was mine. Taking the MVP to factory testing was a team milestone.",
+            "zh-TW": "視覺系統中，除了電控與機構設計，其餘都由我負責。把 MVP 推進到工廠測試是團隊的里程碑。"
           }
         }
       ],
-      "povHighlights": {
-        "staff": {
-          "en": "Multi-camera 3D measurement at production scale",
-          "zh-TW": "產線規模的多相機 3D 量測",
-          "coreQuestion": {
-            "en": "How do 12 stereo pairs produce one trustworthy measurement?",
-            "zh-TW": "12 組立體相機如何產出一個可信的量測？"
-          },
-          "breakthrough": {
-            "en": "Calibration, stitching and test specifications had to agree before the line could enter factory testing.",
-            "zh-TW": "標定、拼接與測試規格必須彼此一致，產線才能進入工廠測試。"
-          },
-          "verifiedMoat": {
-            "en": "The team advanced the MVP to factory-ready production testing.",
-            "zh-TW": "團隊將 MVP 推進至可在工廠測試的階段。"
-          }
-        },
-        "em": {
-          "en": "Cross-functional work between software and hardware",
-          "zh-TW": "軟硬體之間的跨部門協作",
-          "coreQuestion": {
-            "en": "How do software iteration and hardware tuning stay in step?",
-            "zh-TW": "軟體迭代與硬體調校如何保持同步？"
-          },
-          "breakthrough": {
-            "en": "Test specifications and result analysis gave the hardware partners a concrete target to tune against.",
-            "zh-TW": "測試規格與結果分析，讓硬體夥伴有具體的調整目標。"
-          },
-          "verifiedMoat": {
-            "en": "Reached the production-testing stage before product launch.",
-            "zh-TW": "在產品上市前達到產線測試階段。"
-          }
-        },
-        "recruiter": {
-          "en": "3D measurement, camera calibration, and factory testing",
-          "zh-TW": "3D 量測、相機標定與工廠測試",
-          "coreQuestion": {
-            "en": "What industrial computer-vision work have you done?",
-            "zh-TW": "你做過哪些工業電腦視覺工作？"
-          },
-          "breakthrough": {
-            "en": "C++/Python 3D measurement on a 12-stereo-pair line, after earlier AOI and RealSense measurement roles.",
-            "zh-TW": "在 12 組立體相機產線上做 C++/Python 3D 量測；更早做過 AOI 與 RealSense 量測。"
-          },
-          "verifiedMoat": {
-            "en": "Production-line computer vision at three employers: AOI, RealSense measurement, and 3D measurement.",
-            "zh-TW": "在三家公司做過產線電腦視覺：AOI、RealSense 量測與 3D 量測。"
-          }
-        }
-      },
       "en": {
         "proofTitle": "3D measurement from 12 stereo camera pairs",
-        "summary": "Contributed C++/Python 3D-measurement work to a {cameraPairs}-stereo-camera line; the team advanced the MVP to factory-ready production testing.",
+        "summary": "Owned the vision system of a {cameraPairs}-stereo-camera 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.",
         "result": "MVP to factory-ready testing",
         "scope": "Factory testing",
         "details": [],
-        "boundary": "Team project covering system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners."
+        "boundary": "Electrical control and mechanical design were done by others. The office could not reproduce the site, so field testing happened at the customer's site."
       },
       "zh-TW": {
         "proofTitle": "以 12 組立體相機做 3D 量測",
-        "summary": "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至可在工廠測試的階段。",
+        "summary": "負責 {cameraPairs} 組立體相機 3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。",
         "result": "MVP 推進至可在工廠測試的階段",
         "scope": "工廠產線測試",
         "details": [],
-        "boundary": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
+        "boundary": "電控與機構設計由其他人負責。辦公室無法重現現場，實地測試直接在客戶端進行。"
       }
     },
     {
@@ -510,7 +410,7 @@
         "MAT-CAREER"
       ],
       "en": {
-        "summary": "Developed C# automated optical inspection algorithms for manufacturing lines.",
+        "summary": "Developed C# AOI algorithms for PCB inspection, covering metal, color and hole defects.",
         "details": [],
         "boundary": "Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.",
         "proofTitle": "Optical inspection",
@@ -518,7 +418,7 @@
         "result": "C# AOI inspection algorithms"
       },
       "zh-TW": {
-        "summary": "開發 C# 自動光學檢測演算法，應用於製造產線。",
+        "summary": "開發 PCB 的 C# AOI 檢測演算法，涵蓋金屬、顏色、孔洞等瑕疵類型。",
         "details": [],
         "boundary": "指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。",
         "proofTitle": "光學檢測",
@@ -563,11 +463,27 @@
       ],
       "en": {
         "title": "Independent projects",
-        "text": "Agent Ticket Kanban, a state-machine task dispatcher with a 958-test suite, and windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
+        "text": "Agent Ticket Kanban, a dispatcher that hands tickets to AI agents and marks one DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
       },
       "zh-TW": {
         "title": "獨立專案",
-        "text": "Agent Ticket Kanban 狀態機任務派發系統（958 項測試），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。"
+        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准，才標記為 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。windowphase：上下文注入 CLI，28 次實測輸入 token 減少 69.5%。"
+      }
+    },
+    {
+      "id": "career-exploration",
+      "start": "2024-09",
+      "end": "2025-12",
+      "sourceIds": [
+        "MAT-CAREER"
+      ],
+      "en": {
+        "title": "Career exploration",
+        "text": "Pursued longer-term goals and personal exploration; later prepared for interviews and took online courses."
+      },
+      "zh-TW": {
+        "title": "職涯探索與嘗試",
+        "text": "追求長期目標與個人探索；後段時間準備面試並修習線上課程。"
       }
     },
     {
@@ -612,30 +528,30 @@
       ],
       "triad": {
         "challenge": {
-          "en": "A summary can run longer than the reader has time for, and cutting it down can drop citations.",
-          "zh-TW": "綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。"
+          "en": "Reading a paper first-hand takes hours. A generic summary saves time but loses the paper's own wording and its sources.",
+          "zh-TW": "親自讀一篇論文要好幾個小時；一般摘要省時間，卻丟掉原文的說法與出處。"
         },
         "solution": {
-          "en": "Built a gate that estimates reading time from word count before generation, blocks plans over 5.0 minutes, and switches to a compact route.",
-          "zh-TW": "做了一道閘門：生成前依字數估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線。"
+          "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.",
+          "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。"
         },
         "boundary": {
-          "en": "6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.",
-          "zh-TW": "6.0 至 4.6 分鐘是計算出的閱讀時間預算，不是實測閱讀時間，也不是執行加速。"
+          "en": "Reading time is estimated from word count, not measured; dense or unfamiliar papers take longer.",
+          "zh-TW": "閱讀時間依字數估計，不是實測；艱深或陌生領域的論文會讀更久。"
         }
       },
       "abTransformation": {
         "aInput": {
-          "en": "Research questions produced reading plans longer than the reader had time for",
-          "zh-TW": "研究問題產生的閱讀計畫，比讀者有的時間還長"
+          "en": "Reading papers first-hand takes hours",
+          "zh-TW": "親自讀論文要花好幾個小時"
         },
         "weakestLink": {
-          "en": "No check on reading time before the summary was generated",
-          "zh-TW": "生成綜述之前，沒有檢查閱讀時間"
+          "en": "Generic summaries drop the paper's own wording and its sources",
+          "zh-TW": "一般摘要丟掉原文說法與出處"
         },
         "bOutput": {
-          "en": "The gate blocked the 6.0-min plan (limit 5.0) and switched to a 4.6-min route",
-          "zh-TW": "閘門攔下 6.0 分鐘的計畫（上限 5.0），改走 4.6 分鐘路線"
+          "en": "Reading guides that keep first-hand content and link back to the source",
+          "zh-TW": "保留第一手內容、連回原始出處的導讀摘要"
         }
       },
       "intentContract": {
@@ -652,8 +568,8 @@
           ]
         },
         "failureConditions": {
-          "en": "A plan over 5.0 minutes stops before generation and switches to the compact route (4.6 minutes).",
-          "zh-TW": "超過 5.0 分鐘的計畫在生成前停下，改走精簡路線（4.6 分鐘）。"
+          "en": "The estimate comes from word count, so a dense or unfamiliar paper takes longer than it says.",
+          "zh-TW": "估計只看字數，艱深或陌生領域的論文會比估計讀得更久。"
         }
       },
       "mirrorDuel": [
@@ -668,65 +584,15 @@
           }
         }
       ],
-      "povHighlights": {
-        "staff": {
-          "en": "Reading-time gate that blocks over-length plans before generation",
-          "zh-TW": "在生成前攔下超時計畫的閱讀時間閘門",
-          "coreQuestion": {
-            "en": "How do you keep a multi-step research summary within the reader's time without dropping citations?",
-            "zh-TW": "多步驟的研究綜述，如何不超出讀者的時間，又不漏掉引證？"
-          },
-          "breakthrough": {
-            "en": "Estimated reading minutes from each route's word count, capped plans at 5.0 minutes (6.0 rerouted to 4.6), and checked citations against the source papers.",
-            "zh-TW": "依各路線字數估計閱讀分鐘，計畫上限 5.0 分鐘（6.0 改走 4.6），並將引證與原論文比對。"
-          },
-          "verifiedMoat": {
-            "en": "Over-length plans are blocked before generation; citation sources are recorded with SHA-256 hashes.",
-            "zh-TW": "超時計畫在生成前被攔下；引文來源以 SHA-256 雜湊值記錄。"
-          }
-        },
-        "em": {
-          "en": "Summaries a reader can check against the source paper",
-          "zh-TW": "讀者可以回頭對照原論文的綜述",
-          "coreQuestion": {
-            "en": "How can a reader trust a generated summary of a paper?",
-            "zh-TW": "讀者要怎麼相信自動產生的論文綜述？"
-          },
-          "breakthrough": {
-            "en": "Each claim keeps a citation to its section and table in the source paper; the short briefing and the deep-proof route share the same citations.",
-            "zh-TW": "每個論點都保留原論文的章節與表格出處；簡短導讀與深入推導兩條路線共用同一組引證。"
-          },
-          "verifiedMoat": {
-            "en": "Paper evidence is kept separate from my own inference, and saved artifacts are recorded with SHA-256 hashes.",
-            "zh-TW": "論文證據與我的推論分開呈現；保存的成品以 SHA-256 雜湊值記錄。"
-          }
-        },
-        "recruiter": {
-          "en": "Research summaries sized to the reader's time, with citation checks",
-          "zh-TW": "依讀者時間調整篇幅的研究綜述，附引證檢查",
-          "coreQuestion": {
-            "en": "How can a research summary tool check reading time and citations before it generates anything?",
-            "zh-TW": "研究綜述工具如何在生成前就檢查閱讀時間與引證？"
-          },
-          "breakthrough": {
-            "en": "Built a pre-generation check on estimated reading time, paired with citation extraction checked against paper results such as the ETH3D point-cloud comparison.",
-            "zh-TW": "建立生成前的閱讀時間檢查，並結合引證抽取，與 ETH3D 點雲比較等論文數據核對。"
-          },
-          "verifiedMoat": {
-            "en": "Plans over the limit stop before generation, so the reader gets a summary they can finish.",
-            "zh-TW": "超過上限的計畫在生成前就停下，讀者拿到的是讀得完的綜述。"
-          }
-        }
-      },
       "en": {
-        "summary": "I built bilingual reading routes that turn the same research into a short briefing or a deeper explanation, while keeping sources and inferences distinct.",
+        "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and links back to the source.",
         "evidence": "Personal project · 13 Sep 2026",
         "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
         "action": "Read the Study Atlas case",
         "walkthroughAction": "Try the budget-gate walkthrough"
       },
       "zh-TW": {
-        "summary": "把同一份研究整理成中英雙語、不同深度的閱讀路線，保留來源與推論的區別。",
+        "summary": "把論文整理成好讀的導讀摘要，保留第一手內容並連回原始出處。",
         "evidence": "個人專案 · 2026-09-13",
         "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
         "action": "閱讀 Study Atlas 介紹",
@@ -809,56 +675,6 @@
           }
         }
       ],
-      "povHighlights": {
-        "staff": {
-          "en": "Raw audio kept separate from cleanup",
-          "zh-TW": "原始錄音與清理結果分開保存",
-          "coreQuestion": {
-            "en": "How do you clean up a transcript without risking the original recording?",
-            "zh-TW": "要怎麼清理逐字稿，又不冒險動到原始錄音？"
-          },
-          "breakthrough": {
-            "en": "Stored the raw audio and first transcript apart from the cleanup suggestions.",
-            "zh-TW": "把原始錄音與第一版逐字稿，和清理建議分開存放。"
-          },
-          "verifiedMoat": {
-            "en": "Cleanup never writes over the raw recording.",
-            "zh-TW": "清理不會覆寫原始錄音。"
-          }
-        },
-        "em": {
-          "en": "Checkbox review of each suggested edit",
-          "zh-TW": "逐項勾選審閱每個修改建議",
-          "coreQuestion": {
-            "en": "How can someone clean up a messy transcript quickly and still trust it?",
-            "zh-TW": "要怎麼快速整理凌亂的逐字稿，又能信任結果？"
-          },
-          "breakthrough": {
-            "en": "Suggested removals are highlighted with checkboxes, and the original text stays one tap away.",
-            "zh-TW": "建議刪除的字句以勾選框標出，原始文字隨時可以對照。"
-          },
-          "verifiedMoat": {
-            "en": "Every text change is one the user accepted.",
-            "zh-TW": "每一處文字修改都經過使用者確認。"
-          }
-        },
-        "recruiter": {
-          "en": "On-device Android prototype with reviewable cleanup",
-          "zh-TW": "可審閱清理結果的 Android 裝置端原型",
-          "coreQuestion": {
-            "en": "How does the app keep voice data private and the original transcript intact?",
-            "zh-TW": "這個 app 如何保護語音資料，並保留原始逐字稿？"
-          },
-          "breakthrough": {
-            "en": "App-private storage for the audio, on-device speech recognition, and cleanup that needs explicit approval.",
-            "zh-TW": "音訊放在 app 私有儲存區，語音辨識在裝置上執行，清理需要明確確認。"
-          },
-          "verifiedMoat": {
-            "en": "Audio is checked with a SHA-256 hash before speech recognition runs.",
-            "zh-TW": "語音辨識前，以 SHA-256 雜湊值檢查音訊。"
-          }
-        }
-      },
       "en": {
         "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
         "evidence": "Personal project · Android prototype",

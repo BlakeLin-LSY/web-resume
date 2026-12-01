@@ -74,56 +74,6 @@
       }
     }
   ],
-  "povHighlights": {
-    "staff": {
-      "en": "Raw audio kept separate from cleanup",
-      "zh-TW": "原始錄音與清理結果分開保存",
-      "coreQuestion": {
-        "en": "How do you clean up a transcript without risking the original recording?",
-        "zh-TW": "要怎麼清理逐字稿，又不冒險動到原始錄音？"
-      },
-      "breakthrough": {
-        "en": "Stored the raw audio and first transcript apart from the cleanup suggestions.",
-        "zh-TW": "把原始錄音與第一版逐字稿，和清理建議分開存放。"
-      },
-      "verifiedMoat": {
-        "en": "Cleanup never writes over the raw recording.",
-        "zh-TW": "清理不會覆寫原始錄音。"
-      }
-    },
-    "em": {
-      "en": "Checkbox review of each suggested edit",
-      "zh-TW": "逐項勾選審閱每個修改建議",
-      "coreQuestion": {
-        "en": "How can someone clean up a messy transcript quickly and still trust it?",
-        "zh-TW": "要怎麼快速整理凌亂的逐字稿，又能信任結果？"
-      },
-      "breakthrough": {
-        "en": "Suggested removals are highlighted with checkboxes, and the original text stays one tap away.",
-        "zh-TW": "建議刪除的字句以勾選框標出，原始文字隨時可以對照。"
-      },
-      "verifiedMoat": {
-        "en": "Every text change is one the user accepted.",
-        "zh-TW": "每一處文字修改都經過使用者確認。"
-      }
-    },
-    "recruiter": {
-      "en": "On-device Android prototype with reviewable cleanup",
-      "zh-TW": "可審閱清理結果的 Android 裝置端原型",
-      "coreQuestion": {
-        "en": "How does the app keep voice data private and the original transcript intact?",
-        "zh-TW": "這個 app 如何保護語音資料，並保留原始逐字稿？"
-      },
-      "breakthrough": {
-        "en": "App-private storage for the audio, on-device speech recognition, and cleanup that needs explicit approval.",
-        "zh-TW": "音訊放在 app 私有儲存區，語音辨識在裝置上執行，清理需要明確確認。"
-      },
-      "verifiedMoat": {
-        "en": "Audio is checked with a SHA-256 hash before speech recognition runs.",
-        "zh-TW": "語音辨識前，以 SHA-256 雜湊值檢查音訊。"
-      }
-    }
-  },
   "en": {
     "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
     "evidence": "Personal project · Android prototype",

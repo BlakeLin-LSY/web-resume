@@ -8,11 +8,27 @@
     ],
     "en": {
       "title": "Independent projects",
-      "text": "Agent Ticket Kanban, a state-machine task dispatcher with a 958-test suite, and windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
+      "text": "Agent Ticket Kanban, a dispatcher that hands tickets to AI agents and marks one DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
     },
     "zh-TW": {
       "title": "獨立專案",
-      "text": "Agent Ticket Kanban 狀態機任務派發系統（958 項測試），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。"
+      "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准，才標記為 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。windowphase：上下文注入 CLI，28 次實測輸入 token 減少 69.5%。"
+    }
+  },
+  {
+    "id": "career-exploration",
+    "start": "2024-09",
+    "end": "2025-12",
+    "sourceIds": [
+      "MAT-CAREER"
+    ],
+    "en": {
+      "title": "Career exploration",
+      "text": "Pursued longer-term goals and personal exploration; later prepared for interviews and took online courses."
+    },
+    "zh-TW": {
+      "title": "職涯探索與嘗試",
+      "text": "追求長期目標與個人探索；後段時間準備面試並修習線上課程。"
     }
   },
   {

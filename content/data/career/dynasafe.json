@@ -9,8 +9,8 @@
   ],
   "triad": {
     "challenge": {
-      "en": "A PhysicsNeMo training workflow for data-center heat-flow simulation spent much of its time with the GPU waiting for data.",
-      "zh-TW": "資料中心熱流模擬的 PhysicsNeMo 訓練流程中，GPU 有大量時間在等待資料。"
+      "en": "One training epoch of a PhysicsNeMo data-center heat-flow model took 3 hours, with the GPU mostly waiting for data.",
+      "zh-TW": "PhysicsNeMo 資料中心熱流模型訓練一個 epoch 要 3 小時，GPU 大部分時間在等資料。"
     },
     "solution": {
       "en": "Scoped the OpenFOAM data-generation dependency, traced the slowdown to the demo's data-format loader, set the optimization direction, and reviewed a Claude-assisted loader rewrite.",
@@ -23,16 +23,16 @@
   },
   "abTransformation": {
     "aInput": {
-      "en": "GPU idle time during CFD surrogate training",
-      "zh-TW": "CFD 代理模型訓練期間 GPU 閒置"
+      "en": "A 3-hour training epoch with the GPU mostly idle",
+      "zh-TW": "訓練一個 epoch 要 3 小時，GPU 大多閒置"
     },
     "weakestLink": {
       "en": "The demo's loader for the simulation data format",
       "zh-TW": "範例中模擬資料格式的載入器"
     },
     "bOutput": {
-      "en": "Training and data streaming took less time, and the GPU waited less",
-      "zh-TW": "訓練與資料串流耗時縮短，GPU 等待變少"
+      "en": "An epoch dropped from 3 hours to 18–20 minutes",
+      "zh-TW": "一個 epoch 從 3 小時降到 18–20 分鐘"
     }
   },
   "intentContract": {
@@ -72,79 +72,29 @@
         "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
       },
       "defense": {
-        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
+        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
+        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
       }
     }
   ],
-  "povHighlights": {
-    "staff": {
-      "en": "Finding the stage that limited training",
-      "zh-TW": "找出限制訓練速度的那一段",
-      "coreQuestion": {
-        "en": "Is a slow training run a model problem or a data-path problem?",
-        "zh-TW": "訓練慢，是模型的問題，還是資料路徑的問題？"
-      },
-      "breakthrough": {
-        "en": "Traced GPU idle time to the simulation-data loader and set the direction for a Claude-assisted rewrite.",
-        "zh-TW": "把 GPU 閒置追到模擬資料載入器，並決定 Claude 協助改寫的方向。"
-      },
-      "verifiedMoat": {
-        "en": "Overall training time, data-streaming time, and GPU idle time dropped after the loader change.",
-        "zh-TW": "載入器改寫後，整體訓練、資料串流耗時與 GPU 閒置都下降。"
-      }
-    },
-    "em": {
-      "en": "Bottleneck diagnosis and code-change review",
-      "zh-TW": "瓶頸診斷與程式修改審查",
-      "coreQuestion": {
-        "en": "How do you use an AI coding agent without losing control of the result?",
-        "zh-TW": "使用 AI coding agent 時，如何仍掌握結果？"
-      },
-      "breakthrough": {
-        "en": "I kept problem definition, direction and acceptance; the agent made the code change.",
-        "zh-TW": "問題定義、方向與驗收由我負責；程式修改由 agent 執行。"
-      },
-      "verifiedMoat": {
-        "en": "Raised the data-validation risk to management instead of reporting a fast model as a finished one.",
-        "zh-TW": "向主管提出資料驗證風險，而不是把訓練變快當成完成。"
-      }
-    },
-    "recruiter": {
-      "en": "Physics background applied to an unfamiliar ML domain",
-      "zh-TW": "物理背景應用於陌生的 ML 領域",
-      "coreQuestion": {
-        "en": "How quickly can you become useful in an unfamiliar domain?",
-        "zh-TW": "進入陌生領域後，你多快能有產出？"
-      },
-      "breakthrough": {
-        "en": "Learned OpenFOAM data generation and PhysicsNeMo training, then built and adapted a Morpheus PCAP anomaly workflow, each within about a month.",
-        "zh-TW": "學會 OpenFOAM 資料生成與 PhysicsNeMo 訓練，也建立並調整 Morpheus PCAP 異常偵測流程，各約一個月內完成。"
-      },
-      "verifiedMoat": {
-        "en": "Two working workflows, documented and handed off.",
-        "zh-TW": "兩條可運作的流程，已文件化並完成交接。"
-      }
-    }
-  },
   "en": {
     "proofTitle": "Training data-path diagnosis",
-    "summary": "Traced GPU idle time in a PhysicsNeMo training run to its data loader; reviewed a Claude-assisted rewrite.",
-    "result": "GPU idle time traced to the loader",
+    "summary": "Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.",
+    "result": "Epoch: 3 h to 18–20 min",
     "scope": "Model training",
     "details": [
-      "Ran and adapted PhysicsNeMo training for an OpenFOAM data-center heat-flow use case.",
+      "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.",
       "Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted."
     ],
     "boundary": "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input."
   },
   "zh-TW": {
     "proofTitle": "訓練資料路徑診斷",
-    "summary": "把 PhysicsNeMo 訓練的 GPU 閒置追到資料載入器，並審查 Claude 協助完成的改寫。",
-    "result": "GPU 閒置定位到資料載入器",
+    "summary": "把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。",
+    "result": "每個 epoch：3 小時降到 18–20 分鐘",
     "scope": "模型訓練",
     "details": [
-      "針對 OpenFOAM 資料中心熱流案例，執行並調整 PhysicsNeMo 訓練流程。",
+      "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。",
       "提出模型可信之前，模擬資料需要熱流專家確認。"
     ],
     "boundary": "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。"

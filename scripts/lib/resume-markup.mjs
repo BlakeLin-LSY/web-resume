@@ -9,7 +9,6 @@ import { renderArchitectureDuel } from "../generators/components/architecture-du
 import {
   orchestrateResumePage,
   fallbackTriads,
-  renderPovBadges,
   renderAbRibbon,
   localize,
   period
@@ -25,7 +24,6 @@ export {
   renderIntentContract,
   renderArchitectureDuel,
   fallbackTriads,
-  renderPovBadges,
   renderAbRibbon,
   localize,
   period

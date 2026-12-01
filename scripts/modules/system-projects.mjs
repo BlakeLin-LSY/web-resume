@@ -13,7 +13,6 @@ export function renderSystemProjectsModule({
   language,
   caseHref,
   renderAbRibbon,
-  renderPovBadges,
   notes,
   prefix
 }) {
@@ -27,10 +26,9 @@ export function renderSystemProjectsModule({
     const visual = id === "study-atlas" ? renderCircuitBreakerSvg(language) : id === "transcribe-for-x" ? renderDualTrackSvg(language) : "";
     const kicker = e(blurb[language].evidence);
     const badge = id === "study-atlas"
-      ? (isEn ? "Calculated reading time 6.0 → 4.6 min" : "計算閱讀時間 6.0 → 4.6 分鐘")
+      ? (isEn ? "Source-linked reading guides" : "附出處的導讀摘要")
       : (isEn ? "Raw audio kept · edits need approval" : "原始錄音保留 · 修改需確認");
     const abRibbon = renderAbRibbon(blurb, language, copy);
-    const pov = renderPovBadges(blurb, language, copy);
     const contract = renderIntentContract(blurb.intentContract, language, copy);
     const duel = renderArchitectureDuel(blurb.mirrorDuel, language, copy);
 
@@ -58,7 +56,6 @@ export function renderSystemProjectsModule({
           <p class="resume-triad-text">${e(triad.boundary[language])}</p>
         </div>
       </div>
-      ${pov}
       ${contract}
       ${duel}
       <div class="resume-block-actions resume-human-view">

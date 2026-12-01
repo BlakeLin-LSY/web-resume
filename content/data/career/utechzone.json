@@ -8,7 +8,7 @@
     "MAT-CAREER"
   ],
   "en": {
-    "summary": "Developed C# automated optical inspection algorithms for manufacturing lines.",
+    "summary": "Developed C# AOI algorithms for PCB inspection, covering metal, color and hole defects.",
     "details": [],
     "boundary": "Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.",
     "proofTitle": "Optical inspection",
@@ -16,7 +16,7 @@
     "result": "C# AOI inspection algorithms"
   },
   "zh-TW": {
-    "summary": "開發 C# 自動光學檢測演算法，應用於製造產線。",
+    "summary": "開發 PCB 的 C# AOI 檢測演算法，涵蓋金屬、顏色、孔洞等瑕疵類型。",
     "details": [],
     "boundary": "指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。",
     "proofTitle": "光學檢測",

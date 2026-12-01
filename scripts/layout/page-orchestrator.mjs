@@ -26,66 +26,6 @@ export const period = (start, end, language) => {
 // Every rendered case carries its own triad in content/data; no fallback copy is kept here.
 export const fallbackTriads = {};
 
-export function renderPovBadges(item, language, copy) {
-  if (!item || !item.povHighlights) return "";
-  const isEn = language === "en";
-  const e = escapeHtml;
-  const povs = item.povHighlights;
-
-  const roles = [
-    {
-      id: "staff",
-      pill: isEn ? "ARCHITECT PERSPECTIVE" : "系統架構師視角",
-      title: isEn ? "How it works" : "運作方式"
-    },
-    {
-      id: "em",
-      pill: isEn ? "ENG LEAD PERSPECTIVE" : "工程主管視角",
-      title: isEn ? "How it was delivered" : "交付方式"
-    },
-    {
-      id: "recruiter",
-      pill: isEn ? "CTO / FOUNDER PERSPECTIVE" : "CTO / 創辦人視角",
-      title: isEn ? "Scope and value" : "範圍與價值"
-    }
-  ];
-
-  return `<details class="resume-duel-drawer resume-human-view" data-pov-drawer>
-  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">${isEn ? "Three reviewer perspectives" : "三種審查視角"}</span><span class="resume-duel-pill">${e([copy[language].lensStaffShort, copy[language].lensEmShort, copy[language].lensRecruiterShort].join(" · "))}</span></span></summary>
-  <div class="resume-pov-stack">
-    ${roles.map(r => {
-      const data = povs[r.id];
-      if (!data) return "";
-      const text = data[language] || data.en || "";
-      const q = data.coreQuestion ? (data.coreQuestion[language] || data.coreQuestion.en) : "";
-      const b = data.breakthrough ? (data.breakthrough[language] || data.breakthrough.en) : "";
-      const m = data.verifiedMoat ? (data.verifiedMoat[language] || data.verifiedMoat.en) : "";
-
-      return `<div class="resume-pov-badge resume-pov-card" data-pov="${r.id}">
-        <div class="resume-pov-card-header">
-          <span class="resume-pov-pill">${e(r.pill)}</span>
-          <span class="resume-pov-role-title">${e(r.title)}</span>
-        </div>
-        ${q ? `<div class="resume-pov-grid">
-          <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">${e(copy[language].lensCoreQuestion || (isEn ? "Core question" : "核心問題"))}</span>
-            <p class="resume-pov-desc">${e(q)}</p>
-          </div>
-          <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">${e(copy[language].lensBreakthrough || (isEn ? "Approach" : "做法"))}</span>
-            <p class="resume-pov-desc">${e(b)}</p>
-          </div>
-          <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">${e(copy[language].lensVerifiedMoat || (isEn ? "Result" : "結果"))}</span>
-            <p class="resume-pov-desc">${e(m)}</p>
-          </div>
-        </div>` : `<p class="resume-pov-text">${e(text)}</p>`}
-      </div>`;
-    }).join("")}
-  </div>
-</details>`;
-}
-
 export function renderAbRibbon(item, language, copy) {
   if (!item || !item.abTransformation) return "";
   const e = escapeHtml;
@@ -149,7 +89,6 @@ export function orchestrateResumePage({
       metric,
       period,
       renderAbRibbon,
-      renderPovBadges
     }),
     "system-projects": (lang) => renderSystemProjectsModule({
       profile,
@@ -161,7 +100,6 @@ export function orchestrateResumePage({
       language: lang,
       caseHref,
       renderAbRibbon,
-      renderPovBadges,
       notes,
       prefix
     }),

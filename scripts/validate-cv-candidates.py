@@ -23,6 +23,7 @@ def inspect_text(text):
         profile['identity']['role'],
         profile['contact']['email'],
         'github.com/BlakeLin-LSY',
+        'linkedin.com/in/ssu-yuan-lin',
         'blakelin-lsy.github.io/web-resume',
         'Study Atlas',
         'Transcribe-for-X',
@@ -44,7 +45,7 @@ def inspect_text(text):
     for value in expected:
         if normalize(value) not in normalized:
             raise ValueError('Missing CV fact: ' + value)
-    for forbidden in ['/mnt/', '/home/', 'linkedin.com', 'career-ops-repo']:
+    for forbidden in ['/mnt/', '/home/', 'career-ops-repo']:
         if forbidden in text:
             raise ValueError('Non-public CV field: ' + forbidden)
     if '{' in text or '}' in text:
