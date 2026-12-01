@@ -19,7 +19,7 @@ export function renderTopologySvg(options = {}, language = "en") {
   const caption = l(options.caption || "");
   const ariaLabel = l(options.ariaLabel || title);
 
-  const markerId = options.markerId || "arrow-refined";
+  const markerId = `${options.markerId || "arrow-refined"}-${language}`;
 
   return `<div class="resume-diagram-container resume-human-view">
     <div class="resume-diagram-header">
@@ -53,7 +53,6 @@ export function renderTopologySvg(options = {}, language = "en") {
         <!-- Connector 1 -->
         <g class="resume-connector">
           <line x1="175" y1="80" x2="209" y2="80" class="resume-flow-line" marker-end="url(#${markerId})"/>
-          <text x="192" y="72" class="resume-flow-label" text-anchor="middle">${isEn ? "Calibration" : "幾何標定"}</text>
         </g>
 
         <!-- Stage 2: Optical Calibration (Multi-camera optimization) -->
@@ -71,7 +70,6 @@ export function renderTopologySvg(options = {}, language = "en") {
         <!-- Connector 2 -->
         <g class="resume-connector">
           <line x1="365" y1="80" x2="399" y2="80" class="resume-flow-line" marker-end="url(#${markerId})"/>
-          <text x="382" y="72" class="resume-flow-label" text-anchor="middle">${isEn ? "Rectify" : "極線校正"}</text>
         </g>
 
         <!-- Stage 3: 3D Engine & Disparity Mapping -->
@@ -89,7 +87,6 @@ export function renderTopologySvg(options = {}, language = "en") {
         <!-- Connector 3 -->
         <g class="resume-connector">
           <line x1="570" y1="80" x2="604" y2="80" class="resume-flow-line" marker-end="url(#${markerId})"/>
-          <text x="587" y="72" class="resume-flow-label" text-anchor="middle">${isEn ? "Stitching" : "視野拼接"}</text>
         </g>
 
         <!-- Stage 4: Large FOV Stitching & Factory Testing -->
@@ -97,7 +94,7 @@ export function renderTopologySvg(options = {}, language = "en") {
           <rect x="605" y="14" width="145" height="132" rx="8" class="resume-node-box resume-node-highlight"/>
           <rect x="613" y="22" width="90" height="18" rx="4" class="resume-node-pill resume-pill-highlight"/>
           <text x="658" y="34" class="resume-pill-text" text-anchor="middle">${isEn ? "FACTORY READY" : "產線就緒"}</text>
-          <text x="677" y="60" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Large FOV Stitching" : "大視野影像拼接"}</text>
+          <text x="677" y="60" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "FOV Stitching" : "大視野影像拼接"}</text>
           <text x="677" y="78" class="resume-node-subtitle" text-anchor="middle">${isEn ? "Multi-View Alignment" : "多視角對齊"}</text>
           <line x1="620" y1="92" x2="735" y2="92" class="resume-node-divider"/>
           <text x="677" y="110" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Factory-Ready Testing" : "工廠產線上線實測"}</text>

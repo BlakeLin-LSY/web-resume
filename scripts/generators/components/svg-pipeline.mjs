@@ -25,7 +25,7 @@ export function renderPipelineSvg(options = {}, language = "en") {
   const lane1 = options.lanes?.[0];
   const lane2 = options.lanes?.[1];
 
-  const arrowDynaId = options.arrowId || "arrow-dyna";
+  const arrowDynaId = `${options.arrowId || "arrow-dyna"}-${language}`;
   const arrowAlertId = `${arrowDynaId}-alert`;
 
   return `<div class="resume-diagram-container resume-human-view">

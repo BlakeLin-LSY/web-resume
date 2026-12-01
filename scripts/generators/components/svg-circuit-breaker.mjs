@@ -17,7 +17,7 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
   const badge = l(options.badge || (isEn ? "TALK Contract 1.8" : "TALK 契約 1.8"));
   const title = l(options.title || (isEn ? "Dynamic Budget Guardrail & Synthesis Rerouting" : "TALK 契約 1.8：預算閘門攔截與精簡重導向"));
   const ariaLabel = l(options.ariaLabel || (isEn ? "TALK Contract 1.8 Budget Guardrail Circuit Breaker" : "TALK 契約 1.8 預算閘門架構"));
-  const markerId = options.markerId || "arrow-atlas";
+  const markerId = `${options.markerId || "arrow-atlas"}-${language}`;
 
   const monograph = options.monograph;
 
@@ -156,7 +156,7 @@ export function renderDualTrackSvg(options = {}, language = "en") {
   const badge = l(options.badge || (isEn ? "Zero-Data-Loss Architecture" : "零資料滅失架構"));
   const title = l(options.title || (isEn ? "Immutable Raw Audio vs. User-Approved Speculative Cleanup" : "原始錄音唯讀保真 vs. 顯式確認語意修訂雙軌架構"));
   const ariaLabel = l(options.ariaLabel || (isEn ? "Transcribe-for-X Dual-Track Architecture" : "Transcribe-for-X 雙軌保真架構"));
-  const markerId = options.markerId || "arrow-tfx";
+  const markerId = `${options.markerId || "arrow-tfx"}-${language}`;
   const caption = l(options.caption || "");
 
   return `<div class="resume-diagram-container resume-human-view">
@@ -191,7 +191,7 @@ export function renderDualTrackSvg(options = {}, language = "en") {
         <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="160" y="14" width="245" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
-          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Track 1: Raw Audio & ASR Ground Truth" : "軌道 1：原始音訊與真實基底"}</text>
+          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Raw Audio Archive" : "軌道 1：原始音訊與真實基底"}</text>
           <text x="282" y="52" class="resume-node-detail" text-anchor="middle">${isEn ? "Scoped Storage Sandbox" : "專有沙盒儲存 · 唯讀保護"}</text>
           <text x="282" y="66" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Byte-for-byte immutable archive" : "逐位元不可變封存"}</text>
         </g>
@@ -199,7 +199,7 @@ export function renderDualTrackSvg(options = {}, language = "en") {
         <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="450" y="14" width="165" height="62" rx="6" class="resume-node-box"/>
-          <text x="532" y="38" class="resume-node-title" text-anchor="middle">${isEn ? "Permanent Ground Truth" : "永久真實基底"}</text>
+          <text x="532" y="38" class="resume-node-title" text-anchor="middle">${isEn ? "ASR Transcript" : "永久真實基底"}</text>
           <text x="532" y="56" class="resume-node-detail" text-anchor="middle">${isEn ? "Verbatim Transcript Log" : "逐字稿校驗紀錄"}</text>
         </g>
 
@@ -207,7 +207,7 @@ export function renderDualTrackSvg(options = {}, language = "en") {
         <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="160" y="104" width="245" height="62" rx="6" class="resume-node-box"/>
-          <text x="282" y="126" class="resume-node-title" text-anchor="middle">${isEn ? "Track 2: Non-Destructive Diff Engine" : "軌道 2：非破壞性差分引擎"}</text>
+          <text x="282" y="126" class="resume-node-title" text-anchor="middle">${isEn ? "Cleanup Suggestions" : "軌道 2：非破壞性差分引擎"}</text>
           <text x="282" y="142" class="resume-node-detail" text-anchor="middle">${isEn ? "Non-destructive candidate overlays" : "非破壞性候選修訂文字層"}</text>
           <text x="282" y="156" class="resume-node-detail" text-anchor="middle">${isEn ? "Zero in-place file mutation" : "零原地檔案覆寫風險"}</text>
         </g>

@@ -76,7 +76,7 @@ html:not(.resume-enhanced) .resume-header{position:static}
 .resume-invariants-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .resume-invariant-card{background:var(--resume-panel);border:1px solid var(--resume-border);border-radius:12px;padding:18px 22px;border-left:3px solid var(--resume-accent);display:flex;flex-direction:column;gap:8px}
 .resume-invariant-top{display:flex;align-items:center;gap:10px}
-.resume-invariant-num{font-size:.82rem;font-weight:800;color:var(--resume-accent);font-family:monospace}
+.resume-invariant-num{flex-shrink:0;font-size:.82rem;font-weight:800;color:var(--resume-accent);font-family:monospace}
 .resume-invariant-name{font-size:1rem;font-weight:700;color:var(--resume-text);margin:0}
 .resume-invariant-rule{font-size:.84rem;line-height:1.52;color:var(--resume-muted);margin:0}
 
@@ -314,6 +314,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 @media(max-width:600px){
   .resume-view-modes button{padding:2px 7px;min-height:30px;font-size:.71rem}
   .resume-diagram-container{padding:14px 12px}
+  .resume-svg-diagram{min-width:640px}
   .resume-focal-block{padding:20px 14px;border-radius:12px}
   .resume-block-title{font-size:1.18rem}
   .resume-benchmark-card{padding:12px}

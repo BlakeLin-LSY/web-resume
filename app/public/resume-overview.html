@@ -81,7 +81,7 @@ html:not(.resume-enhanced) .resume-header{position:static}
 .resume-invariants-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .resume-invariant-card{background:var(--resume-panel);border:1px solid var(--resume-border);border-radius:12px;padding:18px 22px;border-left:3px solid var(--resume-accent);display:flex;flex-direction:column;gap:8px}
 .resume-invariant-top{display:flex;align-items:center;gap:10px}
-.resume-invariant-num{font-size:.82rem;font-weight:800;color:var(--resume-accent);font-family:monospace}
+.resume-invariant-num{flex-shrink:0;font-size:.82rem;font-weight:800;color:var(--resume-accent);font-family:monospace}
 .resume-invariant-name{font-size:1rem;font-weight:700;color:var(--resume-text);margin:0}
 .resume-invariant-rule{font-size:.84rem;line-height:1.52;color:var(--resume-muted);margin:0}
 
@@ -319,6 +319,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 @media(max-width:600px){
   .resume-view-modes button{padding:2px 7px;min-height:30px;font-size:.71rem}
   .resume-diagram-container{padding:14px 12px}
+  .resume-svg-diagram{min-width:640px}
   .resume-focal-block{padding:20px 14px;border-radius:12px}
   .resume-block-title{font-size:1.18rem}
   .resume-benchmark-card{padding:12px}
@@ -508,7 +509,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-hero-grid">
       <div class="resume-hero-left">
         <p class="resume-role">AI Software Engineer</p>
-        <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">Blake Lin</span></h1>
+        <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">林思遠</span></h1>
         <p class="resume-lead">具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師，目前專注於可檢驗的 AI agent 工作流程。物理訓練讓我先找出真正的瓶頸，再動手最佳化。</p>
         <p class="resume-note">3 年以上專業工程經驗 · 物理學碩士</p>
         <div class="resume-actions">
@@ -670,10 +671,10 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 160" role="img" aria-label="PhysicsNeMo Data-Loader Diagnosis" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-dyna" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-dyna-en" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
-          <marker id="arrow-dyna-alert" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-dyna-en-alert" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" fill="#c25953"/>
           </marker>
         </defs>
@@ -688,7 +689,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="190" y1="44" x2="239" y2="44" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-dyna-alert)"/>
+          <line x1="190" y1="44" x2="239" y2="44" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-dyna-en-alert)"/>
           <text x="215" y="38" class="resume-flow-label resume-text-alert" text-anchor="middle">Inspect</text>
         </g>
 
@@ -699,7 +700,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="550" y1="44" x2="589" y2="44" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="550" y1="44" x2="589" y2="44" class="resume-flow-line" marker-end="url(#arrow-dyna-en)"/>
         </g>
 
         <g class="resume-node-group">
@@ -718,7 +719,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="190" y1="116" x2="239" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="190" y1="116" x2="239" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna-en)"/>
           <text x="215" y="110" class="resume-flow-label resume-stat-green" text-anchor="middle">Review</text>
         </g>
 
@@ -729,7 +730,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="550" y1="116" x2="589" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="550" y1="116" x2="589" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna-en)"/>
         </g>
 
         <g class="resume-node-group">
@@ -912,7 +913,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 160" role="img" aria-label="Large FOV Stereo 3D Metrology Architecture" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-refined" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-refined-en" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -931,8 +932,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 1 -->
         <g class="resume-connector">
-          <line x1="175" y1="80" x2="209" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="192" y="72" class="resume-flow-label" text-anchor="middle">Calibration</text>
+          <line x1="175" y1="80" x2="209" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-en)"/>
         </g>
 
         <!-- Stage 2: Optical Calibration (Multi-camera optimization) -->
@@ -949,8 +949,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 2 -->
         <g class="resume-connector">
-          <line x1="365" y1="80" x2="399" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="382" y="72" class="resume-flow-label" text-anchor="middle">Rectify</text>
+          <line x1="365" y1="80" x2="399" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-en)"/>
         </g>
 
         <!-- Stage 3: 3D Engine & Disparity Mapping -->
@@ -967,8 +966,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 3 -->
         <g class="resume-connector">
-          <line x1="570" y1="80" x2="604" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="587" y="72" class="resume-flow-label" text-anchor="middle">Stitching</text>
+          <line x1="570" y1="80" x2="604" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-en)"/>
         </g>
 
         <!-- Stage 4: Large FOV Stitching & Factory Testing -->
@@ -976,7 +974,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <rect x="605" y="14" width="145" height="132" rx="8" class="resume-node-box resume-node-highlight"/>
           <rect x="613" y="22" width="90" height="18" rx="4" class="resume-node-pill resume-pill-highlight"/>
           <text x="658" y="34" class="resume-pill-text" text-anchor="middle">FACTORY READY</text>
-          <text x="677" y="60" class="resume-node-title resume-title-highlight" text-anchor="middle">Large FOV Stitching</text>
+          <text x="677" y="60" class="resume-node-title resume-title-highlight" text-anchor="middle">FOV Stitching</text>
           <text x="677" y="78" class="resume-node-subtitle" text-anchor="middle">Multi-View Alignment</text>
           <line x1="620" y1="92" x2="735" y2="92" class="resume-node-divider"/>
           <text x="677" y="110" class="resume-node-detail resume-stat-green" text-anchor="middle">Factory-Ready Testing</text>
@@ -1192,10 +1190,10 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 160" role="img" aria-label="PhysicsNeMo 資料載入器診斷" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-dyna" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-dyna-zh-TW" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
-          <marker id="arrow-dyna-alert" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-dyna-zh-TW-alert" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" fill="#c25953"/>
           </marker>
         </defs>
@@ -1210,7 +1208,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="190" y1="44" x2="239" y2="44" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-dyna-alert)"/>
+          <line x1="190" y1="44" x2="239" y2="44" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-dyna-zh-TW-alert)"/>
           <text x="215" y="38" class="resume-flow-label resume-text-alert" text-anchor="middle">調查</text>
         </g>
 
@@ -1221,7 +1219,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="550" y1="44" x2="589" y2="44" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="550" y1="44" x2="589" y2="44" class="resume-flow-line" marker-end="url(#arrow-dyna-zh-TW)"/>
         </g>
 
         <g class="resume-node-group">
@@ -1240,7 +1238,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="190" y1="116" x2="239" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="190" y1="116" x2="239" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna-zh-TW)"/>
           <text x="215" y="110" class="resume-flow-label resume-stat-green" text-anchor="middle">審查</text>
         </g>
 
@@ -1251,7 +1249,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <g class="resume-connector">
-          <line x1="550" y1="116" x2="589" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna)"/>
+          <line x1="550" y1="116" x2="589" y2="116" class="resume-flow-line" marker-end="url(#arrow-dyna-zh-TW)"/>
         </g>
 
         <g class="resume-node-group">
@@ -1434,7 +1432,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 160" role="img" aria-label="高空大視野立體 3D 量測管線拓撲" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-refined" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-refined-zh-TW" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -1453,8 +1451,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 1 -->
         <g class="resume-connector">
-          <line x1="175" y1="80" x2="209" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="192" y="72" class="resume-flow-label" text-anchor="middle">幾何標定</text>
+          <line x1="175" y1="80" x2="209" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-zh-TW)"/>
         </g>
 
         <!-- Stage 2: Optical Calibration (Multi-camera optimization) -->
@@ -1471,8 +1468,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 2 -->
         <g class="resume-connector">
-          <line x1="365" y1="80" x2="399" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="382" y="72" class="resume-flow-label" text-anchor="middle">極線校正</text>
+          <line x1="365" y1="80" x2="399" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-zh-TW)"/>
         </g>
 
         <!-- Stage 3: 3D Engine & Disparity Mapping -->
@@ -1489,8 +1485,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 
         <!-- Connector 3 -->
         <g class="resume-connector">
-          <line x1="570" y1="80" x2="604" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined)"/>
-          <text x="587" y="72" class="resume-flow-label" text-anchor="middle">視野拼接</text>
+          <line x1="570" y1="80" x2="604" y2="80" class="resume-flow-line" marker-end="url(#arrow-refined-zh-TW)"/>
         </g>
 
         <!-- Stage 4: Large FOV Stitching & Factory Testing -->
@@ -1710,7 +1705,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 170" role="img" aria-label="TALK Contract 1.8 Budget Guardrail Circuit Breaker" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-atlas" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-atlas-en" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -1727,7 +1722,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Connector to Gate -->
-        <line x1="140" y1="83" x2="174" y2="83" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <line x1="140" y1="83" x2="174" y2="83" class="resume-flow-line" marker-end="url(#arrow-atlas-en)"/>
 
         <!-- Stage 2: Budget Gate -->
         <g class="resume-node-group">
@@ -1742,7 +1737,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Branch A (Top): Circuit Breaker Reject -->
-        <path d="M 330 65 Q 355 65 375 42" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-atlas)"/>
+        <path d="M 330 65 Q 355 65 375 42" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-atlas-en)"/>
         <g class="resume-node-group">
           <rect x="380" y="12" width="175" height="60" rx="6" class="resume-node-box resume-node-alert"/>
           <text x="467" y="32" class="resume-node-title resume-text-alert" text-anchor="middle">Plan 1: Deep Survey</text>
@@ -1751,7 +1746,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Branch B (Bottom): Adaptive Reroute -->
-        <path d="M 330 100 Q 355 100 375 118" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <path d="M 330 100 Q 355 100 375 118" class="resume-flow-line" marker-end="url(#arrow-atlas-en)"/>
         <g class="resume-node-group">
           <rect x="380" y="88" width="175" height="66" rx="6" class="resume-node-box resume-node-highlight"/>
           <text x="467" y="108" class="resume-node-title resume-title-highlight" text-anchor="middle">Reroute: T5-Compact</text>
@@ -1760,7 +1755,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Connector from Reroute to Output -->
-        <path d="M 555 121 Q 575 121 590 85" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <path d="M 555 121 Q 575 121 590 85" class="resume-flow-line" marker-end="url(#arrow-atlas-en)"/>
 
         <!-- Stage 3: Verified Output -->
         <g class="resume-node-group">
@@ -1971,7 +1966,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 180" role="img" aria-label="Transcribe-for-X Dual-Track Architecture" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-tfx" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-tfx-en" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -1988,31 +1983,31 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">IMMUTABLE ISOLATION BOUNDARY · RAW AUDIO SANDBOXED FROM EDITS</text>
 
         <!-- Track 1: Immutable (Top) -->
-        <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
         <g class="resume-node-group">
           <rect x="160" y="14" width="245" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
-          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">Track 1: Raw Audio & ASR Ground Truth</text>
+          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">Raw Audio Archive</text>
           <text x="282" y="52" class="resume-node-detail" text-anchor="middle">Scoped Storage Sandbox</text>
           <text x="282" y="66" class="resume-node-detail resume-stat-green" text-anchor="middle">Byte-for-byte immutable archive</text>
         </g>
 
-        <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
         <g class="resume-node-group">
           <rect x="450" y="14" width="165" height="62" rx="6" class="resume-node-box"/>
-          <text x="532" y="38" class="resume-node-title" text-anchor="middle">Permanent Ground Truth</text>
+          <text x="532" y="38" class="resume-node-title" text-anchor="middle">ASR Transcript</text>
           <text x="532" y="56" class="resume-node-detail" text-anchor="middle">Verbatim Transcript Log</text>
         </g>
 
         <!-- Track 2: Speculative AI Diff (Bottom) -->
-        <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
         <g class="resume-node-group">
           <rect x="160" y="104" width="245" height="62" rx="6" class="resume-node-box"/>
-          <text x="282" y="126" class="resume-node-title" text-anchor="middle">Track 2: Non-Destructive Diff Engine</text>
+          <text x="282" y="126" class="resume-node-title" text-anchor="middle">Cleanup Suggestions</text>
           <text x="282" y="142" class="resume-node-detail" text-anchor="middle">Non-destructive candidate overlays</text>
           <text x="282" y="156" class="resume-node-detail" text-anchor="middle">Zero in-place file mutation</text>
         </g>
 
-        <line x1="405" y1="135" x2="445" y2="135" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="405" y1="135" x2="445" y2="135" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
         <g class="resume-node-group">
           <rect x="450" y="104" width="165" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
           <text x="532" y="126" class="resume-node-title resume-title-highlight" text-anchor="middle">User Checkbox Review</text>
@@ -2023,7 +2018,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <!-- Final Export -->
         <path d="M 615 45 Q 640 45 645 75" class="resume-flow-line"/>
         <path d="M 615 135 Q 640 135 645 105" class="resume-flow-line"/>
-        <line x1="645" y1="90" x2="666" y2="90" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="645" y1="90" x2="666" y2="90" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
         <g class="resume-node-group">
           <rect x="668" y="55" width="84" height="70" rx="6" class="resume-node-box"/>
           <text x="710" y="85" class="resume-node-title" text-anchor="middle">Clean Text</text>
@@ -2221,7 +2216,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 170" role="img" aria-label="TALK 契約 1.8 預算閘門架構" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-atlas" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-atlas-zh-TW" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -2238,7 +2233,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Connector to Gate -->
-        <line x1="140" y1="83" x2="174" y2="83" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <line x1="140" y1="83" x2="174" y2="83" class="resume-flow-line" marker-end="url(#arrow-atlas-zh-TW)"/>
 
         <!-- Stage 2: Budget Gate -->
         <g class="resume-node-group">
@@ -2253,7 +2248,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Branch A (Top): Circuit Breaker Reject -->
-        <path d="M 330 65 Q 355 65 375 42" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-atlas)"/>
+        <path d="M 330 65 Q 355 65 375 42" class="resume-flow-line resume-flow-alert" marker-end="url(#arrow-atlas-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="380" y="12" width="175" height="60" rx="6" class="resume-node-box resume-node-alert"/>
           <text x="467" y="32" class="resume-node-title resume-text-alert" text-anchor="middle">計畫 1：深度全覽</text>
@@ -2262,7 +2257,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Branch B (Bottom): Adaptive Reroute -->
-        <path d="M 330 100 Q 355 100 375 118" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <path d="M 330 100 Q 355 100 375 118" class="resume-flow-line" marker-end="url(#arrow-atlas-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="380" y="88" width="175" height="66" rx="6" class="resume-node-box resume-node-highlight"/>
           <text x="467" y="108" class="resume-node-title resume-title-highlight" text-anchor="middle">重導向：T5-Compact</text>
@@ -2271,7 +2266,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Connector from Reroute to Output -->
-        <path d="M 555 121 Q 575 121 590 85" class="resume-flow-line" marker-end="url(#arrow-atlas)"/>
+        <path d="M 555 121 Q 575 121 590 85" class="resume-flow-line" marker-end="url(#arrow-atlas-zh-TW)"/>
 
         <!-- Stage 3: Verified Output -->
         <g class="resume-node-group">
@@ -2482,7 +2477,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
     <div class="resume-svg-wrapper">
       <svg class="resume-svg-diagram" viewBox="0 0 760 180" role="img" aria-label="Transcribe-for-X 雙軌保真架構" style="font-family:var(--resume-font,system-ui,-apple-system,sans-serif)">
         <defs>
-          <marker id="arrow-tfx" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id="arrow-tfx-zh-TW" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 2 L 8 5 L 1 8 z" class="resume-arrow-head"/>
           </marker>
         </defs>
@@ -2499,7 +2494,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">不可變隔離邊界 · 原始音訊沙盒與修訂層解耦</text>
 
         <!-- Track 1: Immutable (Top) -->
-        <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="160" y="14" width="245" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
           <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">軌道 1：原始音訊與真實基底</text>
@@ -2507,7 +2502,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <text x="282" y="66" class="resume-node-detail resume-stat-green" text-anchor="middle">逐位元不可變封存</text>
         </g>
 
-        <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="450" y="14" width="165" height="62" rx="6" class="resume-node-box"/>
           <text x="532" y="38" class="resume-node-title" text-anchor="middle">永久真實基底</text>
@@ -2515,7 +2510,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         </g>
 
         <!-- Track 2: Speculative AI Diff (Bottom) -->
-        <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="160" y="104" width="245" height="62" rx="6" class="resume-node-box"/>
           <text x="282" y="126" class="resume-node-title" text-anchor="middle">軌道 2：非破壞性差分引擎</text>
@@ -2523,7 +2518,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
           <text x="282" y="156" class="resume-node-detail" text-anchor="middle">零原地檔案覆寫風險</text>
         </g>
 
-        <line x1="405" y1="135" x2="445" y2="135" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="405" y1="135" x2="445" y2="135" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="450" y="104" width="165" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
           <text x="532" y="126" class="resume-node-title resume-title-highlight" text-anchor="middle">使用者逐項核取審閱</text>
@@ -2534,7 +2529,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
         <!-- Final Export -->
         <path d="M 615 45 Q 640 45 645 75" class="resume-flow-line"/>
         <path d="M 615 135 Q 640 135 645 105" class="resume-flow-line"/>
-        <line x1="645" y1="90" x2="666" y2="90" class="resume-flow-line" marker-end="url(#arrow-tfx)"/>
+        <line x1="645" y1="90" x2="666" y2="90" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
         <g class="resume-node-group">
           <rect x="668" y="55" width="84" height="70" rx="6" class="resume-node-box"/>
           <text x="710" y="85" class="resume-node-title" text-anchor="middle">乾淨文稿</text>
@@ -3201,6 +3196,9 @@ lensButtons.forEach(button=>button.addEventListener('click',()=>setLens(button.d
 themeButton.addEventListener('click',()=>setTheme(resolvedDark()?'light':'dark',true));
 menu.addEventListener('click',()=>{open=!open;nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));headerOffset();});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+// Both locale trees reuse section ids; resolve in-page links inside the visible one.
+const byId=id=>document.querySelector('[data-resume-locale="'+root.dataset.readingLanguage+'"] [id="'+id+'"]')||document.getElementById(id);
+document.addEventListener('click',event=>{const link=event.target.closest&&event.target.closest('a[href^="#"]');if(!link||link.hash.length<2)return;const target=byId(link.hash.slice(1));if(!target)return;event.preventDefault();target.scrollIntoView();history.replaceState(null,'',link.hash);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&open){closeMenu();menu.focus();}});
 narrow.addEventListener('change',closeMenu);systemDark.addEventListener('change',()=>setTheme(theme,false));
 if(typeof ResizeObserver!=='undefined')new ResizeObserver(headerOffset).observe(header);
@@ -3209,5 +3207,5 @@ addEventListener('beforeprint',()=>{printDetails=[...document.querySelectorAll('
 addEventListener('afterprint',()=>{printDetails.forEach(item=>item.element.open=item.open);printDetails=[];});
 setLanguage(language,false);setTheme(theme,false);setMode(mode,false);setLens(lens,false);closeMenu();
 // A fresh deep link must land after language/header layout has been enhanced.
-if(location.hash)requestAnimationFrame(()=>{const target=document.getElementById(location.hash.slice(1));if(target){if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView();}});
+if(location.hash)requestAnimationFrame(()=>{const target=byId(location.hash.slice(1));if(target){if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView();}});
 })();</script><noscript><style>[data-js-control]{display:none!important}[data-resume-locale]{display:block!important}</style></noscript></body></html>

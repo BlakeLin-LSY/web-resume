@@ -8,7 +8,7 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
     <div class="resume-hero-grid">
       <div class="resume-hero-left">
         <p class="resume-role">${e(profile.identity.role)}</p>
-        <h1 class="resume-hero-title">${e(profile.identity.shortName)} <span class="resume-hero-cname">${isEn ? "林思遠" : "Blake Lin"}</span></h1>
+        <h1 class="resume-hero-title">${e(profile.identity.shortName)} <span class="resume-hero-cname">林思遠</span></h1>
         <p class="resume-lead">${e(copy[language].lead)}</p>
         <p class="resume-note">${e(copy[language].context)}</p>
         <div class="resume-actions">

@@ -57,6 +57,9 @@ lensButtons.forEach(button=>button.addEventListener('click',()=>setLens(button.d
 themeButton.addEventListener('click',()=>setTheme(resolvedDark()?'light':'dark',true));
 menu.addEventListener('click',()=>{open=!open;nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));headerOffset();});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+// Both locale trees reuse section ids; resolve in-page links inside the visible one.
+const byId=id=>document.querySelector('[data-resume-locale="'+root.dataset.readingLanguage+'"] [id="'+id+'"]')||document.getElementById(id);
+document.addEventListener('click',event=>{const link=event.target.closest&&event.target.closest('a[href^="#"]');if(!link||link.hash.length<2)return;const target=byId(link.hash.slice(1));if(!target)return;event.preventDefault();target.scrollIntoView();history.replaceState(null,'',link.hash);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&open){closeMenu();menu.focus();}});
 narrow.addEventListener('change',closeMenu);systemDark.addEventListener('change',()=>setTheme(theme,false));
 if(typeof ResizeObserver!=='undefined')new ResizeObserver(headerOffset).observe(header);
@@ -65,6 +68,6 @@ addEventListener('beforeprint',()=>{printDetails=[...document.querySelectorAll('
 addEventListener('afterprint',()=>{printDetails.forEach(item=>item.element.open=item.open);printDetails=[];});
 setLanguage(language,false);setTheme(theme,false);setMode(mode,false);setLens(lens,false);closeMenu();
 // A fresh deep link must land after language/header layout has been enhanced.
-if(location.hash)requestAnimationFrame(()=>{const target=document.getElementById(location.hash.slice(1));if(target){if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView();}});
+if(location.hash)requestAnimationFrame(()=>{const target=byId(location.hash.slice(1));if(target){if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView();}});
 })();`;
 }
