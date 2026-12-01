@@ -102,7 +102,17 @@ cd app && npm run build
 
 ---
 
-## 6. 交叉審查流程（文案改超過幾句，或準備上線前）
+## 6. 交叉審查流程
+
+**何時跑（owner 2026-12-02 決定）**：平常每次改動只靠 build（Gate 9）、`check-rendered-svg.mjs` 與 `validate-cv-candidates.py`。**每次 push 上線新版之前**，都要跑一次完整的 workflow：
+
+```
+Workflow({ name: "reader-cross-review", args: { url, builtHtml, rulesFile, checkCommands, knownIssues, cvPaths } })
+```
+
+腳本放在 trivial-ideas 的 `.agents/workflows/reader-cross-review/`。2026-12-02 的實測：17 個 agent、約 115 萬 subagent token、5.4 分鐘。workflow 不會自動修改檔案；確認的項目由主 session 修改，需要 owner 補的事實列成清單問 owner。
+
+手動流程（workflow 無法使用時，步驟相同）：
 
 目的是一次找齊問題，不要讓 owner 一輪一輪提醒同樣的修整。
 
