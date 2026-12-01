@@ -29,19 +29,38 @@
       "name": "Production Engineering Impact (DynaSafe & MetGauge)",
       "enabled": true,
       "order": 40,
-      "nav": { "key": "proof", "anchor": "#professional-proof" },
+      "nav": {
+        "key": "proof",
+        "anchor": "#professional-proof"
+      },
       "options": {
-        "focalIds": ["dynasafe", "metgauge"]
+        "focalIds": [
+          "dynasafe",
+          "metgauge"
+        ]
       }
+    },
+    {
+      "id": "agent-fieldwork",
+      "name": "Working with AI agents (three lessons, April to December 2026)",
+      "enabled": true,
+      "order": 45,
+      "nav": null
     },
     {
       "id": "system-projects",
       "name": "Systems & AI Architecture Projects (Study Atlas & Transcribe-for-X)",
       "enabled": true,
       "order": 50,
-      "nav": { "key": "projects", "anchor": "#projects" },
+      "nav": {
+        "key": "projects",
+        "anchor": "#projects"
+      },
       "options": {
-        "focalIds": ["study-atlas", "transcribe-for-x"]
+        "focalIds": [
+          "study-atlas",
+          "transcribe-for-x"
+        ]
       }
     },
     {
@@ -49,21 +68,30 @@
       "name": "Professional Experience Timeline",
       "enabled": true,
       "order": 60,
-      "nav": { "key": "experience", "anchor": "#experience" }
+      "nav": {
+        "key": "experience",
+        "anchor": "#experience"
+      }
     },
     {
       "id": "skills-about",
       "name": "About & Contextual Skills",
       "enabled": true,
       "order": 70,
-      "nav": { "key": "about", "anchor": "#about" }
+      "nav": {
+        "key": "about",
+        "anchor": "#about"
+      }
     },
     {
       "id": "contact-footer",
       "name": "Contact & Offline Actions Footer",
       "enabled": true,
       "order": 80,
-      "nav": { "key": "contact", "anchor": "#contact" }
+      "nav": {
+        "key": "contact",
+        "anchor": "#contact"
+      }
     }
   ]
 }

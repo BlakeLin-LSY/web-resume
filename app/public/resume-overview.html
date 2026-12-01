@@ -415,6 +415,26 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
 
 
+.field-samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .75rem; align-items: start; }
+.field-sample { border: 1px solid var(--resume-border); border-radius: 8px; padding: .85rem 1rem; background: var(--resume-tint); }
+.field-sample pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85rem; }
+.field-sample dl { margin: 0; border-top: 1px solid var(--resume-border); }
+.field-sample dl div { display: flex; justify-content: space-between; gap: .75rem; margin-top: .4rem; }
+.field-sample dd { margin: 0; font-weight: 700; }
+.agent-lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.agent-lesson{background:var(--resume-panel);border:1px solid var(--resume-border);border-radius:12px;padding:20px}
+.agent-lesson-num{display:block;font-size:1.6rem;font-weight:800;color:var(--resume-text);letter-spacing:-.02em;line-height:1.15}
+.agent-lesson-title{font-size:1rem;font-weight:700;color:var(--resume-accent);margin:6px 0 8px}
+.agent-lesson p{font-size:.9rem;line-height:1.6;color:var(--resume-muted);margin:0}
+.agent-try{margin-top:12px}
+.agent-try summary,.agent-months summary{cursor:pointer;font-weight:650;color:var(--resume-accent)}
+.agent-try .field-samples{margin-top:10px}
+.agent-months{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;border-top:1px solid var(--resume-border);padding-top:14px}
+.agent-months summary{display:flex;flex-direction:column;gap:2px;font-size:.78rem}
+.agent-months time{color:var(--resume-muted);font-variant-numeric:tabular-nums}
+.agent-months p{font-size:.78rem;line-height:1.5;color:var(--resume-muted);margin:6px 0 0}
+@media(max-width:860px){.agent-lessons{grid-template-columns:1fr}.agent-months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.agent-months li{margin:0}
 </style></head><body><a class="resume-skip" href="#content"><span lang="en" data-resume-locale="en" >Skip to content</span><span lang="zh-TW" data-resume-locale="zh-TW" >跳至內容</span></a>
 <header class="resume-header"><div class="resume-header-inner"><a class="resume-logo" href="#top">Blake Lin</a>
 <nav id="resume-navigation" class="resume-navigation" aria-label="Main navigation / 主要導覽"><a href="#projects"><span lang="en" data-resume-locale="en" >Work</span><span lang="zh-TW" data-resume-locale="zh-TW" >作品</span></a><a href="#experience"><span lang="en" data-resume-locale="en" >Experience</span><span lang="zh-TW" data-resume-locale="zh-TW" >經歷</span></a><a href="#about"><span lang="en" data-resume-locale="en" >About</span><span lang="zh-TW" data-resume-locale="zh-TW" >關於我</span></a><a href="#contact"><span lang="en" data-resume-locale="en" >Contact</span><span lang="zh-TW" data-resume-locale="zh-TW" >聯絡</span></a></nav>
@@ -447,9 +467,9 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <p class="resume-rail-desc">I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge).</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">148 safety rules</span>
-          <span class="resume-rail-title">I direct AI agents and own the result</span>
-          <p class="resume-rail-desc">In my Agent Ticket Kanban, a ticket counts as DONE only after an independent check and my approval. Disabling any of its 148 safety rules turns a test red.</p>
+          <span class="resume-rail-num">16 of 26</span>
+          <a class="resume-rail-title" href="#agent-fieldwork">I direct AI agents and own the result ↓</a>
+          <p class="resume-rail-desc">Another AI agent tested my acceptance checks with 26 broken versions, and 16 passed. The checks were fixed and retested; now I try a wrong answer before trusting a check.</p>
         </div>
       </div>
     </div>
@@ -480,9 +500,9 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <p class="resume-rail-desc">我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">148 條安全規則</span>
-          <span class="resume-rail-title">我指揮 AI agent，結果由我把關</span>
-          <p class="resume-rail-desc">在我的 Agent Ticket Kanban 裡，工作必須通過獨立檢查並經我核准才算 DONE。148 條安全規則中任何一條被關掉，測試都會變紅。</p>
+          <span class="resume-rail-num">26 個錯版過了 16 個</span>
+          <a class="resume-rail-title" href="#agent-fieldwork">我指揮 AI agent，結果由我把關 ↓</a>
+          <p class="resume-rail-desc">另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個過關。檢查修正後重測；現在我會先拿錯答案考檢查，再相信它。</p>
         </div>
       </div>
     </div>
@@ -1249,6 +1269,95 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     </article></div>
     <a class="resume-small-link" href="#experience">查看專業經歷 <span aria-hidden="true">↓</span></a>
   </section></div>
+<div lang="en" data-resume-locale="en" ><section id="agent-fieldwork" class="resume-section agent-fieldwork">
+    <div class="resume-section-header">
+      <div class="resume-section-titles">
+        <p class="resume-invariants-kicker">Working with AI agents · April to December 2026</p>
+        <h2>Three things I learned handing work to AI agents</h2>
+        <p class="resume-section-intro">Personal projects, built with coding agents. Each lesson came from something that went wrong.</p>
+      </div>
+    </div>
+    <div class="agent-lessons"><div class="agent-lesson">
+      <span class="agent-lesson-num">16 of 26</span>
+      <h3 class="agent-lesson-title">A green check can be wrong</h3>
+      <p>Another AI agent tested our acceptance checks with 26 deliberately broken versions, and 16 passed. One check counted the word &quot;outcome&quot; in a note as a finished result. Now I try a plausible wrong answer before trusting a check.</p>
+      <details class="agent-try"><summary>Try it: which record has a result?</summary><div class="field-samples"><details class="field-sample" open>
+      <summary>Handoff note</summary><pre>{
+  &quot;event&quot;: &quot;handoff&quot;,
+  &quot;payload&quot;: {
+    &quot;note&quot;: &quot;outcome pending&quot;
+  }
+}</pre>
+      <dl><div><dt>Search the text</dt><dd>Found</dd></div>
+      <div><dt>Read the event type</dt><dd>None</dd></div></dl>
+    </details><details class="field-sample">
+      <summary>Recorded outcome</summary><pre>{
+  &quot;event&quot;: &quot;outcome&quot;,
+  &quot;payload&quot;: {
+    &quot;result&quot;: &quot;merged&quot;,
+    &quot;evidence_ref&quot;: &quot;commit abc&quot;
+  }
+}</pre>
+      <dl><div><dt>Search the text</dt><dd>Found</dd></div>
+      <div><dt>Read the event type</dt><dd>Found</dd></div></dl>
+    </details></div></details>
+    </div><div class="agent-lesson">
+      <span class="agent-lesson-num">1 extra owner</span>
+      <h3 class="agent-lesson-title">Say who owns the decision</h3>
+      <p>Four coding tools turned the same request into a task brief. One quietly added a co-owner on its first try; the corrected run kept the original owner, and the acceptance case now checks who stays responsible.</p>
+      
+    </div><div class="agent-lesson">
+      <span class="agent-lesson-num">1 page</span>
+      <h3 class="agent-lesson-title">Leave a page for whoever picks it up</h3>
+      <p>Before a session ends, the agent updates one status page, so the next session starts from it instead of rereading every log.</p>
+      
+    </div></div>
+    <ol class="agent-months" aria-label="One turning point per month"><li><details><summary><time datetime="2026-04">04</time><span>Handoff</span></summary><p>Sessions began leaving one page of current work for the next one.</p></details></li><li><details><summary><time datetime="2026-05">05</time><span>Connection</span></summary><p>A review found the missing Discord adapter; adding it gave messages a way in.</p></details></li><li><details><summary><time datetime="2026-06">06</time><span>Routing</span></summary><p>Bots in one thread talked over each other; group threads switched to explicit mentions.</p></details></li><li><details><summary><time datetime="2026-07">07</time><span>First full run</span></summary><p>I took CAPER through its own five steps and accepted the first decision card.</p></details></li><li><details><summary><time datetime="2026-08">08</time><span>Ownership</span></summary><p>Four tools drafted the same brief; one invented a co-owner until the corrected run.</p></details></li><li><details><summary><time datetime="2026-09">09</time><span>Delivery</span></summary><p>Study Atlas turned a Discord paper request into a reading guide that matched byte for byte.</p></details></li><li><details><summary><time datetime="2026-10">10</time><span>Online</span></summary><p>I paused the old agent system, kept its reusable tools and put this site online.</p></details></li><li><details><summary><time datetime="2026-11">11</time><span>Test the checker</span></summary><p>An AI reviewer showed 16 of 26 broken versions passing; the checks were fixed and retested.</p></details></li><li><details><summary><time datetime="2026-12">12</time><span>Personal context</span></summary><p>With my written preferences, two agents met most of five task criteria; without them, none.</p></details></li></ol>
+  </section></div><div lang="zh-TW" data-resume-locale="zh-TW" ><section id="agent-fieldwork" class="resume-section agent-fieldwork">
+    <div class="resume-section-header">
+      <div class="resume-section-titles">
+        <p class="resume-invariants-kicker">與 AI agent 合作 · 2026 年 4 至 12 月</p>
+        <h2>把工作交給 AI agent 學到的三件事</h2>
+        <p class="resume-section-intro">用 coding agent 做的個人專案。每一件都來自一次出錯。</p>
+      </div>
+    </div>
+    <div class="agent-lessons"><div class="agent-lesson">
+      <span class="agent-lesson-num">26 個錯版過了 16 個</span>
+      <h3 class="agent-lesson-title">綠燈也會亮錯</h3>
+      <p>另一個 AI 驗證者拿 26 個故意做錯的版本考驗收檢查，有 16 個過關。其中一項只因備註裡出現「outcome」這個字，就判定工作已有結果。現在我會先拿一個看似合理的錯答案考檢查，再相信它。</p>
+      <details class="agent-try"><summary>試試看：哪一筆真的有結果？</summary><div class="field-samples"><details class="field-sample" open>
+      <summary>交班備註</summary><pre>{
+  &quot;event&quot;: &quot;handoff&quot;,
+  &quot;payload&quot;: {
+    &quot;note&quot;: &quot;outcome pending&quot;
+  }
+}</pre>
+      <dl><div><dt>搜尋全文</dt><dd>有結果</dd></div>
+      <div><dt>讀取事件類型</dt><dd>無結果</dd></div></dl>
+    </details><details class="field-sample">
+      <summary>結果事件</summary><pre>{
+  &quot;event&quot;: &quot;outcome&quot;,
+  &quot;payload&quot;: {
+    &quot;result&quot;: &quot;merged&quot;,
+    &quot;evidence_ref&quot;: &quot;commit abc&quot;
+  }
+}</pre>
+      <dl><div><dt>搜尋全文</dt><dd>有結果</dd></div>
+      <div><dt>讀取事件類型</dt><dd>有結果</dd></div></dl>
+    </details></div></details>
+    </div><div class="agent-lesson">
+      <span class="agent-lesson-num">多出 1 位負責人</span>
+      <h3 class="agent-lesson-title">說清楚誰負責</h3>
+      <p>四種工具把同一個請求整理成任務單，其中一個第一次就擅自多加了一位負責人。修正後重跑才保留原本的分工；驗收案例現在會檢查誰仍然負責。</p>
+      
+    </div><div class="agent-lesson">
+      <span class="agent-lesson-num">1 頁交接</span>
+      <h3 class="agent-lesson-title">留一頁給下一個接手的人</h3>
+      <p>每次收工前，agent 先更新一頁現況；下一場對話從這一頁開始，不必重翻所有紀錄。</p>
+      
+    </div></div>
+    <ol class="agent-months" aria-label="每月一個轉折"><li><details><summary><time datetime="2026-04">04</time><span>交班</span></summary><p>收工時留一頁現況，下一場對話打開就能接手。</p></details></li><li><details><summary><time datetime="2026-05">05</time><span>接通</span></summary><p>盤點時發現少了接收 Discord 訊息的程式，補上後才有入口。</p></details></li><li><details><summary><time datetime="2026-06">06</time><span>點名</span></summary><p>同一串裡幾個 bot 搶答，多人時改用 @ 點名。</p></details></li><li><details><summary><time datetime="2026-07">07</time><span>跑完一輪</span></summary><p>用 CAPER 自己做第一次試跑，驗收第一張結論卡。</p></details></li><li><details><summary><time datetime="2026-08">08</time><span>保留分工</span></summary><p>四種工具整理同一份需求，其中一個多加了負責人，修正後才保留原分工。</p></details></li><li><details><summary><time datetime="2026-09">09</time><span>交付</span></summary><p>Study Atlas 把 Discord 上的論文請求交回閱讀材料，兩份檔案逐位元相同。</p></details></li><li><details><summary><time datetime="2026-10">10</time><span>上線</span></summary><p>暫停舊的 agent 系統、留下可沿用的工具，把這個網站上線。</p></details></li><li><details><summary><time datetime="2026-11">11</time><span>驗收也要測</span></summary><p>AI 驗證者發現 26 個錯版過了 16 個；檢查修正後重測。</p></details></li><li><details><summary><time datetime="2026-12">12</time><span>個人偏好</span></summary><p>讀過我寫下的偏好，兩個 agent 在五個任務裡大多達標；拿掉後都沒有達標。</p></details></li></ol>
+  </section></div>
 <div lang="en" data-resume-locale="en" ><section id="projects" class="resume-section">
     <div class="resume-section-header">
       <div class="resume-section-titles">
@@ -1920,13 +2029,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval. windowphase: a CLI that plans when to start a five-hour AI usage window around a workday.</p>
+        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE。windowphase：依工作日規劃五小時 AI 使用視窗何時開始的 CLI。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >
@@ -2062,13 +2171,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval. windowphase: a CLI that plans when to start a five-hour AI usage window around a workday.</p>
+        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE。windowphase：依工作日規劃五小時 AI 使用視窗何時開始的 CLI。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >

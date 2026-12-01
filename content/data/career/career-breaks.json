@@ -8,11 +8,11 @@
     ],
     "en": {
       "title": "Independent projects",
-      "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval. windowphase: a CLI that plans when to start a five-hour AI usage window around a workday."
+      "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red."
     },
     "zh-TW": {
       "title": "獨立專案",
-      "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE。windowphase：依工作日規劃五小時 AI 使用視窗何時開始的 CLI。"
+      "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。"
     }
   },
   {

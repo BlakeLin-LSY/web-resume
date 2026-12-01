@@ -34,7 +34,7 @@ def inspect_text(text):
         '2023-08',
         '2026-05',
         'Agent Ticket Kanban',
-        'windowphase',
+        # windowphase left the CV on 2026-12-02: owner said it is not a focus project.
         'PhysicsNeMo',
         'Claude',
         'Morpheus',

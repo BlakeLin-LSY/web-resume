@@ -31,9 +31,9 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
           <p class="resume-rail-desc">${isEn ? "I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge)." : "我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。"}</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">${isEn ? "148 safety rules" : "148 條安全規則"}</span>
-          <span class="resume-rail-title">${isEn ? "I direct AI agents and own the result" : "我指揮 AI agent，結果由我把關"}</span>
-          <p class="resume-rail-desc">${isEn ? "In my Agent Ticket Kanban, a ticket counts as DONE only after an independent check and my approval. Disabling any of its 148 safety rules turns a test red." : "在我的 Agent Ticket Kanban 裡，工作必須通過獨立檢查並經我核准才算 DONE。148 條安全規則中任何一條被關掉，測試都會變紅。"}</p>
+          <span class="resume-rail-num">${isEn ? "16 of 26" : "26 個錯版過了 16 個"}</span>
+          <a class="resume-rail-title" href="#agent-fieldwork">${isEn ? "I direct AI agents and own the result" : "我指揮 AI agent，結果由我把關"} ↓</a>
+          <p class="resume-rail-desc">${isEn ? "Another AI agent tested my acceptance checks with 26 broken versions, and 16 passed. The checks were fixed and retested; now I try a wrong answer before trusting a check." : "另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個過關。檢查修正後重測；現在我會先拿錯答案考檢查，再相信它。"}</p>
         </div>
       </div>
     </div>

@@ -3,6 +3,7 @@ import { renderHeroModule } from "../modules/hero.mjs";
 import { renderInvariantsAnchorModule } from "../modules/invariants-anchor.mjs";
 import { renderFlagshipProofModule } from "../modules/flagship-proof.mjs";
 import { renderSystemProjectsModule } from "../modules/system-projects.mjs";
+import { renderAgentFieldworkModule } from "../modules/agent-fieldwork.mjs";
 import { renderCareerTimelineModule } from "../modules/career-timeline.mjs";
 import { renderSkillsAboutModule } from "../modules/skills-about.mjs";
 import { renderContactFooterModule } from "../modules/contact-footer.mjs";
@@ -90,6 +91,7 @@ export function orchestrateResumePage({
       period,
       renderAbRibbon,
     }),
+    "agent-fieldwork": (lang) => renderAgentFieldworkModule({ language: lang }),
     "system-projects": (lang) => renderSystemProjectsModule({
       profile,
       projects,
@@ -134,7 +136,7 @@ export function orchestrateResumePage({
 
   const enabledModuleIds = manifest?.modules
     ? manifest.modules.filter(m => m.enabled !== false && m.id !== "impact-rail").sort((a, b) => (a.order || 0) - (b.order || 0)).map(m => m.id)
-    : ["hero", "invariants-anchor", "flagship-proof", "system-projects", "career-timeline", "skills-about", "contact-footer"];
+    : ["hero", "invariants-anchor", "flagship-proof", "agent-fieldwork", "system-projects", "career-timeline", "skills-about", "contact-footer"];
 
   const renderModuleContent = (moduleId) => {
     const fn = moduleMap[moduleId];

@@ -410,3 +410,23 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
 
 
+.field-samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .75rem; align-items: start; }
+.field-sample { border: 1px solid var(--resume-border); border-radius: 8px; padding: .85rem 1rem; background: var(--resume-tint); }
+.field-sample pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85rem; }
+.field-sample dl { margin: 0; border-top: 1px solid var(--resume-border); }
+.field-sample dl div { display: flex; justify-content: space-between; gap: .75rem; margin-top: .4rem; }
+.field-sample dd { margin: 0; font-weight: 700; }
+.agent-lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.agent-lesson{background:var(--resume-panel);border:1px solid var(--resume-border);border-radius:12px;padding:20px}
+.agent-lesson-num{display:block;font-size:1.6rem;font-weight:800;color:var(--resume-text);letter-spacing:-.02em;line-height:1.15}
+.agent-lesson-title{font-size:1rem;font-weight:700;color:var(--resume-accent);margin:6px 0 8px}
+.agent-lesson p{font-size:.9rem;line-height:1.6;color:var(--resume-muted);margin:0}
+.agent-try{margin-top:12px}
+.agent-try summary,.agent-months summary{cursor:pointer;font-weight:650;color:var(--resume-accent)}
+.agent-try .field-samples{margin-top:10px}
+.agent-months{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;border-top:1px solid var(--resume-border);padding-top:14px}
+.agent-months summary{display:flex;flex-direction:column;gap:2px;font-size:.78rem}
+.agent-months time{color:var(--resume-muted);font-variant-numeric:tabular-nums}
+.agent-months p{font-size:.78rem;line-height:1.5;color:var(--resume-muted);margin:6px 0 0}
+@media(max-width:860px){.agent-lessons{grid-template-columns:1fr}.agent-months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.agent-months li{margin:0}
