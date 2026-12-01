@@ -44,7 +44,6 @@
   "noJs": "JavaScript is off; both language versions are available below.",
   "metadataDescription": "AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.",
   "github": "GitHub",
-  "cameraChip": "{cameraPairs} stereo-camera pairs on a production line",
   "modeHuman": "Visual",
   "modeAgent": "AST / Spec",
   "modeSwitch": "Reading perspective",

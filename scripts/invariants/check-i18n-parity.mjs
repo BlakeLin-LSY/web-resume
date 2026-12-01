@@ -37,6 +37,8 @@ export async function checkI18nParity() {
       if (enPlaceholders.sort().join(",") !== zhPlaceholders.sort().join(",")) {
         errors.push(`Placeholder mismatch for key "${k}": en has [${enPlaceholders}] vs zh has [${zhPlaceholders}]`);
       }
+      // Root i18n copy is emitted verbatim; nothing substitutes {tokens} here.
+      if (enPlaceholders.length) errors.push(`Unsubstituted placeholder in i18n key "${k}": [${enPlaceholders}]`);
     } else if (typeof enVal === "object" && typeof zhVal === "object") {
       const subEnKeys = Object.keys(enVal).sort();
       const subZhKeys = Object.keys(zhVal).sort();

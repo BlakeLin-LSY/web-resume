@@ -44,7 +44,6 @@
   "noJs": "JavaScript 關閉時，下方保留兩種語言的完整內容。",
   "metadataDescription": "AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。",
   "github": "GitHub",
-  "cameraChip": "{cameraPairs} 組立體相機產線",
   "modeHuman": "視覺",
   "modeAgent": "規格",
   "modeSwitch": "閱讀視角",
