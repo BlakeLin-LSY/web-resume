@@ -5,8 +5,8 @@
   "inputs": [
     {
       "file": "content/resume-profile.json",
-      "bytes": 53090,
-      "sha256": "54251121f9bb79ca136a2f0adc735645c5b5b8c414fc10b5893ae65316333847"
+      "bytes": 52953,
+      "sha256": "dd42ba06daf71ecd3ad2947f5f779234811988fd5c69c6176d423ddd7cb423ef"
     },
     {
       "file": "content/cv-candidate.json",
@@ -20,8 +20,8 @@
     },
     {
       "file": "scripts/build-cv-candidates.mjs",
-      "bytes": 7944,
-      "sha256": "3f74e7ab634c1c2f3a70c50f243223b32c14ff879e5455c5a3d056eefad3e8c6"
+      "bytes": 7994,
+      "sha256": "8783c8f59b83d73b3789efa478e4193fd5514d4969d34065dd8c47ee2881849b"
     }
   ],
   "outputs": [
@@ -29,14 +29,14 @@
       "language": "en",
       "html": "blake-lin-cv-candidate-en.html",
       "pdf": "blake-lin-cv-candidate-en.pdf",
-      "pdfSha256": "96fffae3046226b31fdb004e3b8b5f7244c1f1bbe7b4d53607bc0dd455588b7f",
+      "pdfSha256": "6c3df8873e0848a08b25e88d38afbfa427bbdc45d331f66d0f37a8b9613ee291",
       "httpRequests": 0
     },
     {
       "language": "zh-TW",
       "html": "blake-lin-cv-candidate-zh-tw.html",
       "pdf": "blake-lin-cv-candidate-zh-tw.pdf",
-      "pdfSha256": "335e543506de6ea6d13e7555e237bac2cefc636d6cc747f218da5cf005767ac8",
+      "pdfSha256": "90e33065aa4aa8d22dc1e8357b5beed06a69a2f312325911917b673157c6a6ec",
       "httpRequests": 0
     }
   ]
