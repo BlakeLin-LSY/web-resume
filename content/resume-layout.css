@@ -433,3 +433,4 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
 .agent-months-lead{margin:22px 0 0;font-size:.82rem;font-weight:700;color:var(--resume-muted)}
 .agent-months{margin-top:8px}
+.resume-project-stack{margin:4px 0 0;font-size:.82rem;color:var(--resume-muted)}

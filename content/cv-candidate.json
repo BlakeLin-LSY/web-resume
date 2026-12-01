@@ -12,11 +12,11 @@
     "skills": "Technical skills",
     "education": "Education & earlier research",
     "skillsLines": [
-      "Python · C++ · C# · ML pipelines · Computer vision",
+      "Python · C++ · C# · PyTorch · TensorFlow · OpenCV · ML pipelines · Computer vision",
       "Profiling · Stereo camera calibration · Large FOV stitching · Test design"
     ],
     "candidateLabel": "Local review candidate",
-    "atlas": "Research reader that turns papers into easy-to-read guides, keeps first-hand content where possible, and links back to the source.",
+    "atlas": "Research reader that turns papers into easy-to-read guides, keeps first-hand content where possible, and cites the source paper and section for most claims.",
     "tfx": "Android prototype that keeps the raw recording unchanged and shows transcript cleanup as suggestions you accept one by one; speech recognition runs on the device.",
     "summary": "Software and algorithm engineer with 3+ years of production experience in computer vision and hardware-software integration. Recent work: finding why ML training was slow, and building AI-agent workflows where I review and accept every change.",
     "professionalBullets": {
@@ -44,11 +44,11 @@
     "skills": "核心技能",
     "education": "學歷與早期研究",
     "skillsLines": [
-      "Python · C++ · C# · ML pipeline · 電腦視覺",
+      "Python · C++ · C# · PyTorch · TensorFlow · OpenCV · ML pipeline · 電腦視覺",
       "效能分析 · 立體相機標定 · 大視野拼接 · 測試設計"
     ],
     "candidateLabel": "本機待審候選稿",
-    "atlas": "研究導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。",
+    "atlas": "研究導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，大多數論點標明原論文的出處與段落位置。",
     "tfx": "Android 原型：原始錄音不改寫，逐字稿清理以建議呈現、逐項確認後才套用；語音辨識在裝置上執行。",
     "summary": "具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師。近期工作：找出 ML 訓練變慢的原因，以及建立由我審查並驗收每次修改的 AI agent 工作流程。",
     "professionalBullets": {

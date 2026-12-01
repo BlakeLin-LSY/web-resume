@@ -26,7 +26,7 @@ export function renderSystemProjectsModule({
     const visual = id === "study-atlas" ? renderCircuitBreakerSvg(language) : id === "transcribe-for-x" ? renderDualTrackSvg(language) : "";
     const kicker = e(blurb[language].evidence);
     const badge = id === "study-atlas"
-      ? (isEn ? "Source-linked reading guides" : "附出處的導讀摘要")
+      ? (isEn ? "Reading guides with cited sources" : "標明出處的導讀摘要")
       : (isEn ? "Raw audio kept · edits need approval" : "原始錄音保留 · 修改需確認");
     const abRibbon = renderAbRibbon(blurb, language, copy);
     const contract = renderIntentContract(blurb.intentContract, language, copy);
@@ -39,6 +39,7 @@ export function renderSystemProjectsModule({
           <span class="resume-block-badge">${badge}</span>
         </div>
         <h3 class="resume-block-title">${e(item.title)}</h3>
+        ${blurb[language].stack ? `<p class="resume-project-stack">${e(blurb[language].stack)}</p>` : ""}
       </div>
       ${abRibbon}
       <div class="resume-stage-box">${visual}</div>

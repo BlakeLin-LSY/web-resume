@@ -1,6 +1,6 @@
 {
   "lead": "我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。",
-  "context": "Python · C++ · C# · 電腦視覺 · ML pipelines",
+  "context": "Python · C++ · C# · PyTorch · OpenCV · 電腦視覺 · ML pipelines",
   "cv": "下載 CV",
   "cvOpen": "開啟 CV",
   "contact": "聯絡我",
@@ -21,7 +21,7 @@
   "proofIntro": "一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。",
   "careerLink": "查看專業經歷",
   "workHeading": "個人專案",
-  "focus": "把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
+  "focus": "把論文整理成標明出處的導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
   "moreWork": "更多作品",
   "experienceHeading": "專業經歷",
   "experienceIntro": "四份工程職務；虛線項目是職務之間的自主學習與專案。",

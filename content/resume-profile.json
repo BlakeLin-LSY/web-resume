@@ -31,7 +31,7 @@
   "copy": {
     "en": {
       "lead": "I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.",
-      "context": "Python · C++ · C# · Computer vision · ML pipelines",
+      "context": "Python · C++ · C# · PyTorch · OpenCV · Computer vision · ML pipelines",
       "cv": "Download CV",
       "cvOpen": "Open CV",
       "contact": "Contact",
@@ -52,7 +52,7 @@
       "proofIntro": "A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.",
       "careerLink": "See professional experience",
       "workHeading": "Personal projects",
-      "focus": "A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.",
+      "focus": "A research reader that turns papers into reading guides that cite their sources, and an Android voice prototype that never edits the raw recording.",
       "moreWork": "More work",
       "experienceHeading": "Professional experience",
       "experienceIntro": "Four engineering roles. Dashed entries are self-directed study and projects between roles.",
@@ -100,7 +100,7 @@
     },
     "zh-TW": {
       "lead": "我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。",
-      "context": "Python · C++ · C# · 電腦視覺 · ML pipelines",
+      "context": "Python · C++ · C# · PyTorch · OpenCV · 電腦視覺 · ML pipelines",
       "cv": "下載 CV",
       "cvOpen": "開啟 CV",
       "contact": "聯絡我",
@@ -121,7 +121,7 @@
       "proofIntro": "一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。",
       "careerLink": "查看專業經歷",
       "workHeading": "個人專案",
-      "focus": "把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
+      "focus": "把論文整理成標明出處的導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
       "moreWork": "更多作品",
       "experienceHeading": "專業經歷",
       "experienceIntro": "四份工程職務；虛線項目是職務之間的自主學習與專案。",
@@ -476,8 +476,8 @@
           "zh-TW": "親自讀一篇論文要好幾個小時；一般摘要省時間，卻丟掉原文的說法與出處。"
         },
         "solution": {
-          "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.",
-          "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。"
+          "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and cites the source paper and section for most claims. A reading-time estimate picks a short or a long route.",
+          "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，大多數論點標明原論文的出處與段落位置。依預估閱讀時間選擇短版或長版路線。"
         },
         "boundary": {
           "en": "Reading time is estimated from word count, not measured; dense or unfamiliar papers take longer.",
@@ -494,14 +494,14 @@
           "zh-TW": "一般摘要丟掉原文說法與出處"
         },
         "bOutput": {
-          "en": "Reading guides that keep first-hand content and link back to the source",
-          "zh-TW": "保留第一手內容、連回原始出處的導讀摘要"
+          "en": "Reading guides that keep first-hand content and cite the paper section behind most claims",
+          "zh-TW": "保留第一手內容、大多數論點標明原文段落的導讀摘要"
         }
       },
       "intentContract": {
         "strictInvariant": {
-          "en": "Every claim links to its source paper.",
-          "zh-TW": "每個論點都連回原論文出處。"
+          "en": "Most claims cite the source paper and the section they come from.",
+          "zh-TW": "大多數論點標明原論文的出處與段落位置。"
         }
       },
       "mirrorDuel": [
@@ -517,18 +517,20 @@
         }
       ],
       "en": {
-        "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and links back to the source.",
+        "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and cites the paper section behind most claims.",
         "evidence": "Personal project · Sep 2026",
         "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
         "action": "Read the Study Atlas case",
-        "walkthroughAction": "Try the reading-time gate walkthrough"
+        "walkthroughAction": "Try the reading-time gate walkthrough",
+        "stack": "Python · runs on Claude Code, Codex, AGY, OpenCode or pi"
       },
       "zh-TW": {
-        "summary": "把論文整理成好讀的導讀摘要，保留第一手內容並連回原始出處。",
+        "summary": "把論文整理成好讀的導讀摘要，保留第一手內容，大多數論點標明原文段落。",
         "evidence": "個人專案 · 2026年9月",
         "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
         "action": "閱讀 Study Atlas 介紹",
-        "walkthroughAction": "操作閱讀時間閘門展示"
+        "walkthroughAction": "操作閱讀時間閘門展示",
+        "stack": "Python · 可在 Claude Code、Codex、AGY、OpenCode 或 pi 上執行"
       }
     },
     {
@@ -597,13 +599,15 @@
         "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
         "evidence": "Personal project · Android prototype",
         "boundary": "Android prototype; raw audio is kept as recorded and cleanup is reviewable.",
-        "action": "Read the source-to-text workflow"
+        "action": "Read the source-to-text workflow",
+        "stack": "Android · Java and C++ (NDK) · on-device Whisper · usable on my phone"
       },
       "zh-TW": {
         "summary": "Android 裝置端原型：原始錄音不會被改寫，清理建議經你確認才套用。",
         "evidence": "個人專案 · Android 原型",
         "boundary": "Android 原型；原始錄音保持原樣，清理結果可以審閱。",
-        "action": "查看錄音到文字的流程"
+        "action": "查看錄音到文字的流程",
+        "stack": "Android · Java 與 C++（NDK）· 裝置端 Whisper · 可在手機上使用"
       }
     },
     {
@@ -708,11 +712,11 @@
   ],
   "skills": [
     {
-      "label": "Python · ML pipelines",
+      "label": "Python · PyTorch · TensorFlow · ML pipelines",
       "proofId": "dynasafe"
     },
     {
-      "label": "C++ · Stereo vision · Test design",
+      "label": "C++ · OpenCV · Stereo vision · Test design",
       "proofId": "metgauge"
     },
     {

@@ -10,8 +10,8 @@
       "zh-TW": "親自讀一篇論文要好幾個小時；一般摘要省時間，卻丟掉原文的說法與出處。"
     },
     "solution": {
-      "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.",
-      "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。"
+      "en": "Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and cites the source paper and section for most claims. A reading-time estimate picks a short or a long route.",
+      "zh-TW": "做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，大多數論點標明原論文的出處與段落位置。依預估閱讀時間選擇短版或長版路線。"
     },
     "boundary": {
       "en": "Reading time is estimated from word count, not measured; dense or unfamiliar papers take longer.",
@@ -28,14 +28,14 @@
       "zh-TW": "一般摘要丟掉原文說法與出處"
     },
     "bOutput": {
-      "en": "Reading guides that keep first-hand content and link back to the source",
-      "zh-TW": "保留第一手內容、連回原始出處的導讀摘要"
+      "en": "Reading guides that keep first-hand content and cite the paper section behind most claims",
+      "zh-TW": "保留第一手內容、大多數論點標明原文段落的導讀摘要"
     }
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "Every claim links to its source paper.",
-      "zh-TW": "每個論點都連回原論文出處。"
+      "en": "Most claims cite the source paper and the section they come from.",
+      "zh-TW": "大多數論點標明原論文的出處與段落位置。"
     }
   },
   "mirrorDuel": [
@@ -51,17 +51,19 @@
     }
   ],
   "en": {
-    "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and links back to the source.",
+    "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and cites the paper section behind most claims.",
     "evidence": "Personal project · Sep 2026",
     "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
     "action": "Read the Study Atlas case",
-    "walkthroughAction": "Try the reading-time gate walkthrough"
+    "walkthroughAction": "Try the reading-time gate walkthrough",
+    "stack": "Python · runs on Claude Code, Codex, AGY, OpenCode or pi"
   },
   "zh-TW": {
-    "summary": "把論文整理成好讀的導讀摘要，保留第一手內容並連回原始出處。",
+    "summary": "把論文整理成好讀的導讀摘要，保留第一手內容，大多數論點標明原文段落。",
     "evidence": "個人專案 · 2026年9月",
     "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
     "action": "閱讀 Study Atlas 介紹",
-    "walkthroughAction": "操作閱讀時間閘門展示"
+    "walkthroughAction": "操作閱讀時間閘門展示",
+    "stack": "Python · 可在 Claude Code、Codex、AGY、OpenCode 或 pi 上執行"
   }
 }

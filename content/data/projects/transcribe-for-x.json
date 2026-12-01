@@ -64,12 +64,14 @@
     "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
     "evidence": "Personal project · Android prototype",
     "boundary": "Android prototype; raw audio is kept as recorded and cleanup is reviewable.",
-    "action": "Read the source-to-text workflow"
+    "action": "Read the source-to-text workflow",
+    "stack": "Android · Java and C++ (NDK) · on-device Whisper · usable on my phone"
   },
   "zh-TW": {
     "summary": "Android 裝置端原型：原始錄音不會被改寫，清理建議經你確認才套用。",
     "evidence": "個人專案 · Android 原型",
     "boundary": "Android 原型；原始錄音保持原樣，清理結果可以審閱。",
-    "action": "查看錄音到文字的流程"
+    "action": "查看錄音到文字的流程",
+    "stack": "Android · Java 與 C++（NDK）· 裝置端 Whisper · 可在手機上使用"
   }
 }

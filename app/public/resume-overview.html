@@ -438,6 +438,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
 .agent-months-lead{margin:22px 0 0;font-size:.82rem;font-weight:700;color:var(--resume-muted)}
 .agent-months{margin-top:8px}
+.resume-project-stack{margin:4px 0 0;font-size:.82rem;color:var(--resume-muted)}
 </style></head><body><a class="resume-skip" href="#content"><span lang="en" data-resume-locale="en" >Skip to content</span><span lang="zh-TW" data-resume-locale="zh-TW" >跳至內容</span></a>
 <header class="resume-header"><div class="resume-header-inner"><a class="resume-logo" href="#top">Blake Lin</a>
 <nav id="resume-navigation" class="resume-navigation" aria-label="Main navigation / 主要導覽"><a href="#projects"><span lang="en" data-resume-locale="en" >Work</span><span lang="zh-TW" data-resume-locale="zh-TW" >作品</span></a><a href="#experience"><span lang="en" data-resume-locale="en" >Experience</span><span lang="zh-TW" data-resume-locale="zh-TW" >經歷</span></a><a href="#about"><span lang="en" data-resume-locale="en" >About</span><span lang="zh-TW" data-resume-locale="zh-TW" >關於我</span></a><a href="#contact"><span lang="en" data-resume-locale="en" >Contact</span><span lang="zh-TW" data-resume-locale="zh-TW" >聯絡</span></a></nav>
@@ -449,7 +450,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
         <p class="resume-role">AI Software Engineer</p>
         <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">林思遠 · Ssu-Yuan Lin</span></h1>
         <p class="resume-lead">I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.</p>
-        <p class="resume-note">Python · C++ · C# · Computer vision · ML pipelines</p>
+        <p class="resume-note">Python · C++ · C# · PyTorch · OpenCV · Computer vision · ML pipelines</p>
         <div class="resume-actions">
           <a class="resume-button" href="./resume/blake-lin-cv-en.pdf" data-resume-cv download><span data-cv-download-label>Download CV</span><span data-cv-open-label>Open CV</span></a>
           <a class="resume-button resume-button-secondary" href="#professional-proof">Explore Work</a>
@@ -482,7 +483,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
         <p class="resume-role">AI Software Engineer</p>
         <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">林思遠 · Ssu-Yuan Lin</span></h1>
         <p class="resume-lead">我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。</p>
-        <p class="resume-note">Python · C++ · C# · 電腦視覺 · ML pipelines</p>
+        <p class="resume-note">Python · C++ · C# · PyTorch · OpenCV · 電腦視覺 · ML pipelines</p>
         <div class="resume-actions">
           <a class="resume-button" href="./resume/blake-lin-cv-zh-tw.pdf" data-resume-cv download><span data-cv-download-label>下載 CV</span><span data-cv-open-label>開啟 CV</span></a>
           <a class="resume-button resume-button-secondary" href="#professional-proof">查看工程實績</a>
@@ -1367,16 +1368,17 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="resume-section-header">
       <div class="resume-section-titles">
         <h2>Personal projects</h2>
-        <p class="resume-section-intro">A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.</p>
+        <p class="resume-section-intro">A research reader that turns papers into reading guides that cite their sources, and an Android voice prototype that never edits the raw recording.</p>
       </div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">Personal project · Sep 2026</span>
-          <span class="resume-block-badge">Source-linked reading guides</span>
+          <span class="resume-block-badge">Reading guides with cited sources</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
+        <p class="resume-project-stack">Python · runs on Claude Code, Codex, AGY, OpenCode or pi</p>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
@@ -1391,7 +1393,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">RESULT</span>
-      <span class="resume-ab-text">Reading guides that keep first-hand content and link back to the source</span>
+      <span class="resume-ab-text">Reading guides that keep first-hand content and cite the paper section behind most claims</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -1476,7 +1478,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">What I did</span>
-          <p class="resume-triad-text">Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and links back to the source. A reading-time estimate picks a short or a long route.</p>
+          <p class="resume-triad-text">Built a reader that turns a paper into an easy-to-read guide, keeps first-hand content where possible, and cites the source paper and section for most claims. A reading-time estimate picks a short or a long route.</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">Scope</span>
@@ -1490,7 +1492,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
       <span class="resume-contract-tag">ACCEPTANCE</span>
-      <p class="resume-contract-desc">Every claim links to its source paper.</p>
+      <p class="resume-contract-desc">Most claims cite the source paper and the section they come from.</p>
     </div>
     
     
@@ -1531,6 +1533,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <span class="resume-block-badge">Raw audio kept · edits need approval</span>
         </div>
         <h3 class="resume-block-title">Transcribe-for-X</h3>
+        <p class="resume-project-stack">Android · Java and C++ (NDK) · on-device Whisper · usable on my phone</p>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
@@ -1696,16 +1699,17 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="resume-section-header">
       <div class="resume-section-titles">
         <h2>個人專案</h2>
-        <p class="resume-section-intro">把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。</p>
+        <p class="resume-section-intro">把論文整理成標明出處的導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。</p>
       </div>
     </div>
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
           <span class="resume-block-kicker">個人專案 · 2026年9月</span>
-          <span class="resume-block-badge">附出處的導讀摘要</span>
+          <span class="resume-block-badge">標明出處的導讀摘要</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
+        <p class="resume-project-stack">Python · 可在 Claude Code、Codex、AGY、OpenCode 或 pi 上執行</p>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
@@ -1720,7 +1724,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <span class="resume-ab-sep" aria-hidden="true">➔</span>
     <div class="resume-ab-seg resume-ab-b">
       <span class="resume-ab-badge">結果</span>
-      <span class="resume-ab-text">保留第一手內容、連回原始出處的導讀摘要</span>
+      <span class="resume-ab-text">保留第一手內容、大多數論點標明原文段落的導讀摘要</span>
     </div>
   </div>
       <div class="resume-stage-box"><div class="resume-diagram-container resume-human-view">
@@ -1805,7 +1809,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
           <span class="resume-triad-label">做法</span>
-          <p class="resume-triad-text">做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，並連回原始出處。依預估閱讀時間選擇短版或長版路線。</p>
+          <p class="resume-triad-text">做了一個導讀工具：把論文整理成好讀的導讀摘要，盡量保留第一手內容，大多數論點標明原論文的出處與段落位置。依預估閱讀時間選擇短版或長版路線。</p>
         </div>
         <div class="resume-triad-item">
           <span class="resume-triad-label">範圍</span>
@@ -1819,7 +1823,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
       <span class="resume-contract-tag">驗收標準</span>
-      <p class="resume-contract-desc">每個論點都連回原論文出處。</p>
+      <p class="resume-contract-desc">大多數論點標明原論文的出處與段落位置。</p>
     </div>
     
     
@@ -1860,6 +1864,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <span class="resume-block-badge">原始錄音保留 · 修改需確認</span>
         </div>
         <h3 class="resume-block-title">Transcribe-for-X</h3>
+        <p class="resume-project-stack">Android · Java 與 C++（NDK）· 裝置端 Whisper · 可在手機上使用</p>
       </div>
       <div class="resume-ab-ribbon resume-human-view">
     <div class="resume-ab-seg resume-ab-a">
@@ -2314,7 +2319,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     </div>
     <details class="resume-detail" id="skills" open>
       <summary><span lang="en" data-resume-locale="en" >Skills</span><span lang="zh-TW" data-resume-locale="zh-TW" >技能</span></summary>
-      <ul class="resume-skills"><li><a href="#career-dynasafe">Python · ML pipelines</a></li><li><a href="#career-metgauge">C++ · Stereo vision · Test design</a></li><li><a href="#career-utechzone">C# · AOI</a></li><li><a href="./projects/study-atlas.html">AI agent workflows · Automated tests</a></li></ul>
+      <ul class="resume-skills"><li><a href="#career-dynasafe">Python · PyTorch · TensorFlow · ML pipelines</a></li><li><a href="#career-metgauge">C++ · OpenCV · Stereo vision · Test design</a></li><li><a href="#career-utechzone">C# · AOI</a></li><li><a href="./projects/study-atlas.html">AI agent workflows · Automated tests</a></li></ul>
     </details>
     <details class="resume-detail" id="education" open>
       <summary><span lang="en" data-resume-locale="en" >Education and certification</span><span lang="zh-TW" data-resume-locale="zh-TW" >學歷與證照</span></summary>
@@ -2370,7 +2375,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     </div>
     <details class="resume-detail" id="skills" open>
       <summary><span lang="en" data-resume-locale="en" >Skills</span><span lang="zh-TW" data-resume-locale="zh-TW" >技能</span></summary>
-      <ul class="resume-skills"><li><a href="#career-dynasafe">Python · ML pipelines</a></li><li><a href="#career-metgauge">C++ · Stereo vision · Test design</a></li><li><a href="#career-utechzone">C# · AOI</a></li><li><a href="./projects/study-atlas.html">AI agent workflows · Automated tests</a></li></ul>
+      <ul class="resume-skills"><li><a href="#career-dynasafe">Python · PyTorch · TensorFlow · ML pipelines</a></li><li><a href="#career-metgauge">C++ · OpenCV · Stereo vision · Test design</a></li><li><a href="#career-utechzone">C# · AOI</a></li><li><a href="./projects/study-atlas.html">AI agent workflows · Automated tests</a></li></ul>
     </details>
     <details class="resume-detail" id="education" open>
       <summary><span lang="en" data-resume-locale="en" >Education and certification</span><span lang="zh-TW" data-resume-locale="zh-TW" >學歷與證照</span></summary>
@@ -2470,7 +2475,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <noscript><p><span lang="en" data-resume-locale="en" >JavaScript is off; both language versions are available below.</span><span lang="zh-TW" data-resume-locale="zh-TW" >JavaScript 關閉時，下方保留兩種語言的完整內容。</span></p></noscript>
   </footer></div>
 </main><script>(function(){
-const data={"name":"Ssu-Yuan (Blake) Lin","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.","context":"Python · C++ · C# · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Download this page","savePackage":"Download everything for offline reading","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Based in Taiwan, Taiwan citizen, available within 2 weeks of an offer. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。","context":"Python · C++ · C# · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"下載精簡版網頁","savePackage":"下載完整離線版","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺。人在台灣、台灣國籍，錄取後兩週內可到職。Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
+const data={"name":"Ssu-Yuan (Blake) Lin","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.","context":"Python · C++ · C# · PyTorch · OpenCV · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Download this page","savePackage":"Download everything for offline reading","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that turns papers into reading guides that cite their sources, and an Android voice prototype that never edits the raw recording.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Based in Taiwan, Taiwan citizen, available within 2 weeks of an offer. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。","context":"Python · C++ · C# · PyTorch · OpenCV · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"下載精簡版網頁","savePackage":"下載完整離線版","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"把論文整理成標明出處的導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺。人在台灣、台灣國籍，錄取後兩週內可到職。Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
 const root=document.documentElement,header=document.querySelector('.resume-header'),nav=document.getElementById('resume-navigation');
 const menu=document.querySelector('[data-resume-menu]'),themeButton=document.querySelector('[data-resume-theme]');
 const languageButtons=document.querySelectorAll('[data-resume-language]');

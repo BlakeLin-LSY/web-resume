@@ -1,10 +1,10 @@
 [
   {
-    "label": "Python · ML pipelines",
+    "label": "Python · PyTorch · TensorFlow · ML pipelines",
     "proofId": "dynasafe"
   },
   {
-    "label": "C++ · Stereo vision · Test design",
+    "label": "C++ · OpenCV · Stereo vision · Test design",
     "proofId": "metgauge"
   },
   {
