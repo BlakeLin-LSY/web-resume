@@ -15,8 +15,8 @@
 - **版面編排調度器**: [`scripts/layout/page-orchestrator.mjs`](../scripts/layout/page-orchestrator.mjs)
   - 負責依據 Manifest 順序動態調用對應模組，保持頂層乾淨。
 - **獨立模組渲染器**: [`scripts/modules/`](../scripts/modules/)
-  - `hero.mjs`（首屏與三大實證數據鐵軌 Impact Rail）
-  - `invariants-anchor.mjs`（四大工程不變量定錨）
+  - `hero.mjs`（首屏：一句定位與三個讀者重點）
+  - `invariants-anchor.mjs`（三條工作原則）
   - `flagship-proof.mjs`（旗艦職涯卡片：DynaSafe 與 MetGauge）
   - `system-projects.mjs`（系統作品卡片：Study Atlas 與 Transcribe-for-X）
   - `career-timeline.mjs`（歷史職涯時間線：UTECHZONE、LIPS 等）
@@ -27,55 +27,37 @@
 
 ---
 
-## 2. 職涯事實正典錨點 (Career Ground-Truth Invariants)
+## 2. 職涯事實的來源與目前狀態
 
-任何對履歷文案或資料檔的修改，必須嚴格遵守以下事實正典，**嚴禁 AI 隨意推論、誇大或虛構**：
+職涯事實的正典在 career-ops：[`modes/_profile.md`](../../../../career-ops-repo/modes/_profile.md) 與 `interview-prep/technical-story-library-2026-09-30/`。本檔只記狀態，不是事實來源；要新增或恢復數字，先改 career-ops 的 claim boundary，再改 `content/data/`。
 
-### 2.1 DynaSafe
-- **核心實證**: `~10×` ML 模型訓練加速。
-- **真實驗證事實**: 分析 PhysicsNeMo 資料載入 I/O 瓶頸，消除 DataLoader 序列化阻塞並導入非同步預取資料管線；以真實 PCAP 封包建構 Nvidia Morpheus 網路異常偵測。
-- **嚴格禁忌**:
-  - **嚴禁自貶式免責聲明**：不得寫「宣稱無 AI 工具協助」、「我診斷了什麼？哪些成果有證據支持？」、「本人回憶...未保存可核對的量測時間」等被審計筆錄口吻。
-  - 應以正面、客觀的系統工程邊界呈現（如 Intent Contract 與 Invariant Constraint）。
+| 項目 | 2026-12-02 狀態 |
+|---|---|
+| DynaSafe ~10× 訓練時間 | 2026-11-27 從公開頁與 CV 移除。owner 2026-12-01 表示有根據（GPU 閒置消除、利用率接近 100%），正在找紀錄。找到並更新 career-ops 前，不得加回。 |
+| UTECHZONE −40%、LIPS 66% | 已移除，沒有 owner 提出的依據。不得恢復。 |
+| MetGauge | 團隊專案。寫「參與」「團隊推進 MVP 到工廠測試」，不寫「主導」。個人負責的部分待 owner 補。 |
+| windowphase 69.5% | 個人專案，28 次實測輸入 token 減少 69.5%。是 CLI 排程工具，不是神經網路。 |
+| Study Atlas 6.0 → 4.6 | 依字數估計的閱讀分鐘（owner 2026-12-01 裁決），不是 token，也不是實測閱讀時間。 |
 
-### 2.2 MetGauge
-- **核心實證**: 12 組立體相機（24 顆相機）大視野高精度光學量測。
-- **真實驗證事實**: 主導量測原型（MVP）推進至產線實機測試；設計多相機外參全域優化標定演算法；設計高架設高度大視野影像拼接管線與 C++/Python 3D 量測演算法。
-- **嚴格禁忌**:
-  - **嚴禁誇大硬體時序**：不得將「次微秒硬體觸發同步匯流排」或「500μs 網路排程抖動」寫為 Blake 的核心貢獻；Blake 的職責專注於原型開發、相機標定校正、演算法設計與大視野拼接。
-
-### 2.3 UTECHZONE
-- **核心實證**: `-40%` AOI Cycle-Time Reduction。
-- **真實驗證事實**: 開發 C# 自動光學檢測演算法與優化檢測工作流，使產線單件檢測耗時縮短 40%；指導兩位工程師，與 10+ 人跨部門團隊共同推進。
-- **嚴格禁忌**:
-  - 不得以個人玩具專案的指標掩蓋此量產工業硬實力。
-
-### 2.4 WindowPhase
-- **核心實證**: 5 小時算力窗口排程 CLI（69.5% token 消耗降低）。
-- **真實驗證事實**: 終端算力排程工具，提供明確的 `--dry-run` 預覽，降低反覆調試消耗。
-- **嚴格禁忌**:
-  - **嚴禁神經網絡幻覺**：絕對不得誤寫為「PyTorch 深度學習模擬與深度估算神經網絡」。
-
-### 2.5 LIPS
-- **核心實證**: 66% 3D 深度量測重複精度；Intel RealSense D415/D435 相機標定校正。
+待 owner 補的事實清單在 showcase 的 `records/2026-12-01-live-review-and-plan.md`。
 
 ---
 
-## 3. 去脂與專業語調守則 (Anti-Slop & Professional Dignity)
+## 3. 文案守則（每一條都來自 2026-12 的三方讀者審查）
 
-1. **零裝飾性 Emoji (Zero Emojis)**:
-   - 全站 SVG 圖表、標籤、按鈕、卡片標題**嚴禁包含任何裝飾性 Emoji**（如 ⛔, ⚡, 🔒, 🎯, 🛡️, 📜, 🧐）。
-2. **零破折號 (Zero Em-Dashes)**:
-   - 中英雙語文案與 JSON 資料檔中**嚴禁使用 em-dash（`—` / `\u2014`）**。
-   - 需連接或補充時，使用結構化標籤、冒號或全形括弧 `（）`。
-3. **零動漫 RPG 對抗人設 (Zero Anime/RPG Personas)**:
-   - 嚴禁在架構審查中出現角色扮演（如 `Staff Reviewer 🧐` vs `Blake 🛡️`）。
-   - 一律採用客觀專業的「關鍵架構取捨與設計審查（Key Architectural Trade-offs & Review）」。
-4. **零偽密碼學演示 (Zero Cryptographic Theater)**:
-   - 嚴禁在使用者無法點擊驗證的介面上堆疊 64 位元 SHA-256 字符串與假綠燈動畫。
-   - 以真實可重現的 **`CI Invariant Gate: PASSED`** 取代。
-5. **移除 AI 浮誇空洞詞彙 (Zero AI Buzzwords)**:
-   - 禁用「第一性工程求解引擎」、「手術刀式擊穿」、「反脆弱交付」等無實質意義的修飾語。
+能用規則抓的，已寫進 Gate 9 的 `COPY_SMELLS`（`scripts/invariants/check-unslop-and-tone-invariants.mjs`），違反時 build 會失敗，錯誤訊息本身就是修法。下面是 gate 抓不到、要靠人判斷的部分。
+
+1. **每句回答一個讀者問題**：說不出它回答什麼，就刪。例：「Each example shows its own date.」已刪。
+2. **標籤寫機制，不寫狀態**：「Loader Bottleneck Identified」→「The loader is the bottleneck / not the GPU or the model」。
+3. **同一件事在一個 case 只講一次**：流程列負責重點；三格與收合層只放新資訊。小標不可重複主標題（「12 Stereo Pairs」小標配「12 Stereo Pairs」主標 → 改成「24 cameras」）。
+4. **「我做的」那格以我為主詞**：「A reading-time gate blocks…」→「Built a gate that…」。團隊成果寫團隊。
+5. **不灌水，也不寫審計筆錄**：範圍與限制寫一句就好（例：「Team project.」「calculated, not measured」）。不寫「紀錄未保存所以…」這類自我辯護，也不寫 guarantees、Zero X 這類絕對說法。
+6. **不在介面上做假的驗證**：不放「GATE PASSED」、綠燈、讀者無法自己驗證的 hash 卡片。
+7. **數字要能追到來源**；計算值要標明是計算值。
+8. **句首大寫（sentence case）、不用 em dash**；中文用全形標點（例如「：」不寫成「: 」）。
+9. **zh-TW 要重寫，不要逐字翻**：避免「顯式／細粒度／突破關鍵弱鏈」這類翻譯腔。
+10. **不用第三人稱稱呼自己**：寫「你」或「我」，不寫「Blake 做過…」。
+11. **首屏只放三個讀者重點**（找出真正瓶頸／走進工廠的電腦視覺／用 AI agent 但結果自己負責）。新增內容前，先確認它支撐其中哪一點。
 
 ---
 
@@ -96,6 +78,8 @@
    - 圖表內的所有節點標籤、階段描述與 Badge 必須透過雙語字典映射，繁體中文模式下嚴禁漏翻為英文。
 3. **響應式 ViewBox 與純向量容器**:
    - 必須宣告合適的 `viewBox`，外層容器透過 `.resume-svg-wrapper` 保障行動端水平滾動防溢出。
+4. **文字必須放得進方框**：改任何標籤後，執行 `PLAYWRIGHT_MODULE=<path>/node_modules/playwright node scripts/check-rendered-svg.mjs`；改前版本有溢出時它會失敗。
+5. **marker id 要帶語言後綴**：中英兩份版面共存，id 重複會讓 zh 圖表的箭頭消失。
 
 ---
 
@@ -113,5 +97,23 @@ node scripts/invariants/run-all-invariants.mjs
 # 3. Next.js 完整型別檢查與生產環境靜態匯出
 cd app && npm run build
 ```
+
+改到文案或 SVG 時，另外執行 `scripts/check-rendered-svg.mjs`（需要瀏覽器，因此沒有放進 CI）。
+
+---
+
+## 6. 交叉審查流程（文案改超過幾句，或準備上線前）
+
+目的是一次找齊問題，不要讓 owner 一輪一輪提醒同樣的修整。
+
+1. **機械檢查**：build（含 Gate 9）、`check-rendered-svg.mjs`、中英導覽各點一次。
+2. **三位獨立讀者**，各自一個 subagent，只讀不改：
+   - 招募人員，掃讀 60–90 秒；
+   - 工程 hiring manager，打開所有收合層；
+   - 台灣招募主管，用 390 px 手機讀 zh-TW。
+   每位都要逐區塊回報「5 秒內讀到的重點」「問題與嚴重度」「可直接替換的文字」「應保留的部分」，並列出實際看過的截圖路徑，沒有截圖的報告不採用。不得捏造事實，缺的事實標 `NEEDS OWNER FACT`。
+3. **合併**：多位讀者都提到的先修；`NEEDS OWNER FACT` 整理成清單問 owner。
+4. **把教訓變成檢查**：同類問題出現第二次，能用 regex 抓的加進 `COPY_SMELLS`（附一句修法），抓不到的加進本檔 §3（附改前→改後例子）。新增規則後，植入一個違規例子，確認 gate 會變紅。
+5. **交付**：中英桌面與手機截圖都看過，再請 owner 確認。
 
 - **不可自動提交 (Git Boundary)**: 任何 git commit 必須等待 Blake 當下的明確指令。

@@ -18,8 +18,54 @@ const BANNED_PATTERNS = [
   "我診斷了什麼？",
   "Staff Reviewer",
   "次微秒硬體觸發同步",
-  "次微秒硬體同步匯流排"
+  "次微秒硬體同步匯流排",
+  // 2026-12-01 live review: internal framing that reads as unverified or AI-generated to recruiters
+  "GATE PASSED",
+  "閘門驗證通過",
+  "Technical Moat",
+  "護城河",
+  "Strict Invariant",
+  "嚴格不變量",
+  "Epistemic Boundary",
+  "認知邊界",
+  "Zero-Data-Loss",
+  "Tokens Leaked",
+  "dogfood",
+  "was not recorded",
+  "沒有留下紀錄"
 ];
+
+// Reader-facing copy smells (2026-12-02 cross-review). Checked against string values only,
+// never keys or identifiers. Each rule names the fix so the failure message is the guidance.
+const COPY_SMELLS = [
+  [/\b(leverag\w*|utiliz\w*|seamless\w*|robust\w*|cutting-edge|state-of-the-art|empower\w*|synerg\w*|holistic|delv\w*|showcas\w*|pivotal|crucial|comprehensive|innovative|world-class|game-chang\w*|unlock\w*|paradigm|landscape|battle-tested|production-grade|elevat\w*|streamlin\w*|spearhead\w*|revolutioni\w*|transformative|mission-critical|best-in-class)\b/i, "AI vocabulary: use the plain word or the mechanism"],
+  [/\b(ensur\w*|guarantee\w*|eliminat\w*|enforc\w*)\b/i, "absolute verb: say what the code does, not that it is guaranteed"],
+  [/\bZero [A-Z]\w+/, "slogan absolute (\"Zero X\"): state the check that proves it, or cut it"],
+  [/\b(serves as|stands as|boasts)\b/i, "fancy 'is': write 'is' or 'has'"],
+  [/\bnot (just|only) [^.]{1,40}, but\b/i, "'not just X, but Y': state the point directly"],
+  [/\bBlake (has|is|can|did|was|became|become|built|led)\b/, "third-person self-reference: write 'I' or 'you'"],
+  [/(顯式|細粒度|賦能|護城河|抓手|閉環|底層邏輯|全方位|極致|無縫|一站式|打造|壁壘|攻堅|擊穿|降維|範式|確保|保證不)/, "zh AI 詞：改用白話或寫出機制"],
+  [/(Technical Moat|Epistemic|Invariant Constraint|Strict Invariant|Critical Link|Value Delivery|Breakthrough)/, "internal framing: use the reader's words (Problem / Key link / Result)"]
+];
+// Exact quotations of recorded material (a user's request, a build transcript) keep their words.
+const COPY_SMELL_ALLOW = ["to utilize in daily", "output guarantees met", "no rehearsal recorded"];
+
+function readerStrings(relPath, content) {
+  if (relPath.endsWith(".json")) {
+    const out = [];
+    const walk = (value, key) => {
+      if (typeof value === "string") { if (key !== "id" && !/^[A-Z0-9_-]+$/.test(value)) out.push(value); }
+      else if (Array.isArray(value)) value.forEach(v => walk(v, key));
+      else if (value && typeof value === "object") for (const [k, v] of Object.entries(value)) walk(v, k);
+    };
+    walk(JSON.parse(content), "");
+    return out;
+  }
+  const code = content.replace(/^\s*(\/\/|\*|\/\*).*$/gm, "").replace(/<!--[\s\S]*?-->/g, "");
+  const literals = [...code.matchAll(/(?<!id:\s*|from\s*|import\s*)"((?:[^"\\\n]|\\.)*)"/g)].map(m => m[1]);
+  const markup = [...code.matchAll(/>([^<>{}$`]{3,})</g)].map(m => m[1]);
+  return [...literals, ...markup];
+}
 
 // Active SVG generator files that must guard language parameter overloading
 const ACTIVE_SVG_GENERATORS = [
@@ -30,14 +76,17 @@ const ACTIVE_SVG_GENERATORS = [
 
 const SCAN_DIRECTORIES = [
   "content/data",
-  "scripts/modules"
+  "scripts/modules",
+  "scripts/layout"
 ];
 
 const INDIVIDUAL_FILES = [
   "content/cv-candidate.json",
   "scripts/generators/components/architecture-duel.mjs",
   "scripts/generators/components/intent-contract.mjs",
-  "scripts/generators/components/proof-receipt.mjs"
+  "scripts/generators/components/svg-circuit-breaker.mjs",
+  "content/project-case-studies.json",
+  "content/engineering-notes.json"
 ];
 
 async function collectFiles(dir) {
@@ -81,7 +130,7 @@ export async function checkUnslopAndToneInvariants() {
     }
 
     // 2. Check for em dashes in data and candidate files
-    if (relPath.endsWith(".json") && content.includes(EM_DASH)) {
+    if ((relPath.startsWith("content/data") || relPath === "content/cv-candidate.json") && content.includes(EM_DASH)) {
       errors.push(`${relPath}: contains em dash (\\u2014); use hyphens or structural separators instead`);
     }
 
@@ -89,6 +138,18 @@ export async function checkUnslopAndToneInvariants() {
     for (const banned of BANNED_PATTERNS) {
       if (content.includes(banned)) {
         errors.push(`${relPath}: contains banned slop/audit phrase "${banned}"`);
+      }
+    }
+
+    // 4. Reader-facing copy smells and em dashes inside rendered strings
+    if (/\.(json|mjs)$/.test(relPath)) {
+      for (const text of readerStrings(relPath, content)) {
+        if (COPY_SMELL_ALLOW.some(allowed => text.includes(allowed))) continue;
+        if (text.includes(EM_DASH)) errors.push(`${relPath}: em dash in reader text: "${text.slice(0, 80)}"`);
+        for (const [pattern, fix] of COPY_SMELLS) {
+          const hit = text.match(pattern);
+          if (hit) errors.push(`${relPath}: "${hit[0]}" (${fix}) in "${text.slice(0, 80)}"`);
+        }
       }
     }
   }

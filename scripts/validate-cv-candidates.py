@@ -26,7 +26,7 @@ def inspect_text(text):
         'blakelin-lsy.github.io/web-resume',
         'Study Atlas',
         'Transcribe-for-X',
-        'Google Grow with Google',
+        'Grow with Google',
         '2020-04',
         '2021-05',
         '2022-04',
@@ -37,9 +37,7 @@ def inspect_text(text):
         'PhysicsNeMo',
         'Claude',
         'Morpheus',
-        'Intel RealSense D415',
-        '40%',
-        '66%'
+        'Intel RealSense D415'
     ]
     for item in profile['professional']:
         expected.extend([item['employer'], item['start'], item['end']])
@@ -51,7 +49,8 @@ def inspect_text(text):
             raise ValueError('Non-public CV field: ' + forbidden)
     if '{' in text or '}' in text:
         raise ValueError('Unreplaced placeholder in CV')
-    for banned in ['40% cost reduction', '0 prompt-injection', 'zero state loss']:
+    # 40% (UTECHZONE) and 66% (LIPS) were retracted on 2026-11-27 with no recorded basis.
+    for banned in ['40%', '66%', '40% cost reduction', '0 prompt-injection', 'zero state loss']:
         if banned in text:
             raise ValueError('Banned speculative claim present: ' + banned)
 
