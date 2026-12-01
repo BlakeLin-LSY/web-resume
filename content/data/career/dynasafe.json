@@ -36,9 +36,9 @@
     }
   },
   "intentContract": {
-    "strictInvariant": {
-      "en": "The simulation data was never confirmed by a heat-flow specialist, so a low training loss did not prove the model usable; I raised this with management.",
-      "zh-TW": "模擬資料一直沒有經過熱流專家確認，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
+    "failureConditions": {
+      "en": "The simulation data was never checked by a heat-flow specialist, so a low training loss did not prove the model usable. I raised it with management.",
+      "zh-TW": "模擬資料一直沒有經過熱流專家檢查，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
     }
   },
   "mirrorDuel": [

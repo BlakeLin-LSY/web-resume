@@ -28,7 +28,7 @@ export function renderSkillsAboutModule({
   const certifications = (profile.certifications ?? []).map(item =>
     localize(lang => `
       <h3><a href="${e(item.url)}">${e(item[lang].title)}</a></h3>
-      <p>${e(item[lang].issuer)} · ${e(item.issued)}</p>
+      <p>${e(item[lang].issuer)} · ${e((([y, m]) => lang === "en" ? `${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(m) - 1]} ${y}` : `${y}年${Number(m)}月`)(item.issued.split("-")))}</p>
     `, "article", `class="resume-education resume-certification"`)
   ).join("");
 

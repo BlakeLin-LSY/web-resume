@@ -8,11 +8,11 @@
     ],
     "en": {
       "title": "Independent projects",
-      "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red."
+      "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket closes only after an independent check and my approval, and each of its 148 safety rules has a test that fails when the rule is removed."
     },
     "zh-TW": {
       "title": "獨立專案",
-      "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。"
+      "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算完成；148 條安全規則各有一個測試，拿掉規則測試就會失敗。"
     }
   },
   {

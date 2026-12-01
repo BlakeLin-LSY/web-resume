@@ -34,7 +34,7 @@ try {
       assert.deepEqual(await section.locator(".field-sample dd:visible").allTextContents(),
         lang === "en" ? ["Found", "None", "Found", "Found"] : ["有結果", "無結果", "有結果", "有結果"]);
       assert.deepEqual(await section.locator(".agent-months time").allTextContents(),
-        ["04", "05", "06", "07", "08", "09", "10", "11", "12"]);
+        lang === "en" ? ["Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] : ["4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]);
       assert.ok(await section.evaluate(element => element.scrollWidth <= element.clientWidth), "section must not overflow");
       assert.deepEqual(errors, []);
       await page.close();

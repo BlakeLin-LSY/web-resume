@@ -30,13 +30,13 @@
   },
   "copy": {
     "en": {
-      "lead": "I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.",
+      "lead": "I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.",
       "context": "Python · C++ · C# · Computer vision · ML pipelines",
       "cv": "Download CV",
       "cvOpen": "Open CV",
       "contact": "Contact",
-      "save": "Save overview HTML",
-      "savePackage": "Save complete reading package",
+      "save": "Download this page",
+      "savePackage": "Download everything for offline reading",
       "language": "Reading language",
       "themeDark": "Switch to dark theme",
       "themeLight": "Switch to light theme",
@@ -53,7 +53,6 @@
       "careerLink": "See professional experience",
       "workHeading": "Personal projects",
       "focus": "A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.",
-      "snapshot": "Built in 2026.",
       "moreWork": "More work",
       "experienceHeading": "Professional experience",
       "experienceIntro": "Four engineering roles. Dashed entries are self-directed study and projects between roles.",
@@ -83,20 +82,6 @@
       "sampleExcerptHide": "Hide Reader Sample",
       "sampleExcerptTitle": "Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)",
       "tradeoffBadge": "Trade-off & Invariant",
-      "lensLabel": "Perspective Lens",
-      "lensAll": "Universal (All)",
-      "lensStaff": "Staff Architect",
-      "lensEm": "Engineering Manager",
-      "lensRecruiter": "CTO / Technical Founder",
-      "lensStaffShort": "Architect",
-      "lensEmShort": "Eng Lead",
-      "lensRecruiterShort": "CTO",
-      "lensStaffDesc": "Focus: root-cause diagnosis, system boundaries, and invariants",
-      "lensEmDesc": "Focus: delivery, review of agent-written code, and automated checks",
-      "lensRecruiterDesc": "Focus: physics background, production computer vision, and AI-agent engineering",
-      "lensCoreQuestion": "Core Question",
-      "lensBreakthrough": "Approach",
-      "lensVerifiedMoat": "Result",
       "duelHeading": "Design trade-offs",
       "duelChallenger": "Question",
       "duelDefense": "Answer",
@@ -114,13 +99,13 @@
       "ribbonLabelB": "RESULT"
     },
     "zh-TW": {
-      "lead": "我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。",
+      "lead": "我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。",
       "context": "Python · C++ · C# · 電腦視覺 · ML pipelines",
       "cv": "下載 CV",
       "cvOpen": "開啟 CV",
       "contact": "聯絡我",
-      "save": "保存概要 HTML",
-      "savePackage": "保存完整閱讀包",
+      "save": "下載精簡版網頁",
+      "savePackage": "下載完整離線版",
       "language": "閱讀語言",
       "themeDark": "切換深色",
       "themeLight": "切換淺色",
@@ -137,7 +122,6 @@
       "careerLink": "查看專業經歷",
       "workHeading": "個人專案",
       "focus": "把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
-      "snapshot": "2026 年製作。",
       "moreWork": "更多作品",
       "experienceHeading": "專業經歷",
       "experienceIntro": "四份工程職務；虛線項目是職務之間的自主學習與專案。",
@@ -167,20 +151,6 @@
       "sampleExcerptHide": "收合雙語樣張",
       "sampleExcerptTitle": "Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）",
       "tradeoffBadge": "架構取捨與不變量",
-      "lensLabel": "審查視角",
-      "lensAll": "全視角",
-      "lensStaff": "系統架構師",
-      "lensEm": "工程主管",
-      "lensRecruiter": "CTO / 技術創辦人",
-      "lensStaffShort": "架構師",
-      "lensEmShort": "工程主管",
-      "lensRecruiterShort": "CTO",
-      "lensStaffDesc": "聚焦：根本原因診斷、系統邊界與不變量",
-      "lensEmDesc": "聚焦：交付、審查 agent 產出的程式碼與自動化檢查",
-      "lensRecruiterDesc": "聚焦：物理背景、量產電腦視覺與 AI agent 工程",
-      "lensCoreQuestion": "核心審查問題",
-      "lensBreakthrough": "做法",
-      "lensVerifiedMoat": "結果",
       "duelHeading": "設計取捨",
       "duelChallenger": "問題",
       "duelDefense": "回答",
@@ -237,9 +207,9 @@
         }
       },
       "intentContract": {
-        "strictInvariant": {
-          "en": "The simulation data was never confirmed by a heat-flow specialist, so a low training loss did not prove the model usable; I raised this with management.",
-          "zh-TW": "模擬資料一直沒有經過熱流專家確認，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
+        "failureConditions": {
+          "en": "The simulation data was never checked by a heat-flow specialist, so a low training loss did not prove the model usable. I raised it with management.",
+          "zh-TW": "模擬資料一直沒有經過熱流專家檢查，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
         }
       },
       "mirrorDuel": [
@@ -437,11 +407,11 @@
       ],
       "en": {
         "title": "Independent projects",
-        "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red."
+        "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket closes only after an independent check and my approval, and each of its 148 safety rules has a test that fails when the rule is removed."
       },
       "zh-TW": {
         "title": "獨立專案",
-        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。"
+        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算完成；148 條安全規則各有一個測試，拿掉規則測試就會失敗。"
       }
     },
     {
@@ -548,17 +518,17 @@
       ],
       "en": {
         "summary": "A reader that turns papers into easy-to-read guides, keeps first-hand content, and links back to the source.",
-        "evidence": "Personal project · 13 Sep 2026",
+        "evidence": "Personal project · Sep 2026",
         "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
         "action": "Read the Study Atlas case",
-        "walkthroughAction": "Try the budget-gate walkthrough"
+        "walkthroughAction": "Try the reading-time gate walkthrough"
       },
       "zh-TW": {
         "summary": "把論文整理成好讀的導讀摘要，保留第一手內容並連回原始出處。",
-        "evidence": "個人專案 · 2026-09-13",
+        "evidence": "個人專案 · 2026年9月",
         "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
         "action": "閱讀 Study Atlas 介紹",
-        "walkthroughAction": "操作預算檢查展示"
+        "walkthroughAction": "操作閱讀時間閘門展示"
       }
     },
     {
@@ -643,13 +613,13 @@
         "MAT-SHOWCASE"
       ],
       "en": {
-        "summary": "A CLI that plans when to start a five-hour usage window around your workday, and shows the schedule before anything runs.",
+        "summary": "A CLI that plans when to start an AI coding tool's five-hour usage window around your workday, and shows the schedule before anything runs.",
         "evidence": "Personal project · Calculated planner",
         "boundary": "Deterministic usage-window scheduling CLI with explicit dry-run command preview.",
         "action": "Read the planner case"
       },
       "zh-TW": {
-        "summary": "依工作日規劃五小時使用視窗何時開始的 CLI；執行前先顯示排程。",
+        "summary": "命令列工具：依工作日排程，決定 AI coding 工具每五小時用量額度從幾點開始計算；執行前先顯示排程。",
         "evidence": "個人專案 · 計算型 planner",
         "boundary": "確定性使用視窗排程 CLI 工具，執行前提供明確的 dry-run 預覽。",
         "action": "查看 planner 介紹"

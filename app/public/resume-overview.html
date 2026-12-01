@@ -51,7 +51,7 @@ html:not(.resume-enhanced) .resume-header{position:static}
 .resume-hero{padding:62px 0 44px;max-width:var(--resume-content-width)}
 .resume-hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
 .resume-hero-left{max-width:42rem}
-.resume-hero-cname{font-size:1.25rem;font-weight:400;color:var(--resume-muted);margin-left:12px;vertical-align:baseline}
+.resume-hero-cname{font-size:1.25rem;font-weight:400;color:var(--resume-muted);margin-left:12px;vertical-align:baseline;letter-spacing:normal;white-space:nowrap}
 .resume-role{font-size:1.06rem;font-weight:650;color:var(--resume-accent);margin-bottom:12px}
 .resume-hero h1,.resume-hero-title{font-size:clamp(2.5rem,5.5vw,4.2rem);font-weight:750;letter-spacing:-.045em;line-height:1.1;margin-bottom:12px}
 .resume-full-name{font-size:.9rem;color:var(--resume-muted);margin-bottom:24px}
@@ -435,6 +435,9 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 .agent-months p{font-size:.78rem;line-height:1.5;color:var(--resume-muted);margin:6px 0 0}
 @media(max-width:860px){.agent-lessons{grid-template-columns:1fr}.agent-months{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .agent-months li{margin:0}
+
+.agent-months-lead{margin:22px 0 0;font-size:.82rem;font-weight:700;color:var(--resume-muted)}
+.agent-months{margin-top:8px}
 </style></head><body><a class="resume-skip" href="#content"><span lang="en" data-resume-locale="en" >Skip to content</span><span lang="zh-TW" data-resume-locale="zh-TW" >跳至內容</span></a>
 <header class="resume-header"><div class="resume-header-inner"><a class="resume-logo" href="#top">Blake Lin</a>
 <nav id="resume-navigation" class="resume-navigation" aria-label="Main navigation / 主要導覽"><a href="#projects"><span lang="en" data-resume-locale="en" >Work</span><span lang="zh-TW" data-resume-locale="zh-TW" >作品</span></a><a href="#experience"><span lang="en" data-resume-locale="en" >Experience</span><span lang="zh-TW" data-resume-locale="zh-TW" >經歷</span></a><a href="#about"><span lang="en" data-resume-locale="en" >About</span><span lang="zh-TW" data-resume-locale="zh-TW" >關於我</span></a><a href="#contact"><span lang="en" data-resume-locale="en" >Contact</span><span lang="zh-TW" data-resume-locale="zh-TW" >聯絡</span></a></nav>
@@ -445,7 +448,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <div class="resume-hero-left">
         <p class="resume-role">AI Software Engineer</p>
         <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">林思遠 · Ssu-Yuan Lin</span></h1>
-        <p class="resume-lead">I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.</p>
+        <p class="resume-lead">I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.</p>
         <p class="resume-note">Python · C++ · C# · Computer vision · ML pipelines</p>
         <div class="resume-actions">
           <a class="resume-button" href="./resume/blake-lin-cv-en.pdf" data-resume-cv download><span data-cv-download-label>Download CV</span><span data-cv-open-label>Open CV</span></a>
@@ -463,13 +466,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">12 pairs</span>
-          <span class="resume-rail-title">Computer vision that reached the factory</span>
+          <span class="resume-rail-title">Computer vision that reached factory testing</span>
           <p class="resume-rail-desc">I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge).</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">16 of 26</span>
           <a class="resume-rail-title" href="#agent-fieldwork">I direct AI agents and own the result ↓</a>
-          <p class="resume-rail-desc">Another AI agent tested my acceptance checks with 26 broken versions, and 16 passed. The checks were fixed and retested; now I try a wrong answer before trusting a check.</p>
+          <p class="resume-rail-desc">Another AI agent gave my acceptance checks 26 broken versions, and 16 slipped through. I fixed the checks and retested; now I try a wrong answer before trusting a check.</p>
         </div>
       </div>
     </div>
@@ -478,7 +481,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <div class="resume-hero-left">
         <p class="resume-role">AI Software Engineer</p>
         <h1 class="resume-hero-title">Blake Lin <span class="resume-hero-cname">林思遠 · Ssu-Yuan Lin</span></h1>
-        <p class="resume-lead">我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。</p>
+        <p class="resume-lead">我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。</p>
         <p class="resume-note">Python · C++ · C# · 電腦視覺 · ML pipelines</p>
         <div class="resume-actions">
           <a class="resume-button" href="./resume/blake-lin-cv-zh-tw.pdf" data-resume-cv download><span data-cv-download-label>下載 CV</span><span data-cv-open-label>開啟 CV</span></a>
@@ -496,13 +499,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">12 組</span>
-          <span class="resume-rail-title">走進工廠的電腦視覺</span>
+          <span class="resume-rail-title">推進到工廠測試的電腦視覺</span>
           <p class="resume-rail-desc">我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">26 個錯版過了 16 個</span>
           <a class="resume-rail-title" href="#agent-fieldwork">我指揮 AI agent，結果由我把關 ↓</a>
-          <p class="resume-rail-desc">另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個過關。檢查修正後重測；現在我會先拿錯答案考檢查，再相信它。</p>
+          <p class="resume-rail-desc">另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個沒被擋下。我修正檢查並重測；現在會先拿錯答案考檢查，再相信它。</p>
         </div>
       </div>
     </div>
@@ -702,12 +705,12 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <span class="resume-contract-title">Scope and limits</span>
   </summary>
   <div class="resume-contract-body">
-<div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">MUST HOLD</span>
-      <p class="resume-contract-desc">The simulation data was never confirmed by a heat-flow specialist, so a low training loss did not prove the model usable; I raised this with management.</p>
+
+    
+    <div class="resume-contract-row resume-contract-failure">
+      <span class="resume-contract-tag">KNOWN LIMIT</span>
+      <p class="resume-contract-desc">The simulation data was never checked by a heat-flow specialist, so a low training loss did not prove the model usable. I raised it with management.</p>
     </div>
-    
-    
   </div>
 </details>
       <details class="resume-duel-drawer resume-human-view" data-architecture-duel>
@@ -871,12 +874,12 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   </summary>
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">MUST HOLD</span>
+      <span class="resume-contract-tag">ACCEPTANCE</span>
       <p class="resume-contract-desc">Stitched 3D measurements must agree with the physical calibration target.</p>
     </div>
     
     <div class="resume-contract-row resume-contract-failure">
-      <span class="resume-contract-tag">WHEN IT FAILS</span>
+      <span class="resume-contract-tag">KNOWN LIMIT</span>
       <p class="resume-contract-desc">On site, calibration never reached agreement with the customer; communication and the site&#39;s physical limits were the blockers.</p>
     </div>
   </div>
@@ -1050,12 +1053,12 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <span class="resume-contract-title">範圍與限制</span>
   </summary>
   <div class="resume-contract-body">
-<div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">必須成立</span>
-      <p class="resume-contract-desc">模擬資料一直沒有經過熱流專家確認，所以訓練 loss 低不代表模型可用；我向主管提出了這點。</p>
+
+    
+    <div class="resume-contract-row resume-contract-failure">
+      <span class="resume-contract-tag">已知限制</span>
+      <p class="resume-contract-desc">模擬資料一直沒有經過熱流專家檢查，所以訓練 loss 低不代表模型可用；我向主管提出了這點。</p>
     </div>
-    
-    
   </div>
 </details>
       <details class="resume-duel-drawer resume-human-view" data-architecture-duel>
@@ -1219,12 +1222,12 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   </summary>
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">必須成立</span>
+      <span class="resume-contract-tag">驗收標準</span>
       <p class="resume-contract-desc">拼接後的 3D 量測必須與實體標定靶一致。</p>
     </div>
     
     <div class="resume-contract-row resume-contract-failure">
-      <span class="resume-contract-tag">失效時</span>
+      <span class="resume-contract-tag">已知限制</span>
       <p class="resume-contract-desc">實地標定始終沒和客戶取得共識；卡住的是溝通，以及現場的物理條件限制。</p>
     </div>
   </div>
@@ -1280,7 +1283,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="agent-lessons"><div class="agent-lesson">
       <span class="agent-lesson-num">16 of 26</span>
       <h3 class="agent-lesson-title">A green check can be wrong</h3>
-      <p>Another AI agent tested our acceptance checks with 26 deliberately broken versions, and 16 passed. One check counted the word &quot;outcome&quot; in a note as a finished result. Now I try a plausible wrong answer before trusting a check.</p>
+      <p>Another AI agent gave my acceptance checks 26 deliberately broken versions, and 16 slipped through. One check counted the word &quot;outcome&quot; in a note as a finished result. I fixed the checks and retested; now I try a plausible wrong answer before trusting a check.</p>
       <details class="agent-try"><summary>Try it: which record has a result?</summary><div class="field-samples"><details class="field-sample" open>
       <summary>Handoff note</summary><pre>{
   &quot;event&quot;: &quot;handoff&quot;,
@@ -1288,8 +1291,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     &quot;note&quot;: &quot;outcome pending&quot;
   }
 }</pre>
-      <dl><div><dt>Search the text</dt><dd>Found</dd></div>
-      <div><dt>Read the event type</dt><dd>None</dd></div></dl>
+      <dl><div><dt>Text search (the flawed check)</dt><dd>Found</dd></div>
+      <div><dt>Event-type check (the fixed check)</dt><dd>None</dd></div></dl>
     </details><details class="field-sample">
       <summary>Recorded outcome</summary><pre>{
   &quot;event&quot;: &quot;outcome&quot;,
@@ -1298,8 +1301,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     &quot;evidence_ref&quot;: &quot;commit abc&quot;
   }
 }</pre>
-      <dl><div><dt>Search the text</dt><dd>Found</dd></div>
-      <div><dt>Read the event type</dt><dd>Found</dd></div></dl>
+      <dl><div><dt>Text search (the flawed check)</dt><dd>Found</dd></div>
+      <div><dt>Event-type check (the fixed check)</dt><dd>Found</dd></div></dl>
     </details></div></details>
     </div><div class="agent-lesson">
       <span class="agent-lesson-num">1 extra owner</span>
@@ -1312,11 +1315,12 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <p>Before a session ends, the agent updates one status page, so the next session starts from it instead of rereading every log.</p>
       
     </div></div>
-    <ol class="agent-months" aria-label="One turning point per month"><li><details><summary><time datetime="2026-04">04</time><span>Handoff</span></summary><p>Sessions began leaving one page of current work for the next one.</p></details></li><li><details><summary><time datetime="2026-05">05</time><span>Connection</span></summary><p>A review found the missing Discord adapter; adding it gave messages a way in.</p></details></li><li><details><summary><time datetime="2026-06">06</time><span>Routing</span></summary><p>Bots in one thread talked over each other; group threads switched to explicit mentions.</p></details></li><li><details><summary><time datetime="2026-07">07</time><span>First full run</span></summary><p>I took CAPER through its own five steps and accepted the first decision card.</p></details></li><li><details><summary><time datetime="2026-08">08</time><span>Ownership</span></summary><p>Four tools drafted the same brief; one invented a co-owner until the corrected run.</p></details></li><li><details><summary><time datetime="2026-09">09</time><span>Delivery</span></summary><p>Study Atlas turned a Discord paper request into a reading guide that matched byte for byte.</p></details></li><li><details><summary><time datetime="2026-10">10</time><span>Online</span></summary><p>I paused the old agent system, kept its reusable tools and put this site online.</p></details></li><li><details><summary><time datetime="2026-11">11</time><span>Test the checker</span></summary><p>An AI reviewer showed 16 of 26 broken versions passing; the checks were fixed and retested.</p></details></li><li><details><summary><time datetime="2026-12">12</time><span>Personal context</span></summary><p>With my written preferences, two agents met most of five task criteria; without them, none.</p></details></li></ol>
+    <p class="agent-months-lead">What I worked on, month by month</p>
+    <ol class="agent-months" aria-label="One turning point per month"><li><details><summary><time datetime="2026-04">Apr</time><span>Handoff</span></summary><p>Sessions began leaving one page of current work for the next one.</p></details></li><li><details><summary><time datetime="2026-05">May</time><span>Connection</span></summary><p>A review found the bot had no code to receive Discord messages; adding it gave requests a way in.</p></details></li><li><details><summary><time datetime="2026-06">Jun</time><span>Routing</span></summary><p>Several bots answered the same message; group threads switched to @mentions.</p></details></li><li><details><summary><time datetime="2026-07">Jul</time><span>First full run</span></summary><p>Ran my five-step method (clarify, plan, split, build, review) on itself for the first time and accepted its first conclusion.</p></details></li><li><details><summary><time datetime="2026-08">Aug</time><span>Ownership</span></summary><p>Four tools drafted the same brief; one invented a co-owner until the corrected run.</p></details></li><li><details><summary><time datetime="2026-09">Sep</time><span>Delivery</span></summary><p>Study Atlas turned a Discord paper request into a reading guide that matched byte for byte.</p></details></li><li><details><summary><time datetime="2026-10">Oct</time><span>Online</span></summary><p>I paused the old agent system, kept its reusable tools and put this site online.</p></details></li><li><details><summary><time datetime="2026-11">Nov</time><span>Test the checker</span></summary><p>An AI reviewer showed 16 of 26 broken versions slipping through; I fixed the checks and retested.</p></details></li><li><details><summary><time datetime="2026-12">Dec</time><span>Personal context</span></summary><p>With my written preferences, two agents met 4 and 5 of 5 task criteria; without them, 0.</p></details></li></ol>
   </section></div><div lang="zh-TW" data-resume-locale="zh-TW" ><section id="agent-fieldwork" class="resume-section agent-fieldwork">
     <div class="resume-section-header">
       <div class="resume-section-titles">
-        <p class="resume-invariants-kicker">與 AI agent 合作 · 2026 年 4 至 12 月</p>
+        <p class="resume-invariants-kicker">與 AI agent 合作 · 2026年4月至12月</p>
         <h2>把工作交給 AI agent 學到的三件事</h2>
         <p class="resume-section-intro">用 coding agent 做的個人專案。每一件都來自一次出錯。</p>
       </div>
@@ -1324,7 +1328,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="agent-lessons"><div class="agent-lesson">
       <span class="agent-lesson-num">26 個錯版過了 16 個</span>
       <h3 class="agent-lesson-title">綠燈也會亮錯</h3>
-      <p>另一個 AI 驗證者拿 26 個故意做錯的版本考驗收檢查，有 16 個過關。其中一項只因備註裡出現「outcome」這個字，就判定工作已有結果。現在我會先拿一個看似合理的錯答案考檢查，再相信它。</p>
+      <p>另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個沒被擋下。其中一項只因備註裡出現「outcome」這個字，就判定工作已有結果。我修正檢查並重測；現在會先拿一個看似合理的錯答案考檢查，再相信它。</p>
       <details class="agent-try"><summary>試試看：哪一筆真的有結果？</summary><div class="field-samples"><details class="field-sample" open>
       <summary>交班備註</summary><pre>{
   &quot;event&quot;: &quot;handoff&quot;,
@@ -1332,8 +1336,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     &quot;note&quot;: &quot;outcome pending&quot;
   }
 }</pre>
-      <dl><div><dt>搜尋全文</dt><dd>有結果</dd></div>
-      <div><dt>讀取事件類型</dt><dd>無結果</dd></div></dl>
+      <dl><div><dt>關鍵字搜尋（有漏洞的檢查）</dt><dd>有結果</dd></div>
+      <div><dt>讀取事件類型（修正後的檢查）</dt><dd>無結果</dd></div></dl>
     </details><details class="field-sample">
       <summary>結果事件</summary><pre>{
   &quot;event&quot;: &quot;outcome&quot;,
@@ -1342,8 +1346,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     &quot;evidence_ref&quot;: &quot;commit abc&quot;
   }
 }</pre>
-      <dl><div><dt>搜尋全文</dt><dd>有結果</dd></div>
-      <div><dt>讀取事件類型</dt><dd>有結果</dd></div></dl>
+      <dl><div><dt>關鍵字搜尋（有漏洞的檢查）</dt><dd>有結果</dd></div>
+      <div><dt>讀取事件類型（修正後的檢查）</dt><dd>有結果</dd></div></dl>
     </details></div></details>
     </div><div class="agent-lesson">
       <span class="agent-lesson-num">多出 1 位負責人</span>
@@ -1356,7 +1360,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       <p>每次收工前，agent 先更新一頁現況；下一場對話從這一頁開始，不必重翻所有紀錄。</p>
       
     </div></div>
-    <ol class="agent-months" aria-label="每月一個轉折"><li><details><summary><time datetime="2026-04">04</time><span>交班</span></summary><p>收工時留一頁現況，下一場對話打開就能接手。</p></details></li><li><details><summary><time datetime="2026-05">05</time><span>接通</span></summary><p>盤點時發現少了接收 Discord 訊息的程式，補上後才有入口。</p></details></li><li><details><summary><time datetime="2026-06">06</time><span>點名</span></summary><p>同一串裡幾個 bot 搶答，多人時改用 @ 點名。</p></details></li><li><details><summary><time datetime="2026-07">07</time><span>跑完一輪</span></summary><p>用 CAPER 自己做第一次試跑，驗收第一張結論卡。</p></details></li><li><details><summary><time datetime="2026-08">08</time><span>保留分工</span></summary><p>四種工具整理同一份需求，其中一個多加了負責人，修正後才保留原分工。</p></details></li><li><details><summary><time datetime="2026-09">09</time><span>交付</span></summary><p>Study Atlas 把 Discord 上的論文請求交回閱讀材料，兩份檔案逐位元相同。</p></details></li><li><details><summary><time datetime="2026-10">10</time><span>上線</span></summary><p>暫停舊的 agent 系統、留下可沿用的工具，把這個網站上線。</p></details></li><li><details><summary><time datetime="2026-11">11</time><span>驗收也要測</span></summary><p>AI 驗證者發現 26 個錯版過了 16 個；檢查修正後重測。</p></details></li><li><details><summary><time datetime="2026-12">12</time><span>個人偏好</span></summary><p>讀過我寫下的偏好，兩個 agent 在五個任務裡大多達標；拿掉後都沒有達標。</p></details></li></ol>
+    <p class="agent-months-lead">每個月做了什麼</p>
+    <ol class="agent-months" aria-label="每月一個轉折"><li><details><summary><time datetime="2026-04">4月</time><span>交班</span></summary><p>收工時留一頁現況，下一場對話打開就能接手。</p></details></li><li><details><summary><time datetime="2026-05">5月</time><span>接通</span></summary><p>盤點時發現 bot 沒有接收 Discord 訊息的程式，補上後需求才有入口。</p></details></li><li><details><summary><time datetime="2026-06">6月</time><span>點名</span></summary><p>同一串裡幾個 bot 搶答，多人時改用 @ 點名。</p></details></li><li><details><summary><time datetime="2026-07">7月</time><span>跑完一輪</span></summary><p>第一次用我的五步方法（問清楚、畫出做法、拆小、動手、回頭看）跑它自己，並驗收第一份結論。</p></details></li><li><details><summary><time datetime="2026-08">8月</time><span>保留分工</span></summary><p>四種工具整理同一份需求，其中一個多加了負責人，修正後才保留原分工。</p></details></li><li><details><summary><time datetime="2026-09">9月</time><span>交付</span></summary><p>Study Atlas 把 Discord 上的論文請求交回閱讀材料，兩份檔案逐位元相同。</p></details></li><li><details><summary><time datetime="2026-10">10月</time><span>上線</span></summary><p>暫停舊的 agent 系統、留下可沿用的工具，把這個網站上線。</p></details></li><li><details><summary><time datetime="2026-11">11月</time><span>驗收也要測</span></summary><p>AI 驗證者發現 26 個錯版有 16 個沒被擋下；我修正檢查並重測。</p></details></li><li><details><summary><time datetime="2026-12">12月</time><span>個人偏好</span></summary><p>讀過我寫下的偏好，兩個 agent 在五個任務中分別達標 4 個和 5 個；拿掉後都是 0 個。</p></details></li></ol>
   </section></div>
 <div lang="en" data-resume-locale="en" ><section id="projects" class="resume-section">
     <div class="resume-section-header">
@@ -1368,7 +1373,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
-          <span class="resume-block-kicker">Personal project · 13 Sep 2026</span>
+          <span class="resume-block-kicker">Personal project · Sep 2026</span>
           <span class="resume-block-badge">Source-linked reading guides</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
@@ -1484,7 +1489,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   </summary>
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">MUST HOLD</span>
+      <span class="resume-contract-tag">ACCEPTANCE</span>
       <p class="resume-contract-desc">Every claim links to its source paper.</p>
     </div>
     
@@ -1517,7 +1522,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 </details>
       <div class="resume-block-actions resume-human-view">
         <a class="resume-work-link" data-resume-case href="./projects/study-atlas.html?lang=en">Read the Study Atlas case <span aria-hidden="true">↗</span></a>
-        <a class="resume-work-link resume-work-link-secondary" data-resume-walkthrough href="./projects/study-atlas.html?lang=en#walkthrough">Try the budget-gate walkthrough <span aria-hidden="true">↗</span></a>
+        <a class="resume-work-link resume-work-link-secondary" data-resume-walkthrough href="./projects/study-atlas.html?lang=en#walkthrough">Try the reading-time gate walkthrough <span aria-hidden="true">↗</span></a>
       </div>
     </article><article class="resume-focal-block" data-project-id="transcribe-for-x">
       <div class="resume-block-header">
@@ -1569,7 +1574,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
         <!-- Central Isolation Barrier -->
         <line x1="125" y1="90" x2="745" y2="90" class="resume-isolation-barrier"/>
-        <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">RAW AUDIO STAYS ABOVE THIS LINE · EDITS STAY BELOW</text>
+        <text x="435" y="94" class="resume-isolation-text" text-anchor="middle">RAW AUDIO STAYS ABOVE THIS LINE · EDITS STAY BELOW</text>
 
         <!-- Track 1: Immutable (Top) -->
         <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx-en)"/>
@@ -1636,7 +1641,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
     
     <div class="resume-contract-row resume-contract-failure">
-      <span class="resume-contract-tag">WHEN IT FAILS</span>
+      <span class="resume-contract-tag">KNOWN LIMIT</span>
       <p class="resume-contract-desc">If a recording fails its integrity check, it is marked incomplete and not sent to speech recognition.</p>
     </div>
   </div>
@@ -1684,7 +1689,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       </div>
     </article></div>
     <div class="resume-more-work">
-      <p><span class="resume-note">More work</span> · <a data-resume-case href="./projects/windowphase.html?lang=en">windowphase</a>: A CLI that plans when to start a five-hour usage window around your workday, and shows the schedule before anything runs.</p>
+      <p><span class="resume-note">More work</span> · <a data-resume-case href="./projects/windowphase.html?lang=en">windowphase</a>: A CLI that plans when to start an AI coding tool&#39;s five-hour usage window around your workday, and shows the schedule before anything runs.</p>
       <p><a data-resume-notes href="./engineering-notes.html?lang=en">Engineering notes: debugging, testing and decisions →</a></p>
     </div>
   </section></div><div lang="zh-TW" data-resume-locale="zh-TW" ><section id="projects" class="resume-section">
@@ -1697,7 +1702,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     <div class="resume-focal-stack"><article class="resume-focal-block" data-project-id="study-atlas">
       <div class="resume-block-header">
         <div class="resume-block-meta">
-          <span class="resume-block-kicker">個人專案 · 2026-09-13</span>
+          <span class="resume-block-kicker">個人專案 · 2026年9月</span>
           <span class="resume-block-badge">附出處的導讀摘要</span>
         </div>
         <h3 class="resume-block-title">Study Atlas</h3>
@@ -1813,7 +1818,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   </summary>
   <div class="resume-contract-body">
 <div class="resume-contract-row resume-contract-invariant">
-      <span class="resume-contract-tag">必須成立</span>
+      <span class="resume-contract-tag">驗收標準</span>
       <p class="resume-contract-desc">每個論點都連回原論文出處。</p>
     </div>
     
@@ -1846,7 +1851,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 </details>
       <div class="resume-block-actions resume-human-view">
         <a class="resume-work-link" data-resume-case href="./projects/study-atlas.html?lang=zh-TW">閱讀 Study Atlas 介紹 <span aria-hidden="true">↗</span></a>
-        <a class="resume-work-link resume-work-link-secondary" data-resume-walkthrough href="./projects/study-atlas.html?lang=zh-TW#walkthrough">操作預算檢查展示 <span aria-hidden="true">↗</span></a>
+        <a class="resume-work-link resume-work-link-secondary" data-resume-walkthrough href="./projects/study-atlas.html?lang=zh-TW#walkthrough">操作閱讀時間閘門展示 <span aria-hidden="true">↗</span></a>
       </div>
     </article><article class="resume-focal-block" data-project-id="transcribe-for-x">
       <div class="resume-block-header">
@@ -1898,7 +1903,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
         <!-- Central Isolation Barrier -->
         <line x1="125" y1="90" x2="745" y2="90" class="resume-isolation-barrier"/>
-        <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">原始錄音在線上方 · 修改在線下方</text>
+        <text x="435" y="94" class="resume-isolation-text" text-anchor="middle">原始錄音在線上方 · 修改在線下方</text>
 
         <!-- Track 1: Immutable (Top) -->
         <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#arrow-tfx-zh-TW)"/>
@@ -1965,7 +1970,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 
     
     <div class="resume-contract-row resume-contract-failure">
-      <span class="resume-contract-tag">失效時</span>
+      <span class="resume-contract-tag">已知限制</span>
       <p class="resume-contract-desc">錄音若未通過完整性檢查，會標為未完成，不送進語音辨識。</p>
     </div>
   </div>
@@ -2013,7 +2018,7 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
       </div>
     </article></div>
     <div class="resume-more-work">
-      <p><span class="resume-note">更多作品</span> · <a data-resume-case href="./projects/windowphase.html?lang=zh-TW">windowphase</a>：依工作日規劃五小時使用視窗何時開始的 CLI；執行前先顯示排程。</p>
+      <p><span class="resume-note">更多作品</span> · <a data-resume-case href="./projects/windowphase.html?lang=zh-TW">windowphase</a>：命令列工具：依工作日排程，決定 AI coding 工具每五小時用量額度從幾點開始計算；執行前先顯示排程。</p>
       <p><a data-resume-notes href="./engineering-notes.html?lang=zh-TW">工程筆記：排錯、測試與決策 →</a></p>
     </div>
   </section></div>
@@ -2029,13 +2034,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red.</p>
+        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket closes only after an independent check and my approval, and each of its 148 safety rules has a test that fails when the rule is removed.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算完成；148 條安全規則各有一個測試，拿掉規則測試就會失敗。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >
@@ -2171,13 +2176,13 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
           <h3>Independent projects</h3>
           <p class="resume-date">May 2026 – Ongoing</p>
         </div>
-        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval, and disabling any of its 148 safety rules turns a test red.</p>
+        <p>Agent Ticket Kanban: dispatches tickets to AI agents; a ticket closes only after an independent check and my approval, and each of its 148 safety rules has a test that fails when the rule is removed.</p>
       </div><div lang="zh-TW" data-resume-locale="zh-TW" >
         <div class="resume-career-heading">
           <h3>獨立專案</h3>
           <p class="resume-date">2026年5月 – 持續中</p>
         </div>
-        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。</p>
+        <p>Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算完成；148 條安全規則各有一個測試，拿掉規則測試就會失敗。</p>
       </div>
     </article><article class="resume-career" id="career-dynasafe" data-career-id="dynasafe">
       <div lang="en" data-resume-locale="en" >
@@ -2328,10 +2333,10 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     </article>
       <article lang="en" data-resume-locale="en" class="resume-education resume-certification">
       <h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/5QQF0HG0VAIX">Google Cybersecurity Professional Certificate</a></h3>
-      <p>Google · Coursera · 2026-11</p>
+      <p>Google · Coursera · Nov 2026</p>
     </article><article lang="zh-TW" data-resume-locale="zh-TW" class="resume-education resume-certification">
       <h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/5QQF0HG0VAIX">Google 資安專業證書</a></h3>
-      <p>Google · Coursera · 2026-11</p>
+      <p>Google · Coursera · 2026年11月</p>
     </article>
     </details>
     <details class="resume-detail">
@@ -2384,10 +2389,10 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
     </article>
       <article lang="en" data-resume-locale="en" class="resume-education resume-certification">
       <h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/5QQF0HG0VAIX">Google Cybersecurity Professional Certificate</a></h3>
-      <p>Google · Coursera · 2026-11</p>
+      <p>Google · Coursera · Nov 2026</p>
     </article><article lang="zh-TW" data-resume-locale="zh-TW" class="resume-education resume-certification">
       <h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/5QQF0HG0VAIX">Google 資安專業證書</a></h3>
-      <p>Google · Coursera · 2026-11</p>
+      <p>Google · Coursera · 2026年11月</p>
     </article>
     </details>
     <details class="resume-detail">
@@ -2433,8 +2438,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   <footer class="resume-footer">
     <p>Blake Lin · AI Software Engineer</p>
     <p data-save-actions>
-      <a href="./resume-overview.html" download="blake-lin-resume-overview.html" data-save-overview>Save overview HTML</a>
-      <span>· <a href="./blake-lin-application-preview.zip" download="blake-lin-application-preview.zip" data-save-package>Save complete reading package</a></span>
+      <a href="./resume-overview.html" download="blake-lin-resume-overview.html" data-save-overview>Download this page</a>
+      <span>· <a href="./blake-lin-application-preview.zip" download="blake-lin-application-preview.zip" data-save-package>Download everything for offline reading</a></span>
     </p>
     <p class="resume-note" data-save-scope>The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.</p>
     <p class="resume-note" data-package-scope>Case pages, engineering notes and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.</p>
@@ -2457,15 +2462,15 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   <footer class="resume-footer">
     <p>林思遠 Blake Lin · AI Software Engineer</p>
     <p data-save-actions>
-      <a href="./resume-overview.html" download="blake-lin-resume-overview.html" data-save-overview>保存概要 HTML</a>
-      <span>· <a href="./blake-lin-application-preview.zip" download="blake-lin-application-preview.zip" data-save-package>保存完整閱讀包</a></span>
+      <a href="./resume-overview.html" download="blake-lin-resume-overview.html" data-save-overview>下載精簡版網頁</a>
+      <span>· <a href="./blake-lin-application-preview.zip" download="blake-lin-application-preview.zip" data-save-package>下載完整離線版</a></span>
     </p>
     <p class="resume-note" data-save-scope>完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。</p>
     <p class="resume-note" data-package-scope>作品頁、工程筆記與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。</p>
     <noscript><p><span lang="en" data-resume-locale="en" >JavaScript is off; both language versions are available below.</span><span lang="zh-TW" data-resume-locale="zh-TW" >JavaScript 關閉時，下方保留兩種語言的完整內容。</span></p></noscript>
   </footer></div>
 </main><script>(function(){
-const data={"name":"Ssu-Yuan (Blake) Lin","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.","context":"Python · C++ · C# · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Save overview HTML","savePackage":"Save complete reading package","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.","snapshot":"Built in 2026.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Based in Taiwan, Taiwan citizen, available within 2 weeks of an offer. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","lensLabel":"Perspective Lens","lensAll":"Universal (All)","lensStaff":"Staff Architect","lensEm":"Engineering Manager","lensRecruiter":"CTO / Technical Founder","lensStaffShort":"Architect","lensEmShort":"Eng Lead","lensRecruiterShort":"CTO","lensStaffDesc":"Focus: root-cause diagnosis, system boundaries, and invariants","lensEmDesc":"Focus: delivery, review of agent-written code, and automated checks","lensRecruiterDesc":"Focus: physics background, production computer vision, and AI-agent engineering","lensCoreQuestion":"Core Question","lensBreakthrough":"Approach","lensVerifiedMoat":"Result","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。","context":"Python · C++ · C# · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"保存概要 HTML","savePackage":"保存完整閱讀包","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。","snapshot":"2026 年製作。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺。人在台灣、台灣國籍，錄取後兩週內可到職。Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","lensLabel":"審查視角","lensAll":"全視角","lensStaff":"系統架構師","lensEm":"工程主管","lensRecruiter":"CTO / 技術創辦人","lensStaffShort":"架構師","lensEmShort":"工程主管","lensRecruiterShort":"CTO","lensStaffDesc":"聚焦：根本原因診斷、系統邊界與不變量","lensEmDesc":"聚焦：交付、審查 agent 產出的程式碼與自動化檢查","lensRecruiterDesc":"聚焦：物理背景、量產電腦視覺與 AI agent 工程","lensCoreQuestion":"核心審查問題","lensBreakthrough":"做法","lensVerifiedMoat":"結果","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
+const data={"name":"Ssu-Yuan (Blake) Lin","copy":{"en":{"lead":"I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of computer vision and hardware-software integration work.","context":"Python · C++ · C# · Computer vision · ML pipelines","cv":"Download CV","cvOpen":"Open CV","contact":"Contact","save":"Download this page","savePackage":"Download everything for offline reading","language":"Reading language","themeDark":"Switch to dark theme","themeLight":"Switch to light theme","menu":"Menu","skip":"Skip to content","nav":{"projects":"Work","experience":"Experience","about":"About","contact":"Contact"},"proofHeading":"Cases from my jobs","proofIntro":"A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.","careerLink":"See professional experience","workHeading":"Personal projects","focus":"A research reader that turns papers into source-linked reading guides, and an Android voice prototype that never edits the raw recording.","moreWork":"More work","experienceHeading":"Professional experience","experienceIntro":"Four engineering roles. Dashed entries are self-directed study and projects between roles.","careerDetail":"Work details","researchHeading":"Research and ongoing learning","aboutHeading":"About","about":"Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.","skillsHeading":"Skills","educationHeading":"Education and certification","personalHeading":"Beyond engineering","personal":"I enjoy trail running and exploring nature.","contactHeading":"Let's talk about the work.","contactLead":"Open to AI software, ML pipeline and computer vision roles. Based in Taiwan, Taiwan citizen, available within 2 weeks of an offer. Email reaches me fastest.","linkedin":"LinkedIn","cvOther":"繁體中文 CV","footer":"Blake Lin · AI Software Engineer","saveScope":"The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.","offlineScope":"All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.","noJs":"JavaScript is off; both language versions are available below.","metadataDescription":"AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.","github":"GitHub","modeHuman":"Visual","modeAgent":"AST / Spec","modeSwitch":"Reading perspective","agentBadge":"AST / IR / Evidence Verified","sampleExcerptBtn":"View Live Reader Sample","sampleExcerptHide":"Hide Reader Sample","sampleExcerptTitle":"Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)","tradeoffBadge":"Trade-off & Invariant","duelHeading":"Design trade-offs","duelChallenger":"Question","duelDefense":"Answer","duelToggleOpen":"Review Architecture Trade-offs","duelToggleClose":"Close Architecture Review","proofReceiptHeading":"Verification Receipts & Invariant Seals","proofShaLabel":"SHA-256 Digital Seal","proofStatusPass":"VERIFIED INVARIANT","proofVerifyBtn":"Run Live Invariant Gate","frameworkHeading":"Engineering Methodology","frameworkTitle":"Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)","frameworkIntro":"Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.","ribbonLabelA":"PROBLEM","ribbonLabelLink":"KEY LINK","ribbonLabelB":"RESULT"},"zh-TW":{"lead":"我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合經驗。","context":"Python · C++ · C# · 電腦視覺 · ML pipelines","cv":"下載 CV","cvOpen":"開啟 CV","contact":"聯絡我","save":"下載精簡版網頁","savePackage":"下載完整離線版","language":"閱讀語言","themeDark":"切換深色","themeLight":"切換淺色","menu":"選單","skip":"跳至內容","nav":{"projects":"作品","experience":"經歷","about":"關於我","contact":"聯絡"},"proofHeading":"職場案例","proofIntro":"一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。","careerLink":"查看專業經歷","workHeading":"個人專案","focus":"把論文整理成附出處導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。","moreWork":"更多作品","experienceHeading":"專業經歷","experienceIntro":"四份工程職務；虛線項目是職務之間的自主學習與專案。","careerDetail":"工作細節","researchHeading":"研究與持續學習","aboutHeading":"關於我","about":"物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。","skillsHeading":"技能","educationHeading":"學歷與證照","personalHeading":"工程之外","personal":"我喜歡越野跑與探索自然。","contactHeading":"與我聯絡","contactLead":"適合 AI 軟體、ML pipeline 與電腦視覺職缺。人在台灣、台灣國籍，錄取後兩週內可到職。Email 最快聯絡到我。","linkedin":"LinkedIn","cvOther":"English CV","footer":"林思遠 Blake Lin · AI Software Engineer","saveScope":"完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。","offlineScope":"作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。","noJs":"JavaScript 關閉時，下方保留兩種語言的完整內容。","metadataDescription":"AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。","github":"GitHub","modeHuman":"視覺","modeAgent":"規格","modeSwitch":"閱讀視角","agentBadge":"AST / IR / 驗證收據","sampleExcerptBtn":"檢視真實雙語樣張","sampleExcerptHide":"收合雙語樣張","sampleExcerptTitle":"Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）","tradeoffBadge":"架構取捨與不變量","duelHeading":"設計取捨","duelChallenger":"問題","duelDefense":"回答","duelToggleOpen":"審查架構取捨","duelToggleClose":"收合架構審查","proofReceiptHeading":"不變量驗證收據","proofShaLabel":"SHA-256 數位封籤","proofStatusPass":"不變量驗證通過","proofVerifyBtn":"執行即時不變量驗證","frameworkHeading":"工程方法論","frameworkTitle":"物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)","frameworkIntro":"把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。","ribbonLabelA":"問題","ribbonLabelLink":"關鍵環節","ribbonLabelB":"結果"}}};
 const root=document.documentElement,header=document.querySelector('.resume-header'),nav=document.getElementById('resume-navigation');
 const menu=document.querySelector('[data-resume-menu]'),themeButton=document.querySelector('[data-resume-theme]');
 const languageButtons=document.querySelectorAll('[data-resume-language]');

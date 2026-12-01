@@ -46,7 +46,7 @@ html:not(.resume-enhanced) .resume-header{position:static}
 .resume-hero{padding:62px 0 44px;max-width:var(--resume-content-width)}
 .resume-hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
 .resume-hero-left{max-width:42rem}
-.resume-hero-cname{font-size:1.25rem;font-weight:400;color:var(--resume-muted);margin-left:12px;vertical-align:baseline}
+.resume-hero-cname{font-size:1.25rem;font-weight:400;color:var(--resume-muted);margin-left:12px;vertical-align:baseline;letter-spacing:normal;white-space:nowrap}
 .resume-role{font-size:1.06rem;font-weight:650;color:var(--resume-accent);margin-bottom:12px}
 .resume-hero h1,.resume-hero-title{font-size:clamp(2.5rem,5.5vw,4.2rem);font-weight:750;letter-spacing:-.045em;line-height:1.1;margin-bottom:12px}
 .resume-full-name{font-size:.9rem;color:var(--resume-muted);margin-bottom:24px}
@@ -430,3 +430,6 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
 .agent-months p{font-size:.78rem;line-height:1.5;color:var(--resume-muted);margin:6px 0 0}
 @media(max-width:860px){.agent-lessons{grid-template-columns:1fr}.agent-months{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .agent-months li{margin:0}
+
+.agent-months-lead{margin:22px 0 0;font-size:.82rem;font-weight:700;color:var(--resume-muted)}
+.agent-months{margin-top:8px}

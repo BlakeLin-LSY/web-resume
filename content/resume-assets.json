@@ -5,14 +5,14 @@
   "locales": {
     "en": {
       "file": "blake-lin-cv-en.pdf",
-      "bytes": 45163,
-      "sha256": "6026596bf776988b4382535d0b4cb3d0d3761e37353b246899509ddcd2b29654",
+      "bytes": 45198,
+      "sha256": "e6866ef075353b323bd20f538520ed12b814f0eba37157b3d1045448ae83cc64",
       "pageCount": 1
     },
     "zh-TW": {
       "file": "blake-lin-cv-zh-tw.pdf",
-      "bytes": 689099,
-      "sha256": "2320cf66adb11cdf59e273c0b4b5c86b93833dd0b5b388887c59c3fce52f8acb",
+      "bytes": 687441,
+      "sha256": "51af2817588e855899b86744fdfd13a2f9f5a20fca66acd94c2644b4cb132e1e",
       "pageCount": 1
     }
   }

@@ -27,13 +27,13 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">${isEn ? "12 pairs" : "12 組"}</span>
-          <span class="resume-rail-title">${isEn ? "Computer vision that reached the factory" : "走進工廠的電腦視覺"}</span>
+          <span class="resume-rail-title">${isEn ? "Computer vision that reached factory testing" : "推進到工廠測試的電腦視覺"}</span>
           <p class="resume-rail-desc">${isEn ? "I owned the vision system of a 12-stereo-pair 3D measurement line, from optics and calibration to algorithms and the PoC; the team took it to factory testing (MetGauge)." : "我負責 12 組立體相機 3D 量測產線的視覺系統，從光學、標定到演算法與 PoC；團隊把它推進到工廠測試（MetGauge）。"}</p>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">${isEn ? "16 of 26" : "26 個錯版過了 16 個"}</span>
           <a class="resume-rail-title" href="#agent-fieldwork">${isEn ? "I direct AI agents and own the result" : "我指揮 AI agent，結果由我把關"} ↓</a>
-          <p class="resume-rail-desc">${isEn ? "Another AI agent tested my acceptance checks with 26 broken versions, and 16 passed. The checks were fixed and retested; now I try a wrong answer before trusting a check." : "另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個過關。檢查修正後重測；現在我會先拿錯答案考檢查，再相信它。"}</p>
+          <p class="resume-rail-desc">${isEn ? "Another AI agent gave my acceptance checks 26 broken versions, and 16 slipped through. I fixed the checks and retested; now I try a wrong answer before trusting a check." : "另一個 AI 驗證者拿 26 個故意做錯的版本考我的驗收檢查，有 16 個沒被擋下。我修正檢查並重測；現在會先拿錯答案考檢查，再相信它。"}</p>
         </div>
       </div>
     </div>

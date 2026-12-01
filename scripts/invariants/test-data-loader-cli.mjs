@@ -18,7 +18,7 @@ try {
 
   const copyPath = resolve(tempRoot, "content/data/i18n/en.json");
   const copyData = JSON.parse(await readFile(copyPath, "utf8"));
-  copyData.lensEmDesc = expectedCopy;
+  copyData.contactLead = expectedCopy;
   await writeFile(copyPath, `${JSON.stringify(copyData, null, 2)}\n`);
 
   const compiledBeforeImport = await readFile(compiledPath, "utf8");
@@ -28,7 +28,7 @@ try {
   const positiveControlPath = resolve(tempRoot, "positive-control-profile.json");
   await syncResumeProfileJson(positiveControlPath);
   const positiveControl = JSON.parse(await readFile(positiveControlPath, "utf8"));
-  assert.equal(positiveControl.copy.en.lensEmDesc, expectedCopy);
+  assert.equal(positiveControl.copy.en.contactLead, expectedCopy);
   console.log("positive control passed: exported sync wrote the changed modular copy");
 
   const cli = spawnSync(process.execPath, ["scripts/lib/data-loader.mjs"], {
@@ -37,7 +37,7 @@ try {
   });
   assert.equal(cli.status, 0, `data-loader CLI exited ${cli.status}: ${cli.stderr}`);
   const cliProfile = JSON.parse(await readFile(compiledPath, "utf8"));
-  assert.equal(cliProfile.copy.en.lensEmDesc, expectedCopy, "running data-loader.mjs should sync the changed modular copy");
+  assert.equal(cliProfile.copy.en.contactLead, expectedCopy, "running data-loader.mjs should sync the changed modular copy");
   console.log("data-loader CLI passed: compiled profile contains the changed modular copy");
 
   const suite = spawnSync(process.execPath, ["scripts/invariants/run-all-invariants.mjs"], {
