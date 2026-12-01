@@ -184,7 +184,7 @@ export function renderDualTrackSvg(options = {}, language = "en") {
 
         <!-- Central Isolation Barrier -->
         <line x1="125" y1="90" x2="745" y2="90" class="resume-isolation-barrier"/>
-        <text x="435" y="94" class="resume-isolation-text" text-anchor="middle">${isEn ? "RAW AUDIO STAYS ABOVE THIS LINE · EDITS STAY BELOW" : "原始錄音在線上方 · 修改在線下方"}</text>
+        <text x="435" y="94" class="resume-isolation-text" text-anchor="middle">${isEn ? "RAW ABOVE · EDITS BELOW" : "原始在上 · 修改在下"}</text>
 
         <!-- Track 1: Immutable (Top) -->
         <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#${markerId})"/>

@@ -25,7 +25,7 @@
         "Built and adapted an Nvidia Morpheus network-anomaly workflow on real PCAP input; adapted PhysicsNeMo for an OpenFOAM heat-flow use case."
       ],
       "metgauge": [
-        "Owned the vision system of a {cameraPairs}-stereo-camera 3D measurement line: camera, laser and lens setup, stereo positions and angles, calibration, system design, algorithms and the PoC.",
+        "Owned the vision system of a {cameraPairs}-stereo-pair (24-camera) 3D measurement line: camera, laser and lens setup, stereo positions and angles, calibration, system design, algorithms and the PoC.",
         "Electrical control and mechanical design were done by others; the team took the MVP to factory testing at the customer's site."
       ],
       "utechzone": [
@@ -57,7 +57,7 @@
         "以真實 PCAP 封包建立並調整 Nvidia Morpheus 網路異常偵測流程；將 PhysicsNeMo 應用於 OpenFOAM 熱流案例。"
       ],
       "metgauge": [
-        "負責 {cameraPairs} 組立體相機 3D 量測產線的視覺系統：相機、雷射與鏡頭配置、雙目相對位置與角度、標定、系統設計、演算法與 PoC。",
+        "負責 {cameraPairs} 組立體相機（24 台）3D 量測產線的視覺系統：相機、雷射與鏡頭配置、雙目相對位置與角度、標定、系統設計、演算法與 PoC。",
         "電控與機構設計由其他人負責；團隊在客戶端把 MVP 推進到工廠測試。"
       ],
       "utechzone": [

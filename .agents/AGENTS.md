@@ -8,12 +8,10 @@
 
 ## 1. 架構與模組邊界 (Architecture & Modular Boundaries)
 
-本系統採宣告式清單驅動（Manifest-Driven）解耦架構：
-- **宣告式清單 (SSOT)**: [`content/representation-manifest.json`](../content/representation-manifest.json)
-  - 定義各模組的啟用狀態（`enabled`）、渲染次序（`order`）與錨點 ID。
-  - **注意（2026-12-02 查證）**：目前沒有任何呼叫端把 manifest 傳給 `renderResume`，實際順序來自 `page-orchestrator.mjs` 的預設清單。增刪區塊時兩處都要改，或先把 manifest 接上。
+本系統以模組渲染器組成，順序由編排器決定：
+- **區塊順序**：`scripts/layout/page-orchestrator.mjs` 的預設清單是唯一來源。原本的 `representation-manifest.json` 從未被讀取，已於 2026-12-02 刪除（owner 決定）。
 - **版面編排調度器**: [`scripts/layout/page-orchestrator.mjs`](../scripts/layout/page-orchestrator.mjs)
-  - 負責依據 Manifest 順序動態調用對應模組，保持頂層乾淨。
+  - 依預設清單的順序呼叫各模組。
 - **獨立模組渲染器**: [`scripts/modules/`](../scripts/modules/)
   - `hero.mjs`（首屏：一句定位與三個讀者重點）
   - `invariants-anchor.mjs`（三條工作原則）

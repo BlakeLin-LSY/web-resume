@@ -15,8 +15,8 @@ const lessons = [
     num: ["1 extra owner", "多出 1 位負責人"],
     title: ["Say who owns the decision", "說清楚誰負責"],
     text: [
-      "Four coding tools turned the same request into a task brief. One quietly added a co-owner on its first try; the corrected run kept the original owner, and the acceptance case now checks who stays responsible.",
-      "四種工具把同一個請求整理成任務單，其中一個第一次就擅自多加了一位負責人。修正後重跑才保留原本的分工；驗收案例現在會檢查誰仍然負責。",
+      "Four coding tools each wrote a task brief from the same request. One listed a second owner for the task on its first try. The corrected run kept the original owner, and the acceptance case now checks who stays responsible.",
+      "四種工具各自根據同一個請求寫任務單，其中一個第一次就多列了一位負責人。修正後重跑才保留原本的負責人；驗收案例現在會檢查誰仍然負責。",
     ],
   },
   {
@@ -36,10 +36,10 @@ const months = [
   ["05", "Connection", "接通", "A review found the bot had no code to receive Discord messages; adding it gave requests a way in.", "盤點時發現 bot 沒有接收 Discord 訊息的程式，補上後需求才有入口。"],
   ["06", "Routing", "點名", "Several bots answered the same message; group threads switched to @mentions.", "同一串裡幾個 bot 搶答，多人時改用 @ 點名。"],
   ["07", "First full run", "跑完一輪", "Ran my five-step method (clarify, plan, split, build, review) on itself for the first time and accepted its first conclusion.", "第一次用我的五步方法（問清楚、畫出做法、拆小、動手、回頭看）跑它自己，並驗收第一份結論。"],
-  ["08", "Ownership", "保留分工", "Four tools drafted the same brief; one invented a co-owner until the corrected run.", "四種工具整理同一份需求，其中一個多加了負責人，修正後才保留原分工。"],
+  ["08", "Ownership", "保留分工", "Compared how four tools drafted the same task brief.", "比較四種工具怎麼整理同一份任務單。"],
   ["09", "Delivery", "交付", "Study Atlas turned a Discord paper request into a reading guide that matched byte for byte.", "Study Atlas 把 Discord 上的論文請求交回閱讀材料，兩份檔案逐位元相同。"],
   ["10", "Online", "上線", "I paused the old agent system, kept its reusable tools and put this site online.", "暫停舊的 agent 系統、留下可沿用的工具，把這個網站上線。"],
-  ["11", "Test the checker", "驗收也要測", "An AI reviewer showed 16 of 26 broken versions slipping through; I fixed the checks and retested.", "AI 驗證者發現 26 個錯版有 16 個沒被擋下；我修正檢查並重測。"],
+  ["11", "Test the checker", "驗收也要測", "Ran my acceptance checks against broken versions from an AI reviewer and fixed what slipped through.", "用 AI 驗證者做的錯版考我的驗收檢查，修好沒擋下的部分。"],
   ["12", "Personal context", "個人偏好", "With my written preferences, two agents met 4 and 5 of 5 task criteria; without them, 0.", "讀過我寫下的偏好，兩個 agent 在五個任務中分別達標 4 個和 5 個；拿掉後都是 0 個。"],
 ];
 

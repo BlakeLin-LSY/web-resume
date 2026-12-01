@@ -34,8 +34,8 @@
       "zh-TW": "12 組立體相機之間的標定與對齊"
     },
     "bOutput": {
-      "en": "A 3D-measurement line ready for factory production testing",
-      "zh-TW": "可進入工廠產線測試的 3D 量測系統"
+      "en": "The MVP went to factory testing at the customer's site",
+      "zh-TW": "MVP 推進到客戶端的工廠測試"
     }
   },
   "intentContract": {
@@ -72,16 +72,16 @@
   ],
   "en": {
     "proofTitle": "3D measurement from 12 stereo camera pairs",
-    "summary": "Owned the vision system of a {cameraPairs}-stereo-camera 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.",
-    "result": "MVP to factory-ready testing",
+    "summary": "Owned the vision system of a {cameraPairs}-stereo-pair (24-camera) 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.",
+    "result": "MVP to factory testing",
     "scope": "Factory testing",
     "details": [],
     "boundary": "Field testing ran at the customer's site."
   },
   "zh-TW": {
     "proofTitle": "以 12 組立體相機做 3D 量測",
-    "summary": "負責 {cameraPairs} 組立體相機 3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。",
-    "result": "MVP 推進至可在工廠測試的階段",
+    "summary": "負責 {cameraPairs} 組立體相機（24 台）3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。",
+    "result": "MVP 推進到工廠測試",
     "scope": "工廠產線測試",
     "details": [],
     "boundary": "實地測試在客戶端進行。"

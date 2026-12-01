@@ -23,9 +23,8 @@ export async function checkIntentContracts() {
       const data = await readJson(filePath);
 
       // 1. Check intentContract
-      if (!data.intentContract) {
-        errors.push(`${dir}/${id}.json: missing intentContract`);
-      } else {
+      // intentContract is optional (owner 2026-12-02); when present each field needs both languages.
+      if (data.intentContract) {
         const { strictInvariant, nonGoals, failureConditions } = data.intentContract;
         // Each field is optional (owner 2026-12-02: cut rows that only restate); a present field needs both languages.
         if (strictInvariant && (!strictInvariant.en || !strictInvariant["zh-TW"])) errors.push(`${dir}/${id}.json: intentContract.strictInvariant missing en or zh-TW`);

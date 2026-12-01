@@ -11,7 +11,7 @@
     "action": "Read the planner case"
   },
   "zh-TW": {
-    "summary": "命令列工具：依工作日排程，決定 Codex、Claude Code 或 AGY 每五小時用量額度從幾點開始計算；執行前先顯示排程。",
+    "summary": "命令列工具。依工作日排程，決定 Codex、Claude Code 或 AGY 的五小時用量視窗從幾點起算，執行前先顯示排程。",
     "evidence": "個人專案 · 計算型 planner",
     "boundary": "確定性使用視窗排程 CLI 工具，執行前提供明確的 dry-run 預覽。",
     "action": "查看 planner 介紹"

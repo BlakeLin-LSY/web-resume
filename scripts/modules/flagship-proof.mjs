@@ -57,7 +57,7 @@ export function renderFlagshipProofModule({
     <div class="resume-section-header">
       <div class="resume-section-titles">
         <h2>${e(copy[language].proofHeading)}</h2>
-        <p class="resume-section-intro">${e(copy[language].proofIntro)}</p>
+        ${copy[language].proofIntro ? `<p class="resume-section-intro">${e(copy[language].proofIntro)}</p>` : ""}
       </div>
     </div>
     <div class="resume-focal-stack">${proofCards}</div>

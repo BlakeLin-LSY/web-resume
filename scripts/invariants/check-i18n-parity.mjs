@@ -1,4 +1,5 @@
 import { readFile, readdir } from "node:fs/promises";
+import { readdirSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -46,6 +47,14 @@ export async function checkI18nParity() {
         errors.push(`Sub-dictionary keys mismatch for "${k}": [${subEnKeys}] vs [${subZhKeys}]`);
       }
     }
+  }
+
+  // 1b. Every root i18n key must be read by a renderer; dead keys still ship in the page data blob.
+  const consumerText = ["scripts", "app/app"].flatMap(dir => readdirSync(resolve(repoRoot, dir), { recursive: true })
+    .filter(f => /\.(mjs|tsx|py)$/.test(f) && !f.includes("invariants") && !f.endsWith("data-loader.mjs"))
+    .map(f => readFileSync(resolve(repoRoot, dir, f), "utf8"))).join("\n");
+  for (const k of enKeys) {
+    if (!new RegExp(`\\b${k}\\b`).test(consumerText)) errors.push(`Unused i18n key "${k}": delete it or render it`);
   }
 
   // 2. Check career items parity

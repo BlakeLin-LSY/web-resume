@@ -49,7 +49,6 @@
         "contact": "Contact"
       },
       "proofHeading": "Cases from my jobs",
-      "proofIntro": "A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.",
       "careerLink": "See professional experience",
       "workHeading": "Personal projects",
       "focus": "A research reader that turns papers into reading guides that cite their sources, and an Android voice prototype that never edits the raw recording.",
@@ -76,24 +75,9 @@
       "github": "GitHub",
       "modeHuman": "Visual",
       "modeAgent": "AST / Spec",
-      "modeSwitch": "Reading perspective",
-      "agentBadge": "AST / IR / Evidence Verified",
-      "sampleExcerptBtn": "View Live Reader Sample",
-      "sampleExcerptHide": "Hide Reader Sample",
-      "sampleExcerptTitle": "Study Atlas VGGT Synthesis Excerpt (ETH3D Point-Map Verification)",
-      "tradeoffBadge": "Trade-off & Invariant",
       "duelHeading": "Design trade-offs",
       "duelChallenger": "Question",
       "duelDefense": "Answer",
-      "duelToggleOpen": "Review Architecture Trade-offs",
-      "duelToggleClose": "Close Architecture Review",
-      "proofReceiptHeading": "Verification Receipts & Invariant Seals",
-      "proofShaLabel": "SHA-256 Digital Seal",
-      "proofStatusPass": "VERIFIED INVARIANT",
-      "proofVerifyBtn": "Run Live Invariant Gate",
-      "frameworkHeading": "Engineering Methodology",
-      "frameworkTitle": "Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)",
-      "frameworkIntro": "Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.",
       "ribbonLabelA": "PROBLEM",
       "ribbonLabelLink": "KEY LINK",
       "ribbonLabelB": "RESULT"
@@ -118,7 +102,6 @@
         "contact": "聯絡"
       },
       "proofHeading": "職場案例",
-      "proofIntro": "一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。",
       "careerLink": "查看專業經歷",
       "workHeading": "個人專案",
       "focus": "把論文整理成標明出處的導讀摘要的研究工具，以及不改寫原始錄音的 Android 語音原型。",
@@ -145,24 +128,9 @@
       "github": "GitHub",
       "modeHuman": "視覺",
       "modeAgent": "規格",
-      "modeSwitch": "閱讀視角",
-      "agentBadge": "AST / IR / 驗證收據",
-      "sampleExcerptBtn": "檢視真實雙語樣張",
-      "sampleExcerptHide": "收合雙語樣張",
-      "sampleExcerptTitle": "Study Atlas VGGT 研究綜述真實樣張（ETH3D 點圖推論驗證）",
-      "tradeoffBadge": "架構取捨與不變量",
       "duelHeading": "設計取捨",
       "duelChallenger": "問題",
       "duelDefense": "回答",
-      "duelToggleOpen": "審查架構取捨",
-      "duelToggleClose": "收合架構審查",
-      "proofReceiptHeading": "不變量驗證收據",
-      "proofShaLabel": "SHA-256 數位封籤",
-      "proofStatusPass": "不變量驗證通過",
-      "proofVerifyBtn": "執行即時不變量驗證",
-      "frameworkHeading": "工程方法論",
-      "frameworkTitle": "物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)",
-      "frameworkIntro": "把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。",
       "ribbonLabelA": "問題",
       "ribbonLabelLink": "關鍵環節",
       "ribbonLabelB": "結果"
@@ -291,8 +259,8 @@
           "zh-TW": "12 組立體相機之間的標定與對齊"
         },
         "bOutput": {
-          "en": "A 3D-measurement line ready for factory production testing",
-          "zh-TW": "可進入工廠產線測試的 3D 量測系統"
+          "en": "The MVP went to factory testing at the customer's site",
+          "zh-TW": "MVP 推進到客戶端的工廠測試"
         }
       },
       "intentContract": {
@@ -329,16 +297,16 @@
       ],
       "en": {
         "proofTitle": "3D measurement from 12 stereo camera pairs",
-        "summary": "Owned the vision system of a {cameraPairs}-stereo-camera 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.",
-        "result": "MVP to factory-ready testing",
+        "summary": "Owned the vision system of a {cameraPairs}-stereo-pair (24-camera) 3D measurement line, from optics setup and calibration to algorithms and the PoC; the team took the MVP to factory testing.",
+        "result": "MVP to factory testing",
         "scope": "Factory testing",
         "details": [],
         "boundary": "Field testing ran at the customer's site."
       },
       "zh-TW": {
         "proofTitle": "以 12 組立體相機做 3D 量測",
-        "summary": "負責 {cameraPairs} 組立體相機 3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。",
-        "result": "MVP 推進至可在工廠測試的階段",
+        "summary": "負責 {cameraPairs} 組立體相機（24 台）3D 量測產線的視覺系統，從光學配置、標定到演算法與 PoC；團隊把 MVP 推進到工廠測試。",
+        "result": "MVP 推進到工廠測試",
         "scope": "工廠產線測試",
         "details": [],
         "boundary": "實地測試在客戶端進行。"
@@ -411,7 +379,7 @@
       },
       "zh-TW": {
         "title": "獨立專案",
-        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算完成；148 條安全規則各有一個測試，拿掉規則測試就會失敗。"
+        "text": "Agent Ticket Kanban：把工作派給 AI agent，要通過獨立檢查並經我核准才算完成。148 條安全規則各有一個測試，關掉任何一條，測試就會變紅。"
       }
     },
     {
@@ -496,12 +464,6 @@
         "bOutput": {
           "en": "Reading guides that keep first-hand content and cite the paper section behind most claims",
           "zh-TW": "保留第一手內容、大多數論點標明原文段落的導讀摘要"
-        }
-      },
-      "intentContract": {
-        "strictInvariant": {
-          "en": "Most claims cite the source paper and the section they come from.",
-          "zh-TW": "大多數論點標明原論文的出處與段落位置。"
         }
       },
       "mirrorDuel": [
@@ -623,7 +585,7 @@
         "action": "Read the planner case"
       },
       "zh-TW": {
-        "summary": "命令列工具：依工作日排程，決定 Codex、Claude Code 或 AGY 每五小時用量額度從幾點開始計算；執行前先顯示排程。",
+        "summary": "命令列工具。依工作日排程，決定 Codex、Claude Code 或 AGY 的五小時用量視窗從幾點起算，執行前先顯示排程。",
         "evidence": "個人專案 · 計算型 planner",
         "boundary": "確定性使用視窗排程 CLI 工具，執行前提供明確的 dry-run 預覽。",
         "action": "查看 planner 介紹"

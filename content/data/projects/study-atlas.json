@@ -32,12 +32,6 @@
       "zh-TW": "保留第一手內容、大多數論點標明原文段落的導讀摘要"
     }
   },
-  "intentContract": {
-    "strictInvariant": {
-      "en": "Most claims cite the source paper and the section they come from.",
-      "zh-TW": "大多數論點標明原論文的出處與段落位置。"
-    }
-  },
   "mirrorDuel": [
     {
       "challenger": {

@@ -91,13 +91,13 @@ export function renderTopologySvg(options = {}, language = "en") {
 
         <!-- Stage 4: Large FOV Stitching & Factory Testing -->
         <g class="resume-node-group">
-          <rect x="605" y="14" width="145" height="132" rx="8" class="resume-node-box resume-node-highlight"/>
-          <rect x="613" y="22" width="90" height="18" rx="4" class="resume-node-pill resume-pill-highlight"/>
-          <text x="658" y="34" class="resume-pill-text" text-anchor="middle">${isEn ? "RESULT" : "結果"}</text>
-          <text x="677" y="60" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Stitching" : "拼接"}</text>
-          <text x="677" y="78" class="resume-node-subtitle" text-anchor="middle">${isEn ? "views aligned" : "多視角對齊"}</text>
+          <rect x="605" y="14" width="145" height="132" rx="8" class="resume-node-box"/>
+          <rect x="613" y="22" width="90" height="18" rx="4" class="resume-node-pill"/>
+          <text x="658" y="34" class="resume-pill-text" text-anchor="middle">${isEn ? "FIELD TEST" : "實地測試"}</text>
+          <text x="677" y="60" class="resume-node-title" text-anchor="middle">${isEn ? "Stitching" : "拼接"}</text>
+          <text x="677" y="78" class="resume-node-subtitle" text-anchor="middle">${isEn ? "views merged" : "多視角合併"}</text>
           <line x1="620" y1="92" x2="735" y2="92" class="resume-node-divider"/>
-          <text x="677" y="110" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "factory testing" : "工廠測試"}</text>
+          <text x="677" y="110" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "at the customer's site" : "在客戶端"}</text>
           <text x="677" y="128" class="resume-node-detail" text-anchor="middle">${isEn ? "" : ""}</text>
         </g>
       </svg>
