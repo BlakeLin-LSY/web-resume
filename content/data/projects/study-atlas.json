@@ -6,61 +6,61 @@
   ],
   "triad": {
     "challenge": {
-      "en": "Preventing unbounded token spend while preserving complete citation provenance.",
-      "zh-TW": "在完整保留引證來源的前提下，防止多 Agent 研究綜述 Token 超支。"
+      "en": "A summary can run longer than the reader has time for, and cutting it down can drop citations.",
+      "zh-TW": "綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。"
     },
     "solution": {
-      "en": "TALK 1.8 budget gate blocks over-budget plans (6.0 > 5.0) and reroutes to T5 compact (4.6).",
-      "zh-TW": "TALK 1.8 預算閘門攔截超標方案（6.0 > 5.0），重導向至 T5 精簡綜述（4.6）。"
+      "en": "Built a gate that estimates reading time before generation, blocks plans over 5.0 minutes, and switches to a compact route (6.0 to 4.6 min).",
+      "zh-TW": "做了一道閘門：生成前估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線（6.0 降到 4.6 分鐘）。"
     },
     "boundary": {
-      "en": "6.0 to 4.6 is calculated TALK budget; not human reading time or wall-clock speedup.",
-      "zh-TW": "6.0 至 4.6 為計算型 TALK 預算，非真人閱讀時間或秒數加速。"
+      "en": "6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.",
+      "zh-TW": "6.0 至 4.6 分鐘是計算出的閱讀時間預算，不是實測閱讀時間，也不是執行加速。"
     }
   },
   "abTransformation": {
     "aInput": {
-      "en": "Open-ended research prompts causing combinatorial agent token explosion",
-      "zh-TW": "開放式搜尋提示詞引發多 Agent 遞迴檢索與 Token 組合爆炸"
+      "en": "Research questions produced reading plans longer than the reader had time for",
+      "zh-TW": "研究問題產生的閱讀計畫，比讀者有的時間還長"
     },
     "weakestLink": {
-      "en": "Unbounded dispatch graph without execution-time budget guardrail",
-      "zh-TW": "缺乏派發前計算預算評估與斷路機制"
+      "en": "No check on reading time before the summary was generated",
+      "zh-TW": "生成綜述之前，沒有檢查閱讀時間"
     },
     "bOutput": {
-      "en": "TALK 1.8 budget gate blocks overspend (6.0 > 5.0) and reroutes to 4.6",
-      "zh-TW": "TALK 1.8 預算閘門攔截超標方案（6.0 > 5.0），重導向至 4.6 精簡綜述"
+      "en": "The gate blocked the 6.0-min plan (limit 5.0) and switched to a 4.6-min route",
+      "zh-TW": "閘門攔下 6.0 分鐘的計畫（上限 5.0），改走 4.6 分鐘路線"
     }
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "Calculated TALK budget must not exceed 5.0 ceiling; all citations must retain verifiable provenance to source papers.",
-      "zh-TW": "計算型 TALK 預算不可超過 5.0 上限；所有綜述引證必須保留至原論文之可驗證出處。"
+      "en": "Estimated reading time must not exceed the 5.0-minute limit; every citation keeps a verifiable link to its source paper.",
+      "zh-TW": "預估閱讀時間不可超過 5.0 分鐘上限；每條引證都保留可回查的原論文出處。"
     },
     "nonGoals": {
       "en": [
-        "Autonomous unbounded web search scraping",
-        "LLM summarization without citation verification"
+        "Open-ended web scraping",
+        "Summaries without citation checks"
       ],
       "zh-TW": [
-        "無邊界的網頁爬蟲與遞迴檢索",
-        "缺乏出處驗證的 LLM 摘要"
+        "不設限的網頁爬取",
+        "不檢查引證的摘要"
       ]
     },
     "failureConditions": {
-      "en": "When query complexity triggers a plan estimation > 5.0 TALK, execution is blocked at the gate and rerouted to T5 compact mode (4.6) to prevent unbudgeted token consumption.",
-      "zh-TW": "當查詢複雜度觸發預估花費 > 5.0 TALK 時，閘門即時攔截並重導向至 T5 精簡模式（4.6），防止未受控的 Token 消耗。"
+      "en": "A plan over 5.0 minutes stops before generation and switches to the compact route (4.6 minutes).",
+      "zh-TW": "超過 5.0 分鐘的計畫在生成前停下，改走精簡路線（4.6 分鐘）。"
     }
   },
   "mirrorDuel": [
     {
       "challenger": {
-        "en": "Why build a custom TALK budget gate rather than simply letting an LLM agent summarize with max_tokens set in the API call?",
-        "zh-TW": "為什麼要自訂 TALK 預算閘門，而不是單純在 API 呼叫中設定 max_tokens 讓 LLM 自己總結？"
+        "en": "Why gate on estimated reading time instead of capping output length?",
+        "zh-TW": "為什麼用預估閱讀時間把關，而不是限制輸出長度？"
       },
       "defense": {
-        "en": "API max_tokens is a blunt truncation mechanism. It cuts output mid-sentence and does not prevent wasteful multi-agent recursive exploration upstream. The TALK gate evaluates the execution graph prior to dispatch, enforcing token budget limits and synthesis routing before API calls occur.",
-        "zh-TW": "API 的 max_tokens 只是長度截斷機制，會在句子中途切斷，且無法防止上游多 Agent 遞迴檢索的 Token 浪費。TALK 閘門在派發前評估執行圖預算，在呼叫產生前限制 Token 預算並執行精簡重導向。"
+        "en": "An output-length cap cuts text mid-sentence and says nothing about whether the reader can finish it. The gate estimates reading minutes from each route's planned word count before anything is generated, and switches to a shorter route when the plan runs over.",
+        "zh-TW": "限制輸出長度會在句子中途截斷，也無法回答讀者讀不讀得完。閘門在生成前依各路線的預定字數估計閱讀分鐘，超過上限就改走較短的路線。"
       }
     },
     {
@@ -69,72 +69,72 @@
         "zh-TW": "如何證明 6.0 至 4.6 不只是隨意設定的數字？"
       },
       "defense": {
-        "en": "TALK 1.8 is an explicit cost model based on input token AST density and reasoning step weights. It is verified by JSON-LD receipts in the walkthrough artifact, and scoped as calculated budget rather than wall-clock seconds.",
-        "zh-TW": "TALK 1.8 是基於輸入 Token AST 密度與推理步權重的成本模型，在歷史流程展示中具備 JSON-LD 紀錄，並界定為計算預算而非真人碼錶時間。"
+        "en": "Both are reading minutes calculated from each route's planned word count. The 13 Sep delivery report records the 6.0-minute plan, the 5.0-minute limit and the 4.6-minute final route.",
+        "zh-TW": "兩者都是依各路線預定字數算出的閱讀分鐘。9 月 13 日的交付報告記錄了 6.0 分鐘的計畫、5.0 分鐘上限與 4.6 分鐘的最終路線。"
       }
     }
   ],
   "povHighlights": {
     "staff": {
-      "en": "Formal TALK contract and circuit-breaker preventing multi-agent combinatorial explosion",
-      "zh-TW": "形式化 TALK 契約與阻斷機制，避免多 Agent 組合爆炸",
+      "en": "Reading-time gate that blocks over-length plans before generation",
+      "zh-TW": "在生成前攔下超時計畫的閱讀時間閘門",
       "coreQuestion": {
-        "en": "How do we prevent cascading errors and exponential token budget explosion across multi-agent research synthesis?",
-        "zh-TW": "多 Agent 協同進行文獻綜述時，如何避免錯誤串聯傳播與 Token 指數級爆炸？"
+        "en": "How do you keep a multi-step research summary within the reader's time without dropping citations?",
+        "zh-TW": "多步驟的研究綜述，如何不超出讀者的時間，又不漏掉引證？"
       },
       "breakthrough": {
-        "en": "Formalized the TALK contract protocol with budget capping (6.0 to 4.6), AST token quotas, and paper citation verification.",
-        "zh-TW": "形式化 TALK 契約協議，設定計算預算上限（6.0 降至 4.6）、AST Token 配額管理與論文引證比對。"
+        "en": "Estimated reading minutes from each route's word count, capped plans at 5.0 minutes (6.0 rerouted to 4.6), and checked citations against the source papers.",
+        "zh-TW": "依各路線字數估計閱讀分鐘，計畫上限 5.0 分鐘（6.0 改走 4.6），並將引證與原論文比對。"
       },
       "verifiedMoat": {
-        "en": "Eliminates unconstrained LLM loops; verifies citation source provenance with SHA-256 hashes.",
-        "zh-TW": "消除未受控的 LLM 迴圈；所有引文來源均經由 SHA-256 雜湊值記錄與校驗。"
+        "en": "Over-length plans are blocked before generation; citation sources are recorded with SHA-256 hashes.",
+        "zh-TW": "超時計畫在生成前被攔下；引文來源以 SHA-256 雜湊值記錄。"
       }
     },
     "em": {
-      "en": "Deterministic budget capping (6.0 to 4.6) and structured technical briefing synthesis",
-      "zh-TW": "確定性預算收斂（6.0 至 4.6），結構化技術綜述整理",
+      "en": "Summaries a reader can check against the source paper",
+      "zh-TW": "讀者可以回頭對照原論文的綜述",
       "coreQuestion": {
-        "en": "How can an engineering team digest complex vision papers without subjective bias or manual exhaustion?",
-        "zh-TW": "研發團隊需要消化大量電腦視覺論文時，如何避免主觀偏見整理與低效人力消耗？"
+        "en": "How can a reader trust a generated summary of a paper?",
+        "zh-TW": "讀者要怎麼相信自動產生的論文綜述？"
       },
       "breakthrough": {
-        "en": "Created deterministic dual-track reading routes (briefing and deep proof) with automated ETH3D point-cloud inference validation.",
-        "zh-TW": "建立確定性雙軌閱讀路線（高階綜述與深度推導），結合 ETH3D 點雲推論驗證數據。"
+        "en": "Each claim keeps a citation to its section and table in the source paper; the short briefing and the deep-proof route share the same citations.",
+        "zh-TW": "每個論點都保留原論文的章節與表格出處；簡短導讀與深入推導兩條路線共用同一組引證。"
       },
       "verifiedMoat": {
-        "en": "Provides structured briefing and deep-proof routes with reproducible source verification across the team.",
-        "zh-TW": "建立高階綜述與深度推導閱讀路線，產出具備團隊級可重現的來源驗證紀錄。"
+        "en": "Paper evidence is kept separate from my own inference, and saved artifacts are recorded with SHA-256 hashes.",
+        "zh-TW": "論文證據與我的推論分開呈現；保存的成品以 SHA-256 雜湊值記錄。"
       }
     },
     "recruiter": {
-      "en": "Multi-agent literature synthesis, pre-dispatch token budget evaluation, and citation verification",
-      "zh-TW": "多 Agent 文獻綜述、派發前 Token 預算評估與引證來源校驗",
+      "en": "Research summaries sized to the reader's time, with citation checks",
+      "zh-TW": "依讀者時間調整篇幅的研究綜述，附引證檢查",
       "coreQuestion": {
-        "en": "How can a multi-agent literature synthesis system evaluate token budgets and verify citations before execution?",
-        "zh-TW": "多 Agent 文獻綜述系統如何在派發前評估 Token 預算，並確保論文引證可被校驗？"
+        "en": "How can a research summary tool check reading time and citations before it generates anything?",
+        "zh-TW": "研究綜述工具如何在生成前就檢查閱讀時間與引證？"
       },
       "breakthrough": {
-        "en": "Built pre-dispatch execution graph evaluation to cap token spend, paired with verifiable source extraction verified against paper benchmarks like ETH3D point-cloud derivation.",
-        "zh-TW": "建立派發前執行圖評估機制以限制 Token 消耗，並結合可校驗的引證抽取架構，對齊 ETH3D 點雲推論等論文實驗數據。"
+        "en": "Built a pre-generation check on estimated reading time, paired with citation extraction checked against paper results such as the ETH3D point-cloud comparison.",
+        "zh-TW": "建立生成前的閱讀時間檢查，並結合引證抽取，與 ETH3D 點雲比較等論文數據核對。"
       },
       "verifiedMoat": {
-        "en": "Enforces pre-dispatch budget gating (6.0 to 4.6 TALK) and separates paper evidence from engineering inference with verifiable SHA-256 artifacts.",
-        "zh-TW": "落實派發前預算閘門攔截（6.0 降至 4.6 TALK），並以 SHA-256 產物明確區分論文客觀數據與工程推論。"
+        "en": "Plans over the limit stop before generation, so the reader gets a summary they can finish.",
+        "zh-TW": "超過上限的計畫在生成前就停下，讀者拿到的是讀得完的綜述。"
       }
     }
   },
   "en": {
     "summary": "I built bilingual reading routes that turn the same research into a short briefing or a deeper explanation, while keeping sources and inferences distinct.",
-    "evidence": "Personal project · Historical walkthrough, 13 Sep 2026",
-    "boundary": "TALK 1.8 budget gate circuit breaker enforcing token ceilings and citation provenance.",
+    "evidence": "Personal project · 13 Sep 2026",
+    "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
     "action": "Read the Study Atlas case",
     "walkthroughAction": "Try the budget-gate walkthrough"
   },
   "zh-TW": {
     "summary": "把同一份研究整理成中英雙語、不同深度的閱讀路線，保留來源與推論的區別。",
-    "evidence": "個人專案 · 2026-09-13 歷史流程展示",
-    "boundary": "TALK 1.8 預算閘門攔截機制，強制執行 Token 上限與論文引證溯源。",
+    "evidence": "個人專案 · 2026-09-13",
+    "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
     "action": "閱讀 Study Atlas 介紹",
     "walkthroughAction": "操作預算檢查展示"
   }
