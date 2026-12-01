@@ -40,10 +40,6 @@ export function renderFlagshipProofModule({
       <div class="resume-stage-box">${visual}</div>
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
-          <span class="resume-triad-label">${isEn ? "Problem" : "問題"}</span>
-          <p class="resume-triad-text">${e(triad.challenge[language])}</p>
-        </div>
-        <div class="resume-triad-item">
           <span class="resume-triad-label">${isEn ? "What I did" : "做法"}</span>
           <p class="resume-triad-text">${e(triad.solution[language])}</p>
         </div>

@@ -34,20 +34,8 @@
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "Every citation links to its source paper.",
-      "zh-TW": "每條引證都連回原論文。"
-    },
-    "nonGoals": {
-      "en": [
-        "Open-ended web scraping"
-      ],
-      "zh-TW": [
-        "不設限的網頁爬取"
-      ]
-    },
-    "failureConditions": {
-      "en": "The estimate comes from word count, so a dense or unfamiliar paper takes longer than it says.",
-      "zh-TW": "估計只看字數，艱深或陌生領域的論文會比估計讀得更久。"
+      "en": "Every claim links to its source paper.",
+      "zh-TW": "每個論點都連回原論文出處。"
     }
   },
   "mirrorDuel": [

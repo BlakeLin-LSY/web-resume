@@ -27,15 +27,11 @@ export async function checkIntentContracts() {
         errors.push(`${dir}/${id}.json: missing intentContract`);
       } else {
         const { strictInvariant, nonGoals, failureConditions } = data.intentContract;
-        if (!strictInvariant || !strictInvariant.en || !strictInvariant["zh-TW"]) {
-          errors.push(`${dir}/${id}.json: intentContract.strictInvariant missing en or zh-TW`);
-        }
-        if (!nonGoals || !Array.isArray(nonGoals.en) || !Array.isArray(nonGoals["zh-TW"]) || nonGoals.en.length === 0) {
-          errors.push(`${dir}/${id}.json: intentContract.nonGoals missing non-empty en or zh-TW array`);
-        }
-        if (!failureConditions || !failureConditions.en || !failureConditions["zh-TW"]) {
-          errors.push(`${dir}/${id}.json: intentContract.failureConditions missing en or zh-TW`);
-        }
+        // Each field is optional (owner 2026-12-02: cut rows that only restate); a present field needs both languages.
+        if (strictInvariant && (!strictInvariant.en || !strictInvariant["zh-TW"])) errors.push(`${dir}/${id}.json: intentContract.strictInvariant missing en or zh-TW`);
+        if (nonGoals && (!Array.isArray(nonGoals.en) || !Array.isArray(nonGoals["zh-TW"]) || nonGoals.en.length !== nonGoals["zh-TW"].length)) errors.push(`${dir}/${id}.json: intentContract.nonGoals en and zh-TW must be parallel arrays`);
+        if (failureConditions && (!failureConditions.en || !failureConditions["zh-TW"])) errors.push(`${dir}/${id}.json: intentContract.failureConditions missing en or zh-TW`);
+        if (!strictInvariant && !(nonGoals && nonGoals.en.length) && !failureConditions) errors.push(`${dir}/${id}.json: intentContract is empty; remove it instead`);
       }
 
       // 2. Check mirrorDuel

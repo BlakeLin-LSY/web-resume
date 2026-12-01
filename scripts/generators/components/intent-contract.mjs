@@ -23,10 +23,10 @@ export function renderIntentContract(contract, language, copy) {
     <span class="resume-contract-title">${e(heading)}</span>
   </summary>
   <div class="resume-contract-body">
-    <div class="resume-contract-row resume-contract-invariant">
+${invariantText ? `<div class="resume-contract-row resume-contract-invariant">
       <span class="resume-contract-tag">${e(invariantTag)}</span>
       <p class="resume-contract-desc">${e(invariantText)}</p>
-    </div>
+    </div>` : ""}
     ${nonGoals.length > 0 ? `<div class="resume-contract-row resume-contract-nongoals">
       <span class="resume-contract-tag">${e(nonGoalsTag)}</span>
       <ul class="resume-contract-list">

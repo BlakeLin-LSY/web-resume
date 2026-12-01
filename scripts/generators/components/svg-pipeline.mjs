@@ -17,7 +17,7 @@ export function renderPipelineSvg(options = {}, language = "en") {
   const l = (val) => typeof val === "object" && val !== null ? (isEn ? val.en : (val["zh-TW"] || val.en)) : String(val);
 
   const kicker = l(options.kicker || (isEn ? "Diagram" : "圖解"));
-  const badge = l(options.badge || (isEn ? "PhysicsNeMo · OpenFOAM" : "PhysicsNeMo · OpenFOAM"));
+  const badge = l(options.badge || (isEn ? "Before / after" : "改前 / 改後"));
   const title = l(options.title || (isEn ? "Where the training time went" : "訓練時間花在哪裡"));
   const caption = l(options.caption || "");
   const ariaLabel = l(options.ariaLabel || title);

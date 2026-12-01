@@ -6,9 +6,6 @@ export function renderInvariantsAnchorModule({ language }) {
 
   const kicker = isEn ? "HOW I WORK" : "工作原則";
   const title = isEn ? "Three rules I keep across projects" : "跨專案堅持的三個原則";
-  const desc = isEn
-    ? "Each rule comes from a case below: 01 from Transcribe-for-X and Study Atlas, 02 from DynaSafe, 03 from MetGauge."
-    : "每一條都來自下方的案例：01 來自 Transcribe-for-X 與 Study Atlas，02 來自 DynaSafe，03 來自 MetGauge。";
 
   const invariants = [
     {
@@ -24,16 +21,16 @@ export function renderInvariantsAnchorModule({ language }) {
       num: "02",
       name: isEn ? "Find the limiting stage before adding compute" : "先找出限速環節，再加算力",
       rule: isEn
-        ? "Find the stage that limits the result before adding hardware. If the GPU is waiting for data, more GPUs only wait too."
-        : "加硬體之前，先找出限制結果的那一段。GPU 在等資料時，加 GPU 只會一起等。"
+        ? "If the GPU is waiting for data, more GPUs only wait too."
+        : "GPU 在等資料時，加 GPU 只會一起等。"
     },
     {
       id: "geometric-calibration",
       num: "03",
       name: isEn ? "Calibrate before trusting stitched results" : "先標定，再相信拼接結果",
       rule: isEn
-        ? "Check each camera's intrinsic and extrinsic calibration against a physical target before trusting a stitched measurement."
-        : "先用實體標定靶檢查每台相機的內外參數，再相信拼接後的量測。"
+        ? "Intrinsic and extrinsic calibration, checked against a physical target."
+        : "內外參數標定，以實體標定靶檢查。"
     }
   ];
 
@@ -51,7 +48,6 @@ export function renderInvariantsAnchorModule({ language }) {
     <div class="resume-invariants-header">
       <span class="resume-invariants-kicker">${e(kicker)}</span>
       <h3 class="resume-invariants-title">${e(title)}</h3>
-      <p class="resume-invariants-intro">${e(desc)}</p>
     </div>
     <div class="resume-invariants-grid">
       ${cards}

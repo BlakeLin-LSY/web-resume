@@ -66,7 +66,7 @@
       "personalHeading": "Beyond engineering",
       "personal": "I enjoy trail running and exploring nature.",
       "contactHeading": "Let's talk about the work.",
-      "contactLead": "Open to AI software, ML pipeline and computer vision roles. Email reaches me fastest.",
+      "contactLead": "Open to AI software, ML pipeline and computer vision roles. Based in Taiwan, Taiwan citizen, available within 2 weeks of an offer. Email reaches me fastest.",
       "linkedin": "LinkedIn",
       "cvOther": "繁體中文 CV",
       "footer": "Blake Lin · AI Software Engineer",
@@ -150,7 +150,7 @@
       "personalHeading": "工程之外",
       "personal": "我喜歡越野跑與探索自然。",
       "contactHeading": "與我聯絡",
-      "contactLead": "適合 AI 軟體、ML pipeline 與電腦視覺職缺；Email 最快聯絡到我。",
+      "contactLead": "適合 AI 軟體、ML pipeline 與電腦視覺職缺。人在台灣、台灣國籍，錄取後兩週內可到職。Email 最快聯絡到我。",
       "linkedin": "LinkedIn",
       "cvOther": "English CV",
       "footer": "林思遠 Blake Lin · AI Software Engineer",
@@ -238,22 +238,8 @@
       },
       "intentContract": {
         "strictInvariant": {
-          "en": "A low training loss is not evidence of a useful model unless the simulation data behind it is physically correct.",
-          "zh-TW": "模擬資料本身未確認正確前，訓練 loss 低不代表模型可用。"
-        },
-        "nonGoals": {
-          "en": [
-            "Rewriting the OpenFOAM solver",
-            "Buying more GPUs to hide a data-loading stall"
-          ],
-          "zh-TW": [
-            "改寫 OpenFOAM 求解器",
-            "以增購 GPU 掩蓋資料載入的停頓"
-          ]
-        },
-        "failureConditions": {
-          "en": "If the simulation's start and end states are not physically plausible, training speed does not matter. Check that first, and have a heat-flow specialist confirm the data.",
-          "zh-TW": "模擬的起始與結束狀態若不合物理常理，訓練再快也沒有意義。先檢查這一點，再請熱流專家確認資料。"
+          "en": "The simulation data was never confirmed by a heat-flow specialist, so a low training loss did not prove the model usable; I raised this with management.",
+          "zh-TW": "模擬資料一直沒有經過熱流專家確認，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
         }
       },
       "mirrorDuel": [
@@ -273,30 +259,28 @@
             "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
           },
           "defense": {
-            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
+            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes.",
+            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。"
           }
         }
       ],
       "en": {
         "proofTitle": "Training data-path diagnosis",
-        "summary": "Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.",
-        "result": "Epoch: 3 h to 18–20 min",
+        "summary": "Cut a PhysicsNeMo training epoch from 3 hours to 18–20 minutes by tracing the slowdown to its data loader and directing a Claude-assisted rewrite.",
+        "result": "PhysicsNeMo · OpenFOAM",
         "scope": "Model training",
         "details": [
-          "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.",
-          "Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted."
+          "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project."
         ],
         "boundary": "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input."
       },
       "zh-TW": {
         "proofTitle": "訓練資料路徑診斷",
-        "summary": "把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。",
-        "result": "每個 epoch：3 小時降到 18–20 分鐘",
+        "summary": "把 PhysicsNeMo 一個 epoch 的訓練時間從 3 小時降到 18–20 分鐘：追出瓶頸在資料載入器，並主導 Claude 協助的改寫。",
+        "result": "PhysicsNeMo · OpenFOAM",
         "scope": "模型訓練",
         "details": [
-          "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。",
-          "提出模型可信之前，模擬資料需要熱流專家確認。"
+          "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。"
         ],
         "boundary": "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。"
       }
@@ -346,16 +330,6 @@
           "en": "Stitched 3D measurements must agree with the physical calibration target.",
           "zh-TW": "拼接後的 3D 量測必須與實體標定靶一致。"
         },
-        "nonGoals": {
-          "en": [
-            "Electrical control",
-            "Mechanical design"
-          ],
-          "zh-TW": [
-            "電控",
-            "硬體機構設計"
-          ]
-        },
         "failureConditions": {
           "en": "On site, calibration never reached agreement with the customer; communication and the site's physical limits were the blockers.",
           "zh-TW": "實地標定始終沒和客戶取得共識；卡住的是溝通，以及現場的物理條件限制。"
@@ -368,8 +342,8 @@
             "zh-TW": "高架、大視野量測難在哪裡？"
           },
           "defense": {
-            "en": "Perspective distortion and seams between camera views, and no way to reproduce the real site in the office. Calibration across all 12 pairs had to hold, and the first real test of that was at the customer's site.",
-            "zh-TW": "透視畸變與相機視野之間的接縫，加上辦公室無法重現實際場域。12 組相機的標定必須成立，而第一次真正驗證就在客戶端。"
+            "en": "Calibrating 12 camera pairs with no way to reproduce the site in the office; the first real validation happened at the customer's site.",
+            "zh-TW": "在辦公室無法重現現場的情況下標定 12 組相機；第一次真正驗證就在客戶端。"
           }
         },
         {
@@ -378,8 +352,8 @@
             "zh-TW": "哪些是你做的，哪些是團隊做的？"
           },
           "defense": {
-            "en": "Everything in the vision system except electrical control and mechanical design was mine. Taking the MVP to factory testing was a team milestone.",
-            "zh-TW": "視覺系統中，除了電控與機構設計，其餘都由我負責。把 MVP 推進到工廠測試是團隊的里程碑。"
+            "en": "The vision system, from camera layout to algorithms, was mine; electrical control and mechanics were others'. Taking the MVP to factory testing was a team result.",
+            "zh-TW": "視覺系統從相機配置到演算法由我負責；電控與機構由其他人負責。把 MVP 推進到工廠測試是團隊成果。"
           }
         }
       ],
@@ -389,7 +363,7 @@
         "result": "MVP to factory-ready testing",
         "scope": "Factory testing",
         "details": [],
-        "boundary": "Electrical control and mechanical design were done by others. The office could not reproduce the site, so field testing happened at the customer's site."
+        "boundary": "Field testing ran at the customer's site."
       },
       "zh-TW": {
         "proofTitle": "以 12 組立體相機做 3D 量測",
@@ -397,7 +371,7 @@
         "result": "MVP 推進至可在工廠測試的階段",
         "scope": "工廠產線測試",
         "details": [],
-        "boundary": "電控與機構設計由其他人負責。辦公室無法重現現場，實地測試直接在客戶端進行。"
+        "boundary": "實地測試在客戶端進行。"
       }
     },
     {
@@ -463,11 +437,11 @@
       ],
       "en": {
         "title": "Independent projects",
-        "text": "Agent Ticket Kanban, a dispatcher that hands tickets to AI agents and marks one DONE only after an independent check and my approval; disabling any of its 148 safety rules turns a test red. windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
+        "text": "Agent Ticket Kanban: dispatches tickets to AI agents; a ticket is DONE only after an independent check and my approval. windowphase: a CLI that plans when to start a five-hour AI usage window around a workday."
       },
       "zh-TW": {
         "title": "獨立專案",
-        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准，才標記為 DONE；148 條安全規則中任何一條被關掉，測試都會變紅。windowphase：上下文注入 CLI，28 次實測輸入 token 減少 69.5%。"
+        "text": "Agent Ticket Kanban：把工作派給 AI agent，必須通過獨立檢查並經我核准才算 DONE。windowphase：依工作日規劃五小時 AI 使用視窗何時開始的 CLI。"
       }
     },
     {
@@ -479,11 +453,11 @@
       ],
       "en": {
         "title": "Career exploration",
-        "text": "Pursued longer-term goals and personal exploration; later prepared for interviews and took online courses."
+        "text": "Explored and tried career directions toward long-term goals; in the later months, prepared for interviews and took online courses."
       },
       "zh-TW": {
         "title": "職涯探索與嘗試",
-        "text": "追求長期目標與個人探索；後段時間準備面試並修習線上課程。"
+        "text": "探索並嘗試不同職涯方向，追求長期目標；後段時間準備面試並修習線上課程。"
       }
     },
     {
@@ -556,20 +530,8 @@
       },
       "intentContract": {
         "strictInvariant": {
-          "en": "Every citation links to its source paper.",
-          "zh-TW": "每條引證都連回原論文。"
-        },
-        "nonGoals": {
-          "en": [
-            "Open-ended web scraping"
-          ],
-          "zh-TW": [
-            "不設限的網頁爬取"
-          ]
-        },
-        "failureConditions": {
-          "en": "The estimate comes from word count, so a dense or unfamiliar paper takes longer than it says.",
-          "zh-TW": "估計只看字數，艱深或陌生領域的論文會比估計讀得更久。"
+          "en": "Every claim links to its source paper.",
+          "zh-TW": "每個論點都連回原論文出處。"
         }
       },
       "mirrorDuel": [
@@ -612,7 +574,7 @@
         },
         "solution": {
           "en": "Kept the raw recording in app-private storage, never rewritten, and showed cleanup as a checkbox diff that applies only after you accept it.",
-          "zh-TW": "原始錄音存在 app 私有儲存區、從不改寫；清理以勾選式差異呈現，你確認後才套用。"
+          "zh-TW": "原始錄音放在 app 私有儲存區，不改寫；清理以逐項勾選的修改清單呈現，你確認後才套用。"
         },
         "boundary": {
           "en": "Android prototype; speech recognition runs on the device.",
@@ -634,20 +596,6 @@
         }
       },
       "intentContract": {
-        "strictInvariant": {
-          "en": "The raw recording and first transcript are never rewritten; cleanup exists only as suggestions.",
-          "zh-TW": "原始錄音與第一版逐字稿不會被改寫；清理只以建議的形式存在。"
-        },
-        "nonGoals": {
-          "en": [
-            "Rewriting text automatically without review",
-            "Sending audio to the cloud"
-          ],
-          "zh-TW": [
-            "未經審閱就自動改寫文字",
-            "把錄音傳到雲端"
-          ]
-        },
         "failureConditions": {
           "en": "If a recording fails its integrity check, it is marked incomplete and not sent to speech recognition.",
           "zh-TW": "錄音若未通過完整性檢查，會標為未完成，不送進語音辨識。"
@@ -671,7 +619,7 @@
           },
           "defense": {
             "en": "Audio files sit in Android's app-private storage, which other apps cannot read. Speech recognition runs on the device, so audio is not sent over the network.",
-            "zh-TW": "音訊檔存在 Android 的 app 私有儲存區，其他 app 讀不到；語音辨識在裝置上執行，音訊不經網路傳出。"
+            "zh-TW": "音訊檔放在 Android 的 app 私有儲存區，其他 app 預設讀不到；語音辨識在裝置上執行，音訊不傳到雲端。"
           }
         }
       ],

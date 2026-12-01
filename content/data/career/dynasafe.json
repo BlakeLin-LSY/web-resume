@@ -37,22 +37,8 @@
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "A low training loss is not evidence of a useful model unless the simulation data behind it is physically correct.",
-      "zh-TW": "模擬資料本身未確認正確前，訓練 loss 低不代表模型可用。"
-    },
-    "nonGoals": {
-      "en": [
-        "Rewriting the OpenFOAM solver",
-        "Buying more GPUs to hide a data-loading stall"
-      ],
-      "zh-TW": [
-        "改寫 OpenFOAM 求解器",
-        "以增購 GPU 掩蓋資料載入的停頓"
-      ]
-    },
-    "failureConditions": {
-      "en": "If the simulation's start and end states are not physically plausible, training speed does not matter. Check that first, and have a heat-flow specialist confirm the data.",
-      "zh-TW": "模擬的起始與結束狀態若不合物理常理，訓練再快也沒有意義。先檢查這一點，再請熱流專家確認資料。"
+      "en": "The simulation data was never confirmed by a heat-flow specialist, so a low training loss did not prove the model usable; I raised this with management.",
+      "zh-TW": "模擬資料一直沒有經過熱流專家確認，所以訓練 loss 低不代表模型可用；我向主管提出了這點。"
     }
   },
   "mirrorDuel": [
@@ -72,30 +58,28 @@
         "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
       },
       "defense": {
-        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
+        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that an epoch dropped from 3 hours to 18–20 minutes.",
+        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認一個 epoch 從 3 小時降到 18–20 分鐘。"
       }
     }
   ],
   "en": {
     "proofTitle": "Training data-path diagnosis",
-    "summary": "Traced a 3-hour PhysicsNeMo training epoch to its data loader and directed a Claude-assisted rewrite; an epoch dropped to 18–20 minutes.",
-    "result": "Epoch: 3 h to 18–20 min",
+    "summary": "Cut a PhysicsNeMo training epoch from 3 hours to 18–20 minutes by tracing the slowdown to its data loader and directing a Claude-assisted rewrite.",
+    "result": "PhysicsNeMo · OpenFOAM",
     "scope": "Model training",
     "details": [
-      "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project.",
-      "Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted."
+      "Built the PhysicsNeMo training pipeline my manager asked for within a month, for an OpenFOAM data-center heat-flow use case, and documented it when I moved to the next project."
     ],
     "boundary": "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input."
   },
   "zh-TW": {
     "proofTitle": "訓練資料路徑診斷",
-    "summary": "把 PhysicsNeMo 每個 epoch 3 小時的訓練追到資料載入器，主導 Claude 協助的改寫，一個 epoch 降到 18–20 分鐘。",
-    "result": "每個 epoch：3 小時降到 18–20 分鐘",
+    "summary": "把 PhysicsNeMo 一個 epoch 的訓練時間從 3 小時降到 18–20 分鐘：追出瓶頸在資料載入器，並主導 Claude 協助的改寫。",
+    "result": "PhysicsNeMo · OpenFOAM",
     "scope": "模型訓練",
     "details": [
-      "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。",
-      "提出模型可信之前，模擬資料需要熱流專家確認。"
+      "一個月內建立主管要求的 PhysicsNeMo 訓練流程（OpenFOAM 資料中心熱流案例），轉換專案時寫好交接文件。"
     ],
     "boundary": "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。"
   }

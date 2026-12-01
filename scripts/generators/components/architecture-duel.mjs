@@ -10,7 +10,7 @@ export function renderArchitectureDuel(duelList, language, copy) {
   const isEn = language === "en";
 
   const toggleLabel = copy?.duelHeading || (isEn ? "Design trade-offs" : "設計取捨");
-  const countLabel = isEn ? `${duelList.length} questions` : `${duelList.length} 個問題`;
+  const countLabel = isEn ? `${duelList.length} ${duelList.length === 1 ? "question" : "questions"}` : `${duelList.length} 個問題`;
   const challengerRole = copy?.duelChallenger || (isEn ? "Question" : "問題");
   const defenseRole = copy?.duelDefense || (isEn ? "Answer" : "回答");
 

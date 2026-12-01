@@ -43,16 +43,6 @@
       "en": "Stitched 3D measurements must agree with the physical calibration target.",
       "zh-TW": "拼接後的 3D 量測必須與實體標定靶一致。"
     },
-    "nonGoals": {
-      "en": [
-        "Electrical control",
-        "Mechanical design"
-      ],
-      "zh-TW": [
-        "電控",
-        "硬體機構設計"
-      ]
-    },
     "failureConditions": {
       "en": "On site, calibration never reached agreement with the customer; communication and the site's physical limits were the blockers.",
       "zh-TW": "實地標定始終沒和客戶取得共識；卡住的是溝通，以及現場的物理條件限制。"
@@ -65,8 +55,8 @@
         "zh-TW": "高架、大視野量測難在哪裡？"
       },
       "defense": {
-        "en": "Perspective distortion and seams between camera views, and no way to reproduce the real site in the office. Calibration across all 12 pairs had to hold, and the first real test of that was at the customer's site.",
-        "zh-TW": "透視畸變與相機視野之間的接縫，加上辦公室無法重現實際場域。12 組相機的標定必須成立，而第一次真正驗證就在客戶端。"
+        "en": "Calibrating 12 camera pairs with no way to reproduce the site in the office; the first real validation happened at the customer's site.",
+        "zh-TW": "在辦公室無法重現現場的情況下標定 12 組相機；第一次真正驗證就在客戶端。"
       }
     },
     {
@@ -75,8 +65,8 @@
         "zh-TW": "哪些是你做的，哪些是團隊做的？"
       },
       "defense": {
-        "en": "Everything in the vision system except electrical control and mechanical design was mine. Taking the MVP to factory testing was a team milestone.",
-        "zh-TW": "視覺系統中，除了電控與機構設計，其餘都由我負責。把 MVP 推進到工廠測試是團隊的里程碑。"
+        "en": "The vision system, from camera layout to algorithms, was mine; electrical control and mechanics were others'. Taking the MVP to factory testing was a team result.",
+        "zh-TW": "視覺系統從相機配置到演算法由我負責；電控與機構由其他人負責。把 MVP 推進到工廠測試是團隊成果。"
       }
     }
   ],
@@ -86,7 +76,7 @@
     "result": "MVP to factory-ready testing",
     "scope": "Factory testing",
     "details": [],
-    "boundary": "Electrical control and mechanical design were done by others. The office could not reproduce the site, so field testing happened at the customer's site."
+    "boundary": "Field testing ran at the customer's site."
   },
   "zh-TW": {
     "proofTitle": "以 12 組立體相機做 3D 量測",
@@ -94,6 +84,6 @@
     "result": "MVP 推進至可在工廠測試的階段",
     "scope": "工廠產線測試",
     "details": [],
-    "boundary": "電控與機構設計由其他人負責。辦公室無法重現現場，實地測試直接在客戶端進行。"
+    "boundary": "實地測試在客戶端進行。"
   }
 }

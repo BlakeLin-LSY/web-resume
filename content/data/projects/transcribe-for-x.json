@@ -11,7 +11,7 @@
     },
     "solution": {
       "en": "Kept the raw recording in app-private storage, never rewritten, and showed cleanup as a checkbox diff that applies only after you accept it.",
-      "zh-TW": "原始錄音存在 app 私有儲存區、從不改寫；清理以勾選式差異呈現，你確認後才套用。"
+      "zh-TW": "原始錄音放在 app 私有儲存區，不改寫；清理以逐項勾選的修改清單呈現，你確認後才套用。"
     },
     "boundary": {
       "en": "Android prototype; speech recognition runs on the device.",
@@ -33,20 +33,6 @@
     }
   },
   "intentContract": {
-    "strictInvariant": {
-      "en": "The raw recording and first transcript are never rewritten; cleanup exists only as suggestions.",
-      "zh-TW": "原始錄音與第一版逐字稿不會被改寫；清理只以建議的形式存在。"
-    },
-    "nonGoals": {
-      "en": [
-        "Rewriting text automatically without review",
-        "Sending audio to the cloud"
-      ],
-      "zh-TW": [
-        "未經審閱就自動改寫文字",
-        "把錄音傳到雲端"
-      ]
-    },
     "failureConditions": {
       "en": "If a recording fails its integrity check, it is marked incomplete and not sent to speech recognition.",
       "zh-TW": "錄音若未通過完整性檢查，會標為未完成，不送進語音辨識。"
@@ -70,7 +56,7 @@
       },
       "defense": {
         "en": "Audio files sit in Android's app-private storage, which other apps cannot read. Speech recognition runs on the device, so audio is not sent over the network.",
-        "zh-TW": "音訊檔存在 Android 的 app 私有儲存區，其他 app 讀不到；語音辨識在裝置上執行，音訊不經網路傳出。"
+        "zh-TW": "音訊檔放在 Android 的 app 私有儲存區，其他 app 預設讀不到；語音辨識在裝置上執行，音訊不傳到雲端。"
       }
     }
   ],
