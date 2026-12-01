@@ -117,6 +117,8 @@ Workflow({ name: "reader-cross-review", args: { url, builtHtml, rulesFile, check
 
 腳本放在 trivial-ideas 的 `.agents/workflows/reader-cross-review/`。2026-12-02 的實測：17 個 agent、約 115 萬 subagent token、5.4 分鐘。workflow 不會自動修改檔案；確認的項目由主 session 修改，需要 owner 補的事實列成清單問 owner。
 
+上線後驗證：依 commit 的 headSha 找對應的 deploy run（`gh run list --json databaseId,headSha`），不要用 `-L 1`，因為新 run 可能還沒出現，抓到的會是上一個已完成的 run（2026-12-02 發生過）。比對 live 檔案時用 `curl -o` 加查詢參數繞過 CDN 快取，再用 `cmp` 比對。
+
 手動流程（workflow 無法使用時，步驟相同）：
 
 目的是一次找齊問題，不要讓 owner 一輪一輪提醒同樣的修整。
