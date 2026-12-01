@@ -39,6 +39,7 @@
 | windowphase | 依工作日規劃五小時 AI 使用視窗的 CLI。69.5% token 數字 owner 2026-12-02 不記得來源，也不是這個專案的重點：不得使用。 |
 | Agent Ticket Kanban | 公開頁的指標用「148 條安全規則，關掉任何一條測試都會變紅」（atk-v2 CURRENT_STATE，2026-10-14 量測），不用測試數量。目前沒有公開連結。 |
 | Study Atlas | 主軸是保留第一手內容、連回原始出處的導讀摘要（owner 2026-12-01／02）。6.0 → 4.6 是依字數估計的閱讀分鐘，owner 不認為它是好的指標，不放在標題或首屏。 |
+| 姓名與職稱 | 網頁大字 Blake Lin（副標「林思遠 · Ssu-Yuan Lin」）；CV 與網頁 title 用 Ssu-Yuan (Blake) Lin。DynaSafe 職稱照 offer letter 寫「Senior Engineer」，工作內容是 AI（owner 2026-12-02）。 |
 | 地點與到職 | 台灣、台灣國籍、錄取後兩週內可到職（owner 2026-12-02）。年資維持「3+ years」（owner 2026-12-02）。 |
 | 2024-09 至 2025-12 | 職涯探索與嘗試；後段時間準備面試並修習線上課程（owner 2026-12-02）。 |
 

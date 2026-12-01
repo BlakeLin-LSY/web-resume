@@ -42,7 +42,7 @@ function setLanguage(value,persist){
   languageButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.resumeLanguage===value)));
   document.querySelectorAll('[data-mode-label="human"]').forEach(el=>el.textContent=data.copy[value].modeHuman);
   document.querySelectorAll('[data-mode-label="agent"]').forEach(el=>el.textContent=data.copy[value].modeAgent);
-  menu.setAttribute('aria-label',data.copy[value].menu);document.title=data.name+' — AI Software Engineer';
+  menu.setAttribute('aria-label',data.copy[value].menu);document.title=data.name+' · AI Software Engineer';
   const description=document.querySelector('meta[name="description"]');if(description)description.content=data.copy[value].metadataDescription;
   const ogDescription=document.querySelector('meta[property="og:description"]');if(ogDescription)ogDescription.content=data.copy[value].metadataDescription;
   const ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=value==='en'?'en_US':'zh_TW';

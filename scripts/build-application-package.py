@@ -45,7 +45,7 @@ def main():
     }
     contents["manifest.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode()
     contents["READ-ME.txt"] = (
-        "Blake Lin — AI Software Engineer\n\n"
+        "Blake Lin · AI Software Engineer\n\n"
         "解壓縮後，保留資料夾結構並開啟 resume-overview.html。\n"
         "概要、三份作品介紹、工程筆記、兩份單頁 CV 均可離線閱讀；HTML 提供 English／繁體中文與深淺色控制。\n"
         "Email／LinkedIn 需連線；Study Atlas 展示是保存的歷史案例，不呼叫 live 模型。\n"
