@@ -6,13 +6,13 @@
     "en": {
       "file": "blake-lin-cv-en.pdf",
       "bytes": 45304,
-      "sha256": "cb78cf8fdddf91e03dfcaa9fa6d96476c3b50da4639df03884b2a0f3e7f4ae5d",
+      "sha256": "6f90997f370ab31520fcceff0cc1a0d928c83ca2793347360d67831c152dcc72",
       "pageCount": 1
     },
     "zh-TW": {
       "file": "blake-lin-cv-zh-tw.pdf",
       "bytes": 695111,
-      "sha256": "082e08cf77a3657cc73a75146c983893899d4bd973da835168f68545d9954dcb",
+      "sha256": "dc07771dc5a67b93b1d960df4af5d2a3c486e9d47407e76b8c60f323b8a3a84e",
       "pageCount": 1
     }
   }

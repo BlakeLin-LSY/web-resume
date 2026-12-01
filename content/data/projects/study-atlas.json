@@ -56,7 +56,7 @@
     "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
     "action": "Read the Study Atlas case",
     "walkthroughAction": "Try the reading-time gate walkthrough",
-    "stack": "Python · runs on Claude Code, Codex, AGY, OpenCode or pi"
+    "stack": "Python · runs on Claude Code, Codex, AGY, OpenCode or pi · usable, used occasionally"
   },
   "zh-TW": {
     "summary": "把論文整理成好讀的導讀摘要，保留第一手內容，大多數論點標明原文段落。",
@@ -64,6 +64,6 @@
     "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
     "action": "閱讀 Study Atlas 介紹",
     "walkthroughAction": "操作閱讀時間閘門展示",
-    "stack": "Python · 可在 Claude Code、Codex、AGY、OpenCode 或 pi 上執行"
+    "stack": "Python · 可在 Claude Code、Codex、AGY、OpenCode 或 pi 上執行 · 可用，偶爾使用"
   }
 }

@@ -5,13 +5,13 @@
     "MAT-SHOWCASE"
   ],
   "en": {
-    "summary": "A CLI that plans when to start an AI coding tool's five-hour usage window around your workday, and shows the schedule before anything runs.",
+    "summary": "A CLI that plans when to start the five-hour usage window of Codex, Claude Code or AGY around your workday, and shows the schedule before anything runs.",
     "evidence": "Personal project · Calculated planner",
     "boundary": "Deterministic usage-window scheduling CLI with explicit dry-run command preview.",
     "action": "Read the planner case"
   },
   "zh-TW": {
-    "summary": "命令列工具：依工作日排程，決定 AI coding 工具每五小時用量額度從幾點開始計算；執行前先顯示排程。",
+    "summary": "命令列工具：依工作日排程，決定 Codex、Claude Code 或 AGY 每五小時用量額度從幾點開始計算；執行前先顯示排程。",
     "evidence": "個人專案 · 計算型 planner",
     "boundary": "確定性使用視窗排程 CLI 工具，執行前提供明確的 dry-run 預覽。",
     "action": "查看 planner 介紹"
