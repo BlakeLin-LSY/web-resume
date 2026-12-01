@@ -13,10 +13,10 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
   const e = escapeHtml;
   const l = (val) => typeof val === "object" && val !== null ? (isEn ? val.en : (val["zh-TW"] || val.en)) : String(val);
 
-  const kicker = l(options.kicker || (isEn ? "Guardrail Pipeline" : "預算閘門管線"));
-  const badge = l(options.badge || (isEn ? "TALK Contract 1.8" : "TALK 契約 1.8"));
-  const title = l(options.title || (isEn ? "Dynamic Budget Guardrail & Synthesis Rerouting" : "TALK 契約 1.8：預算閘門攔截與精簡重導向"));
-  const ariaLabel = l(options.ariaLabel || (isEn ? "TALK Contract 1.8 Budget Guardrail Circuit Breaker" : "TALK 契約 1.8 預算閘門架構"));
+  const kicker = l(options.kicker || (isEn ? "Diagram" : "圖解"));
+  const badge = l(options.badge || (isEn ? "Limit 5.0 min" : "上限 5.0 分鐘"));
+  const title = l(options.title || (isEn ? "Over-length plan blocked, compact route delivered" : "超時計畫被攔下，改交精簡路線"));
+  const ariaLabel = l(options.ariaLabel || (isEn ? "Study Atlas reading-time budget gate" : "Study Atlas 閱讀時間預算閘門"));
   const markerId = `${options.markerId || "arrow-atlas"}-${language}`;
 
   const monograph = options.monograph;
@@ -42,11 +42,11 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
         <g class="resume-node-group">
           <rect x="10" y="24" width="130" height="118" rx="8" class="resume-node-box"/>
           <rect x="18" y="32" width="70" height="18" rx="4" class="resume-node-pill"/>
-          <text x="53" y="44" class="resume-pill-text" text-anchor="middle">${isEn ? "SOURCE AST" : "來源 AST"}</text>
-          <text x="75" y="70" class="resume-node-title" text-anchor="middle">${isEn ? "Paper AST" : "論文抽象語法樹"}</text>
-          <text x="75" y="88" class="resume-node-subtitle" text-anchor="middle">${isEn ? "Extracted Claims" : "萃取論點與主張"}</text>
+          <text x="53" y="44" class="resume-pill-text" text-anchor="middle">${isEn ? "SOURCE" : "來源"}</text>
+          <text x="75" y="70" class="resume-node-title" text-anchor="middle">${isEn ? "Paper" : "論文"}</text>
+          <text x="75" y="88" class="resume-node-subtitle" text-anchor="middle">${isEn ? "claims extracted" : "抽出論點"}</text>
           <line x1="22" y1="100" x2="128" y2="100" class="resume-node-divider"/>
-          <text x="75" y="118" class="resume-node-detail" text-anchor="middle">${isEn ? "Target: Reading Plan" : "目標：精讀規劃"}</text>
+          <text x="75" y="118" class="resume-node-detail" text-anchor="middle">${isEn ? "into a reading plan" : "排成閱讀計畫"}</text>
         </g>
 
         <!-- Connector to Gate -->
@@ -56,30 +56,30 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
         <g class="resume-node-group">
           <rect x="175" y="16" width="155" height="134" rx="8" class="resume-node-box"/>
           <rect x="183" y="24" width="85" height="18" rx="4" class="resume-node-pill"/>
-          <text x="225" y="36" class="resume-pill-text" text-anchor="middle">${isEn ? "GATE CHECK" : "預算閘門"}</text>
-          <text x="252" y="62" class="resume-node-title" text-anchor="middle">${isEn ? "Budget Gate" : "預算配額控管"}</text>
-          <text x="252" y="80" class="resume-node-subtitle" text-anchor="middle">TALK Contract 1.8</text>
+          <text x="225" y="36" class="resume-pill-text" text-anchor="middle">${isEn ? "GATE" : "閘門"}</text>
+          <text x="252" y="62" class="resume-node-title" text-anchor="middle">${isEn ? "Reading-time gate" : "閱讀時間閘門"}</text>
+          <text x="252" y="80" class="resume-node-subtitle" text-anchor="middle">${isEn ? "from word count" : "依字數估計"}</text>
           <line x1="188" y1="94" x2="318" y2="94" class="resume-node-divider"/>
-          <text x="252" y="112" class="resume-node-detail" text-anchor="middle">${isEn ? "Ceiling: 5.0 TALK" : "上限：5.0 TALK"}</text>
-          <text x="252" y="130" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Deterministic Audit" : "確定性預算審計"}</text>
+          <text x="252" y="112" class="resume-node-detail" text-anchor="middle">${isEn ? "limit 5.0 min" : "上限 5.0 分鐘"}</text>
+          <text x="252" y="130" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "runs before generation" : "生成前執行"}</text>
         </g>
 
         <!-- Branch A (Top): Circuit Breaker Reject -->
         <path d="M 330 65 Q 355 65 375 42" class="resume-flow-line resume-flow-alert" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="380" y="12" width="175" height="60" rx="6" class="resume-node-box resume-node-alert"/>
-          <text x="467" y="32" class="resume-node-title resume-text-alert" text-anchor="middle">${isEn ? "Plan 1: Deep Survey" : "計畫 1：深度全覽"}</text>
-          <text x="467" y="48" class="resume-node-detail" text-anchor="middle">${isEn ? "Cost 6.0 > 5.0 Ceiling" : "成本 6.0 > 5.0 上限"}</text>
-          <text x="467" y="62" class="resume-node-detail resume-text-alert" text-anchor="middle">${isEn ? "BLOCKED · 0 Tokens Leaked" : "閘門攔截 · 0 Token 洩漏"}</text>
+          <text x="467" y="32" class="resume-node-title resume-text-alert" text-anchor="middle">${isEn ? "Full survey plan" : "完整綜述計畫"}</text>
+          <text x="467" y="48" class="resume-node-detail" text-anchor="middle">${isEn ? "6.0 min, over the limit" : "6.0 分鐘，超過上限"}</text>
+          <text x="467" y="62" class="resume-node-detail resume-text-alert" text-anchor="middle">${isEn ? "blocked" : "攔下"}</text>
         </g>
 
         <!-- Branch B (Bottom): Adaptive Reroute -->
         <path d="M 330 100 Q 355 100 375 118" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="380" y="88" width="175" height="66" rx="6" class="resume-node-box resume-node-highlight"/>
-          <text x="467" y="108" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Reroute: T5-Compact" : "重導向：T5-Compact"}</text>
-          <text x="467" y="124" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Cost 4.6 < 5.0 Ceiling" : "成本 4.6 < 5.0 上限"}</text>
-          <text x="467" y="140" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "APPROVED & EXECUTED" : "批准放行並執行"}</text>
+          <text x="467" y="108" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Compact route" : "精簡路線"}</text>
+          <text x="467" y="124" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "4.6 min, within the limit" : "4.6 分鐘，在上限內"}</text>
+          <text x="467" y="140" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "generated" : "生成"}</text>
         </g>
 
         <!-- Connector from Reroute to Output -->
@@ -89,11 +89,11 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
         <g class="resume-node-group">
           <rect x="595" y="24" width="155" height="118" rx="8" class="resume-node-box resume-node-highlight"/>
           <rect x="603" y="32" width="90" height="18" rx="4" class="resume-node-pill resume-pill-highlight"/>
-          <text x="648" y="44" class="resume-pill-text" text-anchor="middle">${isEn ? "SYNTHESIS" : "成果合成"}</text>
-          <text x="672" y="70" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Bilingual Cards" : "雙語結構卡片"}</text>
-          <text x="672" y="88" class="resume-node-subtitle" text-anchor="middle">${isEn ? "Zero Claims Dropped" : "零論點遺漏不變量"}</text>
+          <text x="648" y="44" class="resume-pill-text" text-anchor="middle">${isEn ? "OUTPUT" : "產出"}</text>
+          <text x="672" y="70" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Bilingual cards" : "雙語卡片"}</text>
+          <text x="672" y="88" class="resume-node-subtitle" text-anchor="middle">${isEn ? "EN and zh-TW" : "中英對照"}</text>
           <line x1="608" y1="100" x2="738" y2="100" class="resume-node-divider"/>
-          <text x="672" y="118" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Anchored Citations" : "錨定論文章節引文"}</text>
+          <text x="672" y="118" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "each claim cited" : "每個論點附出處"}</text>
         </g>
       </svg>
     </div>
@@ -109,9 +109,8 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
           <div class="resume-monograph-header">
             <span class="resume-doc-id">DOC: VGGT-ARXIV-2503.11651</span>
             <div class="resume-monograph-tags">
-              <span class="resume-badge-route">Route: T5-Compact</span>
-              <span class="resume-badge-cost">Cost: 4.6 TALK (Pass)</span>
-              <span class="resume-badge-verified">0-Drop Invariant Pass</span>
+              <span class="resume-badge-route">${isEn ? "Compact route" : "精簡路線"}</span>
+              <span class="resume-badge-cost">4.6 / 5.0 min</span>
             </div>
           </div>
           <div class="resume-monograph-content">
@@ -131,7 +130,7 @@ export function renderCircuitBreakerSvg(options = {}, language = "en") {
             </div>
           </div>
           <div class="resume-monograph-footer">
-            <span class="resume-hash-seal">TALK Contract 1.8 Seal: SHA-256 <code>0f5e66c74dbd8762f2a90936d238fc72d9939db6396d68d49703645834eeb0d5</code></span>
+            <span class="resume-hash-seal">${isEn ? "Saved artifact" : "保存成品"} SHA-256 <code>0f5e66c74dbd8762f2a90936d238fc72d9939db6396d68d49703645834eeb0d5</code></span>
             <span class="resume-sla-badge">Preserved Artifact: 387,137 bytes</span>
           </div>
         </div>
@@ -152,10 +151,10 @@ export function renderDualTrackSvg(options = {}, language = "en") {
   const e = escapeHtml;
   const l = (val) => typeof val === "object" && val !== null ? (isEn ? val.en : (val["zh-TW"] || val.en)) : String(val);
 
-  const kicker = l(options.kicker || (isEn ? "Dual-Track Architecture" : "雙軌保真架構"));
-  const badge = l(options.badge || (isEn ? "Zero-Data-Loss Architecture" : "零資料滅失架構"));
-  const title = l(options.title || (isEn ? "Immutable Raw Audio vs. User-Approved Speculative Cleanup" : "原始錄音唯讀保真 vs. 顯式確認語意修訂雙軌架構"));
-  const ariaLabel = l(options.ariaLabel || (isEn ? "Transcribe-for-X Dual-Track Architecture" : "Transcribe-for-X 雙軌保真架構"));
+  const kicker = l(options.kicker || (isEn ? "Diagram" : "圖解"));
+  const badge = l(options.badge || (isEn ? "On-device" : "裝置端"));
+  const title = l(options.title || (isEn ? "Raw audio kept; cleanup applies only after approval" : "原始錄音保留；清理建議經確認才套用"));
+  const ariaLabel = l(options.ariaLabel || (isEn ? "Transcribe-for-X two-track storage" : "Transcribe-for-X 雙軌儲存"));
   const markerId = `${options.markerId || "arrow-tfx"}-${language}`;
   const caption = l(options.caption || "");
 
@@ -179,45 +178,45 @@ export function renderDualTrackSvg(options = {}, language = "en") {
         <!-- Audio Input -->
         <g class="resume-node-group">
           <rect x="10" y="55" width="105" height="70" rx="8" class="resume-node-box"/>
-          <text x="62" y="85" class="resume-node-title" text-anchor="middle">${isEn ? "Mic Input" : "麥克風輸入"}</text>
-          <text x="62" y="102" class="resume-node-detail" text-anchor="middle">${isEn ? "PCM Audio Stream" : "PCM 原始音訊串流"}</text>
+          <text x="62" y="85" class="resume-node-title" text-anchor="middle">${isEn ? "Microphone" : "麥克風"}</text>
+          <text x="62" y="102" class="resume-node-detail" text-anchor="middle">${isEn ? "PCM audio" : "PCM 音訊"}</text>
         </g>
 
         <!-- Central Isolation Barrier -->
         <line x1="125" y1="90" x2="745" y2="90" class="resume-isolation-barrier"/>
-        <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">${isEn ? "IMMUTABLE ISOLATION BOUNDARY · RAW AUDIO SANDBOXED FROM EDITS" : "不可變隔離邊界 · 原始音訊沙盒與修訂層解耦"}</text>
+        <text x="435" y="86" class="resume-isolation-text" text-anchor="middle">${isEn ? "RAW AUDIO STAYS ABOVE THIS LINE · EDITS STAY BELOW" : "原始錄音在線上方 · 修改在線下方"}</text>
 
         <!-- Track 1: Immutable (Top) -->
         <path d="M 115 78 Q 135 45 155 45" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="160" y="14" width="245" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
-          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Raw Audio Archive" : "軌道 1：原始音訊與真實基底"}</text>
-          <text x="282" y="52" class="resume-node-detail" text-anchor="middle">${isEn ? "Scoped Storage Sandbox" : "專有沙盒儲存 · 唯讀保護"}</text>
-          <text x="282" y="66" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Byte-for-byte immutable archive" : "逐位元不可變封存"}</text>
+          <text x="282" y="36" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Raw audio" : "原始錄音"}</text>
+          <text x="282" y="52" class="resume-node-detail" text-anchor="middle">${isEn ? "app-private storage" : "app 私有儲存"}</text>
+          <text x="282" y="66" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "never rewritten" : "不會被改寫"}</text>
         </g>
 
         <line x1="405" y1="45" x2="445" y2="45" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="450" y="14" width="165" height="62" rx="6" class="resume-node-box"/>
-          <text x="532" y="38" class="resume-node-title" text-anchor="middle">${isEn ? "ASR Transcript" : "永久真實基底"}</text>
-          <text x="532" y="56" class="resume-node-detail" text-anchor="middle">${isEn ? "Verbatim Transcript Log" : "逐字稿校驗紀錄"}</text>
+          <text x="532" y="38" class="resume-node-title" text-anchor="middle">${isEn ? "First transcript" : "第一版逐字稿"}</text>
+          <text x="532" y="56" class="resume-node-detail" text-anchor="middle">${isEn ? "kept as recognized" : "保留辨識原文"}</text>
         </g>
 
         <!-- Track 2: Speculative AI Diff (Bottom) -->
         <path d="M 115 102 Q 135 135 155 135" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="160" y="104" width="245" height="62" rx="6" class="resume-node-box"/>
-          <text x="282" y="126" class="resume-node-title" text-anchor="middle">${isEn ? "Cleanup Suggestions" : "軌道 2：非破壞性差分引擎"}</text>
-          <text x="282" y="142" class="resume-node-detail" text-anchor="middle">${isEn ? "Non-destructive candidate overlays" : "非破壞性候選修訂文字層"}</text>
-          <text x="282" y="156" class="resume-node-detail" text-anchor="middle">${isEn ? "Zero in-place file mutation" : "零原地檔案覆寫風險"}</text>
+          <text x="282" y="126" class="resume-node-title" text-anchor="middle">${isEn ? "Cleanup suggestions" : "清理建議"}</text>
+          <text x="282" y="142" class="resume-node-detail" text-anchor="middle">${isEn ? "a separate layer" : "另成一層"}</text>
+          <text x="282" y="156" class="resume-node-detail" text-anchor="middle">${isEn ? "original untouched" : "原文不動"}</text>
         </g>
 
         <line x1="405" y1="135" x2="445" y2="135" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="450" y="104" width="165" height="62" rx="6" class="resume-node-box resume-node-highlight"/>
-          <text x="532" y="126" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "User Checkbox Review" : "使用者逐項核取審閱"}</text>
-          <text x="532" y="142" class="resume-node-detail" text-anchor="middle">${isEn ? "Explicit granular opt-in" : "顯式細粒度勾選同意"}</text>
-          <text x="532" y="156" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "Zero blind overwrites" : "零未授權自動覆寫"}</text>
+          <text x="532" y="126" class="resume-node-title resume-title-highlight" text-anchor="middle">${isEn ? "Checkbox review" : "勾選審閱"}</text>
+          <text x="532" y="142" class="resume-node-detail" text-anchor="middle">${isEn ? "accept each edit" : "逐項確認"}</text>
+          <text x="532" y="156" class="resume-node-detail resume-stat-green" text-anchor="middle">${isEn ? "nothing applied without you" : "未經確認不套用"}</text>
         </g>
 
         <!-- Final Export -->
@@ -226,8 +225,8 @@ export function renderDualTrackSvg(options = {}, language = "en") {
         <line x1="645" y1="90" x2="666" y2="90" class="resume-flow-line" marker-end="url(#${markerId})"/>
         <g class="resume-node-group">
           <rect x="668" y="55" width="84" height="70" rx="6" class="resume-node-box"/>
-          <text x="710" y="85" class="resume-node-title" text-anchor="middle">${isEn ? "Clean Text" : "乾淨文稿"}</text>
-          <text x="710" y="102" class="resume-node-detail" text-anchor="middle">${isEn ? "User Confirmed" : "使用者確認輸出"}</text>
+          <text x="710" y="85" class="resume-node-title" text-anchor="middle">${isEn ? "Clean text" : "乾淨文稿"}</text>
+          <text x="710" y="102" class="resume-node-detail" text-anchor="middle">${isEn ? "you approved" : "經你確認"}</text>
         </g>
       </svg>
     </div>

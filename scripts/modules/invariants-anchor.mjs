@@ -4,44 +4,36 @@ export function renderInvariantsAnchorModule({ language }) {
   const e = escapeHtml;
   const isEn = language === "en";
 
-  const kicker = isEn ? "SYSTEM INVARIANTS" : "系統工程不變量";
-  const title = isEn ? "Core Engineering Invariants" : "核心工程不變量";
+  const kicker = isEn ? "HOW I WORK" : "工作原則";
+  const title = isEn ? "Three rules I keep across projects" : "跨專案堅持的三個原則";
   const desc = isEn
-    ? "Design constraints enforced across optical metrology, deep-learning data pipelines, and multi-agent reasoning systems."
-    : "應用於光學工業量測、深度學習資料管線與多 Agent 系統的工程設計約束。";
+    ? "Each rule comes from a case below: 01 from Transcribe-for-X and Study Atlas, 02 from DynaSafe, 03 from MetGauge."
+    : "每一條都來自下方的案例：01 來自 Transcribe-for-X 與 Study Atlas，02 來自 DynaSafe，03 來自 MetGauge。";
 
   const invariants = [
     {
       id: "immutability",
       num: "01",
-      name: isEn ? "Ground Truth Immutability" : "原始資料嚴格不可變",
+      name: isEn ? "Never overwrite the raw data" : "不覆寫原始資料",
       rule: isEn
-        ? "Raw input bytes, including sensor frames, recorded audio, and citation origins, are never overwritten. Inferences exist solely as reviewable candidate overlays."
-        : "感測器原始影格、錄音音訊與引證出處不進行破壞性覆寫。所有推論結果與修訂內容僅作為可審查的差分層呈現。"
+        ? "Keep recordings and citations exactly as captured. Put anything inferred in a separate layer that someone can review."
+        : "錄音與引用出處保持原樣；推論出的內容放在另一層，讓人可以檢查。"
     },
     {
       id: "streamline-first",
       num: "02",
-      name: isEn ? "Optimize Dataflow Before Hardware Scaling" : "先優化資料管線，再考慮硬體擴充",
+      name: isEn ? "Find the limiting stage before adding compute" : "先找出限速環節，再加算力",
       rule: isEn
-        ? "When host serialization I/O starves GPU compute, adding GPUs only increases idle time. Profile and optimize the critical data path first."
-        : "當主機端資料反序列化 I/O 阻塞 GPU 計算時，增購 GPU 只會增加閒置時間。先以 Profiler 定位瓶頸並優化關鍵資料流，在既有硬體上釋放吞吐量。"
+        ? "Find the stage that limits the result before adding hardware. If the GPU is waiting for data, more GPUs only wait too."
+        : "加硬體之前，先找出限制結果的那一段。GPU 在等資料時，加 GPU 只會一起等。"
     },
     {
       id: "geometric-calibration",
       num: "03",
-      name: isEn ? "Optical Calibration Over Heuristic Stitching" : "幾何光學校正優於啟發式拼接",
+      name: isEn ? "Calibrate before trusting stitched results" : "先標定，再相信拼接結果",
       rule: isEn
-        ? "High-mounted multi-camera measurement needs intrinsic and extrinsic calibration checked against a physical target before stitched results can be trusted."
-        : "架高大視野多相機量測，相機內外參數須以實體標定靶檢查，拼接結果才可信。"
-    },
-    {
-      id: "algorithm-workflow",
-      num: "04",
-      name: isEn ? "Algorithm Redesign and Workflow Optimization Over Brute Force" : "演算法與工作流程優化優於暴力運算",
-      rule: isEn
-        ? "Find the algorithm or dataflow stage that limits the result, in an AOI workflow or a training loader, before adding compute."
-        : "不論是產線 AOI 流程還是訓練載入器，先找出限制結果的演算法或資料流環節，再考慮增加算力。"
+        ? "Check each camera's intrinsic and extrinsic calibration against a physical target before trusting a stitched measurement."
+        : "先用實體標定靶檢查每台相機的內外參數，再相信拼接後的量測。"
     }
   ];
 

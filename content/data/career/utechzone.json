@@ -9,20 +9,16 @@
   ],
   "en": {
     "summary": "Developed C# automated optical inspection algorithms for manufacturing lines.",
-    "details": [
-      "Mentored 2 engineers and collaborated with a cross-functional team of 10+ on integration milestones."
-    ],
-    "boundary": "Algorithm work for production-line automated optical inspection and quality checks.",
+    "details": [],
+    "boundary": "Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.",
     "proofTitle": "Optical inspection",
     "scope": "Manufacturing-line inspection",
     "result": "C# AOI inspection algorithms"
   },
   "zh-TW": {
     "summary": "開發 C# 自動光學檢測演算法，應用於製造產線。",
-    "details": [
-      "指導 2 位工程師，並與 10 人以上跨部門團隊推進整合里程碑。"
-    ],
-    "boundary": "產線自動光學檢測與品質檢查的演算法工作。",
+    "details": [],
+    "boundary": "指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。",
     "proofTitle": "光學檢測",
     "scope": "製造產線檢測",
     "result": "C# AOI 檢測演算法"

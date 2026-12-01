@@ -20,8 +20,8 @@
       "zh-TW": "參與 C++/Python 3D 量測開發，團隊將 MVP 推進至工廠就緒的產線測試。"
     },
     "boundary": {
-      "en": "Team project. Scope spanned system design, camera integration, boundary-condition exploration, test specifications, and analysis with hardware collaborators.",
-      "zh-TW": "團隊專案。範圍涵蓋系統設計、相機整合、邊界條件探索、測試規格，以及與硬體夥伴的分析。"
+      "en": "Team project. It covered system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.",
+      "zh-TW": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
     }
   },
   "abTransformation": {
@@ -54,8 +54,8 @@
       ]
     },
     "failureConditions": {
-      "en": "If vibration or temperature moves the cameras beyond calibration tolerance, the measurement should be recalibrated, not trusted.",
-      "zh-TW": "若震動或溫度使相機偏離標定容差，量測結果應重新標定，而不是直接採信。"
+      "en": "If vibration or temperature moves a camera beyond calibration tolerance, recalibrate before trusting the measurement.",
+      "zh-TW": "震動或溫度若讓相機超出標定容差，先重新標定，再相信量測結果。"
     }
   },
   "mirrorDuel": [
@@ -75,8 +75,8 @@
         "zh-TW": "哪些是你做的，哪些是團隊做的？"
       },
       "defense": {
-        "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone. The exact split of individual tasks was not recorded, so I describe the project scope rather than claim sole ownership.",
-        "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到工廠就緒測試是團隊里程碑。個人分工沒有留下紀錄，所以我描述專案範圍，不宣稱獨自負責。"
+        "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone.",
+        "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到工廠就緒測試是團隊里程碑。"
       }
     }
   ],
@@ -89,8 +89,8 @@
         "zh-TW": "12 組立體相機如何產出一個可信的量測？"
       },
       "breakthrough": {
-        "en": "Calibration, stitching, and test specifications worked together so the system could enter factory testing.",
-        "zh-TW": "標定、拼接與測試規格相互配合，系統得以進入工廠測試。"
+        "en": "Calibration, stitching and test specifications had to agree before the line could enter factory testing.",
+        "zh-TW": "標定、拼接與測試規格必須彼此一致，產線才能進入工廠測試。"
       },
       "verifiedMoat": {
         "en": "The team advanced the MVP to factory-ready production testing.",
@@ -105,8 +105,8 @@
         "zh-TW": "軟體迭代與硬體調校如何保持同步？"
       },
       "breakthrough": {
-        "en": "Test specifications and result analysis gave hardware collaborators something concrete to tune against.",
-        "zh-TW": "測試規格與結果分析讓硬體夥伴有具體的調校依據。"
+        "en": "Test specifications and result analysis gave the hardware partners a concrete target to tune against.",
+        "zh-TW": "測試規格與結果分析，讓硬體夥伴有具體的調整目標。"
       },
       "verifiedMoat": {
         "en": "Reached the production-testing stage before product launch.",
@@ -117,37 +117,33 @@
       "en": "3D measurement, camera calibration, and factory testing",
       "zh-TW": "3D 量測、相機標定與工廠測試",
       "coreQuestion": {
-        "en": "What industrial computer-vision work has Blake done?",
-        "zh-TW": "Blake 做過哪些工業電腦視覺工作？"
+        "en": "What industrial computer-vision work have you done?",
+        "zh-TW": "你做過哪些工業電腦視覺工作？"
       },
       "breakthrough": {
-        "en": "C++/Python 3D measurement on a 12-stereo-pair line, plus earlier AOI and RealSense metrology roles.",
-        "zh-TW": "12 組立體相機產線的 C++/Python 3D 量測，以及先前的 AOI 與 RealSense 量測經歷。"
+        "en": "C++/Python 3D measurement on a 12-stereo-pair line, after earlier AOI and RealSense measurement roles.",
+        "zh-TW": "在 12 組立體相機產線上做 C++/Python 3D 量測；更早做過 AOI 與 RealSense 量測。"
       },
       "verifiedMoat": {
-        "en": "MVP to factory-ready production testing, as a team.",
-        "zh-TW": "與團隊一起把 MVP 推進至工廠就緒的產線測試。"
+        "en": "Production-line computer vision at three employers: AOI, RealSense measurement, and 3D measurement.",
+        "zh-TW": "在三家公司做過產線電腦視覺：AOI、RealSense 量測與 3D 量測。"
       }
     }
   },
   "en": {
-    "proofTitle": "Large FOV Stereo 3D Metrology",
+    "proofTitle": "3D measurement from 12 stereo camera pairs",
     "summary": "Contributed C++/Python 3D-measurement work to a {cameraPairs}-stereo-camera line; the team advanced the MVP to factory-ready production testing.",
     "result": "MVP to factory-ready testing",
     "scope": "Factory testing",
-    "details": [
-      "Scope spanned system design, camera integration, boundary-condition exploration, test specifications, and analysis with hardware collaborators."
-    ],
-    "boundary": "Stage reached: production line testing before product launch."
+    "details": [],
+    "boundary": "Team project covering system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners."
   },
   "zh-TW": {
-    "proofTitle": "高空大視野立體 3D 量測",
+    "proofTitle": "以 12 組立體相機做 3D 量測",
     "summary": "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至工廠就緒的產線測試。",
     "result": "MVP 推進至工廠就緒測試",
     "scope": "工廠產線測試",
-    "details": [
-      "範圍涵蓋系統設計、相機整合、邊界條件探索、測試規格，以及與硬體夥伴的分析。"
-    ],
-    "boundary": "階段：產品上市前的工廠產線測試。"
+    "details": [],
+    "boundary": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
   }
 }

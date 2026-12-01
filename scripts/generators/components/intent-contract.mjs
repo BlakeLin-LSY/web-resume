@@ -1,7 +1,7 @@
 import { escapeHtml } from "./svg-pipeline.mjs";
 
 /**
- * Universal Intent Contract & Epistemic Boundary Card Generator
+ * Scope-and-limits card generator
  * Renders strict invariants, explicit non-goals, and boundary failure modes.
  */
 export function renderIntentContract(contract, language, copy) {
@@ -9,11 +9,10 @@ export function renderIntentContract(contract, language, copy) {
   const e = escapeHtml;
   const isEn = language === "en";
 
-  const heading = isEn ? "Intent Contract & Epistemic Boundary" : "意圖契約與認知邊界";
-  const badge = isEn ? "Strict Invariant" : "嚴格不變量";
-  const invariantTag = isEn ? "INVARIANT" : "不變量保證";
-  const nonGoalsTag = isEn ? "NON-GOALS" : "顯式非目標";
-  const failureTag = isEn ? "FAILURE BOUNDARY" : "失效臨界與降級";
+  const heading = isEn ? "Scope and limits" : "範圍與限制";
+  const invariantTag = isEn ? "MUST HOLD" : "必須成立";
+  const nonGoalsTag = isEn ? "OUT OF SCOPE" : "不在範圍內";
+  const failureTag = isEn ? "WHEN IT FAILS" : "失效時";
 
   const invariantText = contract.strictInvariant ? contract.strictInvariant[language] : "";
   const nonGoals = (contract.nonGoals && contract.nonGoals[language]) || [];
@@ -22,7 +21,6 @@ export function renderIntentContract(contract, language, copy) {
   return `<details class="resume-intent-contract-card resume-human-view" data-intent-contract>
   <summary class="resume-contract-toggle">
     <span class="resume-contract-title">${e(heading)}</span>
-    <span class="resume-contract-badge">${e(badge)}</span>
   </summary>
   <div class="resume-contract-body">
     <div class="resume-contract-row resume-contract-invariant">

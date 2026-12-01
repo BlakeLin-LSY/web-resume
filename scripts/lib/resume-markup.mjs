@@ -6,12 +6,9 @@ import { renderCircuitBreakerSvg, renderDualTrackSvg } from "../generators/compo
 import { renderAgentIr } from "../generators/components/agent-ir.mjs";
 import { renderIntentContract } from "../generators/components/intent-contract.mjs";
 import { renderArchitectureDuel } from "../generators/components/architecture-duel.mjs";
-import { renderProofReceipt } from "../generators/components/proof-receipt.mjs";
-import { renderUniversalEngineSvg } from "../generators/components/svg-universal-engine.mjs";
 import {
   orchestrateResumePage,
   fallbackTriads,
-  proofReceipts,
   renderPovBadges,
   renderAbRibbon,
   localize,
@@ -27,10 +24,7 @@ export {
   renderAgentIr,
   renderIntentContract,
   renderArchitectureDuel,
-  renderProofReceipt,
-  renderUniversalEngineSvg,
   fallbackTriads,
-  proofReceipts,
   renderPovBadges,
   renderAbRibbon,
   localize,

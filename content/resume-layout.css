@@ -20,12 +20,12 @@ section[id],article[id],details[id]{scroll-margin-top:var(--header-offset,100px)
 [lang="en"]{letter-spacing:-.012em;font-feature-settings:"cv02","cv03","cv04","cv11"}
 [lang="en"] h1,[lang="en"] h2,[lang="en"] h3{letter-spacing:-.035em;line-height:1.2}
 [lang="en"] .resume-lead{letter-spacing:-.015em;line-height:1.56}
-[lang="en"] .resume-triad-text,[lang="en"] .resume-pov-desc,[lang="en"] .resume-contract-desc{text-wrap:pretty;hyphens:auto;line-height:1.55}
+[lang="en"] .resume-triad-text,[lang="en"] .resume-pov-desc,[lang="en"] .resume-contract-desc{text-wrap:pretty;hyphens:manual;line-height:1.55}
 
 [lang="zh-TW"]{letter-spacing:.022em;line-height:1.72;font-feature-settings:"palt"}
 [lang="zh-TW"] h1,[lang="zh-TW"] h2,[lang="zh-TW"] h3{letter-spacing:.015em;line-height:1.36;text-wrap:balance}
 [lang="zh-TW"] .resume-lead{letter-spacing:.02em;line-height:1.75}
-[lang="zh-TW"] .resume-triad-text,[lang="zh-TW"] .resume-pov-desc,[lang="zh-TW"] .resume-contract-desc{line-height:1.68;letter-spacing:.018em;text-align:justify;text-justify:inter-ideograph}
+[lang="zh-TW"] .resume-triad-text,[lang="zh-TW"] .resume-pov-desc,[lang="zh-TW"] .resume-contract-desc{line-height:1.68;letter-spacing:.018em;text-align:left;text-justify:inter-ideograph}
 
 html.resume-enhanced[data-reading-language=en] [data-resume-locale="zh-TW"],html.resume-enhanced[data-reading-language="zh-TW"] [data-resume-locale=en]{display:none!important}
 [data-js-control]{display:none}
@@ -236,7 +236,6 @@ html:not(.resume-enhanced) .resume-navigation [data-resume-locale]+[data-resume-
 .resume-svg-wrapper::-webkit-scrollbar{height:4px}
 .resume-svg-wrapper::-webkit-scrollbar-track{background:transparent}
 .resume-svg-diagram{width:100%;max-width:100%;height:auto;display:block;margin:auto;font-family:inherit}
-.resume-universal-engine-svg{width:100%;max-width:100%}
 .resume-node-box{fill:var(--resume-panel);stroke:var(--resume-border);stroke-width:1.5px;transition:stroke .15s}
 .resume-node-highlight{fill:var(--resume-tint);stroke:var(--resume-accent);stroke-width:1.8px}
 .resume-node-alert{fill:var(--resume-panel);stroke:#c25953;stroke-width:1.8px}
@@ -315,6 +314,8 @@ html.resume-enhanced[data-reading-mode="agent"] .resume-agent-view{display:block
   .resume-view-modes button{padding:2px 7px;min-height:30px;font-size:.71rem}
   .resume-diagram-container{padding:14px 12px}
   .resume-svg-diagram{min-width:640px}
+  .resume-svg-wrapper::before{content:"Swipe to see the full diagram \2192";display:block;font-size:.72rem;color:var(--resume-muted);margin-bottom:6px}
+  [lang="zh-TW"] .resume-svg-wrapper::before{content:"左右滑動查看完整圖表 \2192"}
   .resume-focal-block{padding:20px 14px;border-radius:12px}
   .resume-block-title{font-size:1.18rem}
   .resume-benchmark-card{padding:12px}
@@ -378,18 +379,16 @@ html[data-resume-lens="staff"] .resume-stage-box{outline:2px solid var(--resume-
 html[data-resume-lens="staff"] .resume-duel-drawer{border-color:var(--resume-accent);box-shadow:0 0 10px rgba(40,92,77,0.12)}
 
 html[data-resume-lens="em"] .resume-block-badge{background:#3b7c6b!important;color:#fff!important;box-shadow:0 0 8px rgba(59,124,107,0.25)}
-html[data-resume-lens="em"] .resume-proof-receipt{border-color:#3b7c6b!important;box-shadow:0 0 8px rgba(59,124,107,0.15)}
 
 html[data-resume-lens="recruiter"] .resume-ab-ribbon{border-color:#b87b33!important;box-shadow:0 0 10px rgba(184,123,51,0.18)}
 html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;font-weight:700}
 
-/* --- Intent Contract & Epistemic Boundaries Card --- */
+/* --- Scope and limits card --- */
 .resume-intent-contract-card{margin:0 0 20px;border:1px solid var(--resume-border);border-radius:8px;background:var(--resume-panel);overflow:hidden;transition:border-color .2s}
 .resume-intent-contract-card[open]{border-color:var(--resume-accent)}
 .resume-contract-toggle{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--resume-tint);cursor:pointer;font-size:.82rem;font-weight:600;color:var(--resume-text);list-style:none}
 .resume-contract-toggle::-webkit-details-marker{display:none}
 .resume-contract-title{display:inline-flex;align-items:center;gap:6px}
-.resume-contract-badge{font-size:.7rem;padding:2px 6px;border-radius:4px;background:var(--resume-panel);border:1px solid var(--resume-border);color:var(--resume-accent);font-weight:700}
 .resume-contract-body{padding:14px;display:flex;flex-direction:column;gap:10px;font-size:.82rem;line-height:1.55}
 .resume-contract-row{display:flex;flex-direction:column;gap:4px}
 .resume-contract-tag{font-size:.68rem;font-weight:800;letter-spacing:.05em;color:var(--resume-accent);text-transform:uppercase}
@@ -415,17 +414,7 @@ html[data-resume-lens="recruiter"] .resume-work-link{color:#b87b33!important;fon
 .resume-duel-text{margin:0}
 
 /* --- Cryptographic Proof Receipt --- */
-.resume-proof-receipt{margin:0 0 20px;border:1px solid var(--resume-border);border-radius:8px;background:var(--resume-tint);padding:10px 14px;font-size:.78rem;line-height:1.5}
 .resume-focal-block > :last-child{margin-bottom:0!important}
-.resume-receipt-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
-.resume-receipt-title-wrap{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--resume-text)}
-.resume-receipt-status{display:inline-flex;align-items:center;gap:4px;font-size:.68rem;font-weight:800;color:var(--resume-accent);letter-spacing:.04em}
-.resume-receipt-dot{width:6px;height:6px;border-radius:50%;background:#4fac74}
-.resume-receipt-body{display:flex;flex-direction:column;gap:3px;color:var(--resume-muted)}
-.resume-receipt-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
-.resume-receipt-key{font-weight:700;color:var(--resume-text);margin-right:2px}
-.resume-receipt-hash{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,monospace;font-size:.72rem;background:var(--resume-panel);padding:1px 5px;border-radius:3px;border:1px solid var(--resume-border);color:var(--resume-text);word-break:break-all}
-.resume-receipt-invariant{color:var(--resume-accent);font-weight:600}
 
 /* --- Universal Framework Card & Engine Diagram --- */
 .resume-framework-card{background:var(--resume-panel);border:1px solid var(--resume-border);border-radius:14px;padding:24px 26px;margin-bottom:32px;box-shadow:0 3px 12px rgba(0,0,0,0.03)}

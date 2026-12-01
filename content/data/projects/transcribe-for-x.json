@@ -6,134 +6,134 @@
   ],
   "triad": {
     "challenge": {
-      "en": "Preventing accidental verbatim transcript loss from automatic, destructive text rewriting on mobile devices.",
-      "zh-TW": "防止行動裝置端因自動化文字覆寫所造成的原始逐字稿遺失。"
+      "en": "Automatic cleanup that rewrites a transcript in place can silently lose what was actually said.",
+      "zh-TW": "自動清理若直接改寫逐字稿，可能在不知不覺中遺失原本說過的內容。"
     },
     "solution": {
-      "en": "Dual-track architecture: app-private scoped audio storage paired with non-destructive candidate diff review.",
-      "zh-TW": "雙軌保真架構：應用程式私有沙盒原始音訊唯讀保護與非破壞性候選修訂差分審閱。"
+      "en": "Kept the raw recording in app-private storage, never rewritten, and showed cleanup as a checkbox diff that applies only after you accept it.",
+      "zh-TW": "原始錄音存在 app 私有儲存區、從不改寫；清理以勾選式差異呈現，你確認後才套用。"
     },
     "boundary": {
-      "en": "Separates raw immutable audio from reviewable transcript cleanup under on-device processing.",
-      "zh-TW": "於裝置端處理流程中，隔離原始不可變音訊與可檢視之逐字稿建議。"
+      "en": "Android prototype; speech recognition runs on the device.",
+      "zh-TW": "Android 原型；語音辨識在裝置上執行。"
     }
   },
   "abTransformation": {
     "aInput": {
-      "en": "Speech noise and colloquial disfluencies triggering destructive in-place text rewriting",
-      "zh-TW": "語音雜訊與口語頓挫觸發破壞性原地文字覆寫，導致原始語意遺失"
+      "en": "Cleanup tools remove filler words by rewriting the transcript in place",
+      "zh-TW": "清理工具用直接改寫逐字稿的方式刪除贅詞"
     },
     "weakestLink": {
-      "en": "Coupled storage layer where automated cleanup directly mutates the raw verbatim transcript",
-      "zh-TW": "緊密耦合的儲存架構：自動化清理直接覆寫底層逐字稿原始事實"
+      "en": "Cleanup and the original transcript live in the same place, so cleanup overwrites it",
+      "zh-TW": "清理結果與原始逐字稿放在同一處，清理就會覆寫原文"
     },
     "bOutput": {
-      "en": "Dual-track architecture: byte-for-byte immutable raw audio storage paired with non-destructive candidate diff review",
-      "zh-TW": "雙軌保真架構：逐位元不可變原始音訊儲存與非破壞性候選修訂差分審閱"
+      "en": "Raw audio kept untouched; cleanup shown as suggestions you accept one by one",
+      "zh-TW": "原始錄音不動；清理以建議呈現，逐項確認"
     }
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "Raw recorded audio bytes and initial verbatim transcripts must remain strictly immutable; cleanup edits exist only in a speculative candidate diff layer.",
-      "zh-TW": "原始錄音音訊與初版逐字稿維持唯讀不可變；所有語音清理與修飾僅保留於非破壞性候選差分層。"
+      "en": "The raw recording and first transcript are never rewritten; cleanup exists only as suggestions.",
+      "zh-TW": "原始錄音與第一版逐字稿不會被改寫；清理只以建議的形式存在。"
     },
     "nonGoals": {
       "en": [
-        "Automatic, unreviewed in-place destructive text replacement",
-        "Cloud-based voice telemetry or unencrypted audio offloading"
+        "Rewriting text automatically without review",
+        "Sending audio to the cloud"
       ],
       "zh-TW": [
-        "未經使用者審閱的自動破壞性原地文字覆寫",
-        "雲端音訊遙測或未加密之第三方音訊上傳"
+        "未經審閱就自動改寫文字",
+        "把錄音傳到雲端"
       ]
     },
     "failureConditions": {
-      "en": "If audio capture fails validation checks or storage integrity degrades, the recording is marked incomplete and blocked from ASR dispatch to prevent corrupt output.",
-      "zh-TW": "若音訊擷取未通過完整性檢查或儲存異常，錄音維持未完成狀態並禁止派發 ASR，防止損壞資料寫入。"
+      "en": "If a recording fails its integrity check, it is marked incomplete and not sent to speech recognition.",
+      "zh-TW": "錄音若未通過完整性檢查，會標為未完成，不送進語音辨識。"
     }
   },
   "mirrorDuel": [
     {
       "challenger": {
-        "en": "Why not let an automated AI pass directly rewrite the transcript into clean, polished prose in a single step?",
-        "zh-TW": "為什麼不讓 AI 在單一步驟中直接將逐字稿自動潤飾為流暢乾淨的最終成品？"
+        "en": "Why not let an AI rewrite the transcript into clean prose in one step?",
+        "zh-TW": "為什麼不讓 AI 一步把逐字稿改寫成乾淨的文字？"
       },
       "defense": {
-        "en": "Single-pass automated rewriting is inherently destructive. It routinely drops technical jargon, precise numerals, or verbal nuances with domain significance. Transcribe-for-X enforces a strict dual-track separation: the raw recording remains untouched ground truth, while cleanup suggestions are presented as granular visual diffs requiring explicit user acceptance.",
-        "zh-TW": "單步自動改寫具有破壞性，容易抹除關鍵技術術語、精確數據或具備領域意涵的語氣停頓。Transcribe-for-X 採用雙軌隔離架構：原始錄音作為唯讀真實基底，所有清理建議均以細粒度視覺差分呈現，需經使用者確認方可套用。"
+        "en": "A one-step rewrite can drop technical terms, exact numbers and meaningful pauses without anyone noticing. Here the raw recording stays as it was, and each cleanup suggestion needs your acceptance before it is applied.",
+        "zh-TW": "一步到位的改寫可能悄悄漏掉技術術語、精確數字或有意義的停頓。這裡原始錄音保持原樣，每個清理建議都要你確認後才套用。"
       }
     },
     {
       "challenger": {
-        "en": "How does the architecture safeguard data privacy and integrity on mobile devices?",
-        "zh-TW": "該架構如何在行動裝置端確保資料隱私與儲存完整性？"
+        "en": "How does the app keep audio private on the phone?",
+        "zh-TW": "這個 app 如何在手機上保護錄音隱私？"
       },
       "defense": {
-        "en": "Audio files are isolated within Android's app-private scoped storage sandbox, inaccessible to third-party applications. Core speech recognition runs via on-device models with zero network transmission, eliminating external data leakage.",
-        "zh-TW": "音訊檔案隔離於 Android 應用程式私有沙盒儲存（Scoped Storage），第三方 App 無法存取；核心語音辨識全程於裝置端離線推論，無對外網路連線，從架構端防止資料外洩。"
+        "en": "Audio files sit in Android's app-private storage, which other apps cannot read. Speech recognition runs on the device, so audio is not sent over the network.",
+        "zh-TW": "音訊檔存在 Android 的 app 私有儲存區，其他 app 讀不到；語音辨識在裝置上執行，音訊不經網路傳出。"
       }
     }
   ],
   "povHighlights": {
     "staff": {
-      "en": "Immutable dual-track storage architecture for verbatim audio integrity",
-      "zh-TW": "不可變雙軌儲存架構，確保逐字音訊原始事實保真",
+      "en": "Raw audio kept separate from cleanup",
+      "zh-TW": "原始錄音與清理結果分開保存",
       "coreQuestion": {
-        "en": "How do we architect on-device voice processing that guarantees zero accidental loss of original audio evidence?",
-        "zh-TW": "如何設計裝置端語音處理架構，保證不發生原始錄音意外遺失？"
+        "en": "How do you clean up a transcript without risking the original recording?",
+        "zh-TW": "要怎麼清理逐字稿，又不冒險動到原始錄音？"
       },
       "breakthrough": {
-        "en": "Engineered an immutable dual-track storage pipeline separating the raw audio stream from speculative transcript candidate overlays.",
-        "zh-TW": "設計不可變雙軌儲存管線，將原始音訊資料流與推測性逐字稿修訂層隔離。"
+        "en": "Stored the raw audio and first transcript apart from the cleanup suggestions.",
+        "zh-TW": "把原始錄音與第一版逐字稿，和清理建議分開存放。"
       },
       "verifiedMoat": {
-        "en": "Enforces byte-level audio immutability and non-destructive diff review across on-device workflows.",
-        "zh-TW": "落實逐位元音訊不可變性與非破壞性差分審閱機制，消除語音轉文字中的覆寫資料遺失風險。"
+        "en": "Cleanup never writes over the raw recording.",
+        "zh-TW": "清理不會覆寫原始錄音。"
       }
     },
     "em": {
-      "en": "Granular visual diff review eliminating transcript revision errors",
-      "zh-TW": "細粒度視覺差分審閱，消除逐字稿修訂校驗錯誤",
+      "en": "Checkbox review of each suggested edit",
+      "zh-TW": "逐項勾選審閱每個修改建議",
       "coreQuestion": {
-        "en": "How can users rapidly clean disfluent transcripts without losing trust in transcription fidelity?",
-        "zh-TW": "如何讓使用者快速清理口語贅詞，同時對轉錄文字的事實保真度保持高度信任？"
+        "en": "How can someone clean up a messy transcript quickly and still trust it?",
+        "zh-TW": "要怎麼快速整理凌亂的逐字稿，又能信任結果？"
       },
       "breakthrough": {
-        "en": "Implemented granular checkbox review overlays that highlight suggested removals while keeping the ground-truth text immediately accessible.",
-        "zh-TW": "實現細粒度核取審閱機制，標註建議刪除的贅字，同時隨時可比對原始文本。"
+        "en": "Suggested removals are highlighted with checkboxes, and the original text stays one tap away.",
+        "zh-TW": "建議刪除的字句以勾選框標出，原始文字隨時可以對照。"
       },
       "verifiedMoat": {
-        "en": "Replaces opaque automated rewrites with transparent review, ensuring user consent for all text modifications.",
-        "zh-TW": "以透明審閱取代黑箱自動改寫，確保每一處文字修改均獲得使用者顯式確認。"
+        "en": "Every text change is one the user accepted.",
+        "zh-TW": "每一處文字修改都經過使用者確認。"
       }
     },
     "recruiter": {
-      "en": "Android Scoped Storage isolation, immutable audio, and reviewable diffs",
-      "zh-TW": "Android 專屬沙盒儲存隔離、不可變音訊與差分審閱架構",
+      "en": "On-device Android prototype with reviewable cleanup",
+      "zh-TW": "可審閱清理結果的 Android 裝置端原型",
       "coreQuestion": {
-        "en": "How does the on-device transcription architecture isolate sensitive voice data and prevent destructive overwrites?",
-        "zh-TW": "裝置端語音辨識架構如何隔離敏感錄音資料，並防止自動化改寫破壞原始逐字稿？"
+        "en": "How does the app keep voice data private and the original transcript intact?",
+        "zh-TW": "這個 app 如何保護語音資料，並保留原始逐字稿？"
       },
       "breakthrough": {
-        "en": "Combined Android Scoped Storage isolation with an immutable raw audio repository, ensuring AI suggestions require explicit user approval before applying changes.",
-        "zh-TW": "結合 Android Scoped Storage 沙盒隔離與不可變原始音訊儲存，確保 AI 修訂建議必須取得使用者確認，不直接覆寫原始逐字稿。"
+        "en": "App-private storage for the audio, on-device speech recognition, and cleanup that needs explicit approval.",
+        "zh-TW": "音訊放在 app 私有儲存區，語音辨識在裝置上執行，清理需要明確確認。"
       },
       "verifiedMoat": {
-        "en": "Provides on-device offline speech recognition with verifiable SHA-256 audio manifests and granular candidate diff review.",
-        "zh-TW": "提供裝置端離線語音辨識，具備 SHA-256 音訊校驗清單與細粒度候選差分審閱機制。"
+        "en": "Audio is checked with a SHA-256 hash before speech recognition runs.",
+        "zh-TW": "語音辨識前，以 SHA-256 雜湊值檢查音訊。"
       }
     }
   },
   "en": {
-    "summary": "On-device Android architecture pairing immutable scoped audio storage with user-approved candidate diff cleanup.",
+    "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
     "evidence": "Personal project · Android prototype",
-    "boundary": "On-device Android architecture prioritizing immutable audio integrity and non-destructive transcript cleanup.",
+    "boundary": "Android prototype; raw audio is kept as recorded and cleanup is reviewable.",
     "action": "Read the source-to-text workflow"
   },
   "zh-TW": {
-    "summary": "Android 裝置端架構：整合私有沙盒音訊唯讀保護與使用者顯式確認之候選差分清理。",
+    "summary": "Android 裝置端原型：原始錄音不會被改寫，清理建議經你確認才套用。",
     "evidence": "個人專案 · Android 原型",
-    "boundary": "Android 裝置端架構，以來源音訊不可變性與無損逐字稿清理為核心規範。",
+    "boundary": "Android 原型；原始錄音保持原樣，清理結果可以審閱。",
     "action": "查看錄音到文字的流程"
   }
 }

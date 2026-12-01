@@ -30,8 +30,8 @@
   },
   "copy": {
     "en": {
-      "lead": "Software and algorithm engineer with 3+ years of production work in computer vision and hardware-software integration, now building AI-agent workflows that can be checked. Physics training shapes how I find the real bottleneck before optimizing.",
-      "context": "3+ years of professional engineering · M.S. in Physics",
+      "lead": "I find what is actually slowing a system down, fix it with AI agents, and own the result. M.S. in Physics, with 3+ years of production computer vision and hardware-software integration.",
+      "context": "Python · C++ · C# · Computer vision · ML pipelines",
       "cv": "Download CV",
       "cvOpen": "Open CV",
       "contact": "Contact",
@@ -48,29 +48,29 @@
         "about": "About",
         "contact": "Contact"
       },
-      "proofHeading": "Production Engineering Impact",
-      "proofIntro": "ML training data paths and multi-camera 3D measurement under production constraints.",
+      "proofHeading": "Cases from my jobs",
+      "proofIntro": "A slow ML training run, and a 3D measurement line built on 12 stereo camera pairs.",
       "careerLink": "See professional experience",
-      "workHeading": "Systems & AI Architecture Projects",
-      "focus": "Invariant-driven architectures for traceable literature synthesis and privacy-first on-device speech processing.",
-      "snapshot": "Personal projects, 2026. Each example shows its own date.",
+      "workHeading": "Personal projects",
+      "focus": "A research reader that checks reading-time budgets and citations, and an Android voice prototype that never edits the raw recording.",
+      "snapshot": "Built in 2026.",
       "moreWork": "More work",
       "experienceHeading": "Professional experience",
-      "experienceIntro": "Four engineering roles, with what I did between them. Research and ongoing learning are listed separately.",
+      "experienceIntro": "Four engineering roles. Dashed entries are self-directed study and projects between roles.",
       "careerDetail": "Work details",
       "researchHeading": "Research and ongoing learning",
       "aboutHeading": "About",
-      "about": "My background in physics informs how I approach software: trace the problem, test the boundary, and make the result inspectable.",
-      "skillsHeading": "Skills in context",
-      "educationHeading": "Education & Certifications",
+      "about": "Physics taught me to measure before changing anything. I trace the problem, test the edges, and leave results that someone else can check.",
+      "skillsHeading": "Skills",
+      "educationHeading": "Education and certification",
       "personalHeading": "Beyond engineering",
       "personal": "I enjoy trail running and exploring nature.",
       "contactHeading": "Let's talk about the work.",
-      "contactLead": "For AI software, ML pipelines, and computer vision roles. Email is the simplest way to reach me.",
+      "contactLead": "Open to AI software, ML pipeline and computer vision roles. Email reaches me fastest.",
       "linkedin": "LinkedIn",
       "cvOther": "繁體中文 CV",
-      "footer": "AI Software Engineer · Professional work and personal engineering",
-      "saveScope": "Save the complete package to keep the overview, all three cases and both CVs together offline. A single overview HTML does not include the linked files.",
+      "footer": "Blake Lin · AI Software Engineer",
+      "saveScope": "The complete package keeps this page, the three case pages, engineering notes and both CVs for offline reading.",
       "offlineScope": "All case pages and both CVs are included. Keep the extracted folders together; Email, LinkedIn and GitHub need connectivity.",
       "noJs": "JavaScript is off; both language versions are available below.",
       "metadataDescription": "AI Software Engineer with professional work in ML pipelines, computer vision and hardware integration. Explore recent personal work and download a one-page CV.",
@@ -95,15 +95,11 @@
       "lensEmDesc": "Focus: delivery, review of agent-written code, and automated checks",
       "lensRecruiterDesc": "Focus: physics background, production computer vision, and AI-agent engineering",
       "lensCoreQuestion": "Core Question",
-      "lensBreakthrough": "Engineering Solution",
-      "lensVerifiedMoat": "Verified Impact",
-      "contractHeading": "System Invariants & Boundary Contracts",
-      "contractInvariant": "Strict Invariant",
-      "contractNonGoals": "Explicit Non-Goals",
-      "contractFailure": "Failure Condition & Fallback",
-      "duelHeading": "Architecture Trade-offs & Review",
-      "duelChallenger": "Design Challenge & Context",
-      "duelDefense": "Architecture Decision & Trade-off",
+      "lensBreakthrough": "Approach",
+      "lensVerifiedMoat": "Result",
+      "duelHeading": "Design trade-offs",
+      "duelChallenger": "Question",
+      "duelDefense": "Answer",
       "duelToggleOpen": "Review Architecture Trade-offs",
       "duelToggleClose": "Close Architecture Review",
       "proofReceiptHeading": "Verification Receipts & Invariant Seals",
@@ -113,13 +109,13 @@
       "frameworkHeading": "Engineering Methodology",
       "frameworkTitle": "Physical Boundary Framing · Bottleneck Isolation · Measured Verification (A ➔ X ➔ B)",
       "frameworkIntro": "Grounding software in physical constraints: find the stage that limits the result, change that stage, and check the outcome against the physics.",
-      "ribbonLabelA": "A: PROBLEM & SCOPE",
-      "ribbonLabelLink": "X: CRITICAL LINK",
-      "ribbonLabelB": "B: VALUE DELIVERY"
+      "ribbonLabelA": "PROBLEM",
+      "ribbonLabelLink": "KEY LINK",
+      "ribbonLabelB": "RESULT"
     },
     "zh-TW": {
-      "lead": "具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師，目前專注於可檢驗的 AI agent 工作流程。物理訓練讓我先找出真正的瓶頸，再動手最佳化。",
-      "context": "3 年以上專業工程經驗 · 物理學碩士",
+      "lead": "我先找出系統真正慢在哪裡，再用 AI agent 把修正做出來，結果由我負責。物理碩士，3 年以上電腦視覺與軟硬體整合量產經驗。",
+      "context": "Python · C++ · C# · 電腦視覺 · ML pipelines",
       "cv": "下載 CV",
       "cvOpen": "開啟 CV",
       "contact": "聯絡我",
@@ -136,29 +132,29 @@
         "about": "關於我",
         "contact": "聯絡"
       },
-      "proofHeading": "核心工程實績",
-      "proofIntro": "量產條件下的 ML 訓練資料路徑與多相機 3D 量測。",
+      "proofHeading": "職場案例",
+      "proofIntro": "一次變慢的 ML 訓練，以及一條由 12 組立體相機組成的 3D 量測產線。",
       "careerLink": "查看專業經歷",
-      "workHeading": "系統架構與 AI 專案",
-      "focus": "以嚴格不變量驅動的 AI 論文研讀系統與隱私優先的裝置端語音處理架構。",
-      "snapshot": "個人專案，2026 年；各案例標示當時日期。",
+      "workHeading": "個人專案",
+      "focus": "會在生成前檢查閱讀時間預算與引用來源的研究導讀工具，以及不改寫原始錄音的 Android 語音原型。",
+      "snapshot": "2026 年製作。",
       "moreWork": "更多作品",
       "experienceHeading": "專業經歷",
-      "experienceIntro": "四份工程職務，以及職務之間的經歷；研究與持續學習另行列出。",
+      "experienceIntro": "四份工程職務；虛線項目是職務之間的自主學習與專案。",
       "careerDetail": "工作細節",
       "researchHeading": "研究與持續學習",
       "aboutHeading": "關於我",
-      "about": "物理背景影響了我處理軟體問題的方式：追查問題、測試邊界，讓成果能被檢查。",
-      "skillsHeading": "能力與實例",
-      "educationHeading": "學歷與證書",
+      "about": "物理訓練讓我先量測、再動手。我追查問題、測試邊界，並留下別人能檢查的結果。",
+      "skillsHeading": "技能",
+      "educationHeading": "學歷與證照",
       "personalHeading": "工程之外",
       "personal": "我喜歡越野跑與探索自然。",
-      "contactHeading": "聊聊工作與問題。",
-      "contactLead": "AI software、ML pipelines 與電腦視覺職缺，歡迎以 Email 聯絡。",
+      "contactHeading": "與我聯絡",
+      "contactLead": "適合 AI 軟體、ML pipeline 與電腦視覺職缺；Email 最快聯絡到我。",
       "linkedin": "LinkedIn",
       "cvOther": "English CV",
-      "footer": "AI Software Engineer · 職業成果與個人工程",
-      "saveScope": "完整包可離線保留概要、三份作品與兩份 CV。單獨保存概要 HTML 不會包含連結的檔案。",
+      "footer": "林思遠 Blake Lin · AI Software Engineer",
+      "saveScope": "完整包可離線保存本頁、三份作品頁、工程筆記與兩份 CV。",
       "offlineScope": "作品頁與兩份 CV 已包含在此保存包；請保留解壓縮的資料夾結構。Email、LinkedIn 與 GitHub 需要連線。",
       "noJs": "JavaScript 關閉時，下方保留兩種語言的完整內容。",
       "metadataDescription": "AI Software Engineer，專業經驗涵蓋 ML pipelines、電腦視覺與硬體整合。查看近期個人工程，下載單頁 CV。",
@@ -183,15 +179,11 @@
       "lensEmDesc": "聚焦：交付、審查 agent 產出的程式碼與自動化檢查",
       "lensRecruiterDesc": "聚焦：物理背景、量產電腦視覺與 AI agent 工程",
       "lensCoreQuestion": "核心審查問題",
-      "lensBreakthrough": "工程技術突破",
-      "lensVerifiedMoat": "量化驗證成果",
-      "contractHeading": "系統不變量與邊界契約",
-      "contractInvariant": "嚴格不變量",
-      "contractNonGoals": "明確非目標",
-      "contractFailure": "失效條件與降級策略",
-      "duelHeading": "架構取捨與設計審查",
-      "duelChallenger": "設計挑戰與背景考量",
-      "duelDefense": "架構決策與權衡",
+      "lensBreakthrough": "做法",
+      "lensVerifiedMoat": "結果",
+      "duelHeading": "設計取捨",
+      "duelChallenger": "問題",
+      "duelDefense": "回答",
       "duelToggleOpen": "審查架構取捨",
       "duelToggleClose": "收合架構審查",
       "proofReceiptHeading": "不變量驗證收據",
@@ -201,9 +193,9 @@
       "frameworkHeading": "工程方法論",
       "frameworkTitle": "物理邊界界定 · 系統瓶頸定位 · 實測量化驗證 (A ➔ X ➔ B)",
       "frameworkIntro": "把軟體建立在物理約束上：找出限制結果的那一段，改那一段，再用物理檢查結果。",
-      "ribbonLabelA": "A: 問題與邊界定義",
-      "ribbonLabelLink": "X: 突破關鍵弱鏈",
-      "ribbonLabelB": "B: 驗證成果交付"
+      "ribbonLabelA": "問題",
+      "ribbonLabelLink": "關鍵環節",
+      "ribbonLabelB": "結果"
     }
   },
   "professional": [
@@ -226,8 +218,8 @@
           "zh-TW": "釐清 OpenFOAM 資料生成的依賴，把瓶頸定位到範例的資料格式載入器，決定最佳化方向，並審查 Claude 協助完成的載入器改寫。"
         },
         "boundary": {
-          "en": "Changed how training data was loaded; the OpenFOAM solver and model architecture were left as they were.",
-          "zh-TW": "改的是訓練資料的載入方式；OpenFOAM 求解器與模型架構維持原樣。"
+          "en": "Changed only how training data was loaded. The OpenFOAM solver and the model stayed as they were.",
+          "zh-TW": "只改了訓練資料的載入方式；OpenFOAM 求解器與模型維持原樣。"
         }
       },
       "abTransformation": {
@@ -240,8 +232,8 @@
           "zh-TW": "範例中模擬資料格式的載入器"
         },
         "bOutput": {
-          "en": "Shorter overall training and data-streaming time, with less GPU idle time",
-          "zh-TW": "整體訓練與資料串流耗時縮短，GPU 閒置減少"
+          "en": "Training and data streaming took less time, and the GPU waited less",
+          "zh-TW": "訓練與資料串流耗時縮短，GPU 等待變少"
         }
       },
       "intentContract": {
@@ -260,8 +252,8 @@
           ]
         },
         "failureConditions": {
-          "en": "If the simulation's initial-to-final states are not physically plausible, training speed is irrelevant; that check comes first, and a heat-flow specialist should confirm the data.",
-          "zh-TW": "若模擬從初始到終止狀態不符合物理常理，訓練再快也沒有意義；這項檢查優先，資料正確性應由熱流專家確認。"
+          "en": "If the simulation's start and end states are not physically plausible, training speed does not matter. Check that first, and have a heat-flow specialist confirm the data.",
+          "zh-TW": "模擬的起始與結束狀態若不合物理常理，訓練再快也沒有意義。先檢查這一點，再請熱流專家確認資料。"
         }
       },
       "mirrorDuel": [
@@ -281,8 +273,8 @@
             "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
           },
           "defense": {
-            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also raised with several managers, up to the CTO, that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向多位主管（包括 CTO 層級）提出，模型可信之前，模擬資料需要熱流專家確認。"
+            "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
+            "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
           }
         }
       ],
@@ -311,8 +303,8 @@
             "zh-TW": "使用 AI coding agent 時，如何仍掌握結果？"
           },
           "breakthrough": {
-            "en": "Kept problem definition, direction, and acceptance with the engineer; the agent made the code change.",
-            "zh-TW": "問題定義、方向與驗收由工程師負責，程式修改由 agent 執行。"
+            "en": "I kept problem definition, direction and acceptance; the agent made the code change.",
+            "zh-TW": "問題定義、方向與驗收由我負責；程式修改由 agent 執行。"
           },
           "verifiedMoat": {
             "en": "Raised the data-validation risk to management instead of reporting a fast model as a finished one.",
@@ -323,8 +315,8 @@
           "en": "Physics background applied to an unfamiliar ML domain",
           "zh-TW": "物理背景應用於陌生的 ML 領域",
           "coreQuestion": {
-            "en": "How quickly can Blake become useful in an unfamiliar domain?",
-            "zh-TW": "Blake 進入陌生領域後，多快能有產出？"
+            "en": "How quickly can you become useful in an unfamiliar domain?",
+            "zh-TW": "進入陌生領域後，你多快能有產出？"
           },
           "breakthrough": {
             "en": "Learned OpenFOAM data generation and PhysicsNeMo training, then built and adapted a Morpheus PCAP anomaly workflow, each within about a month.",
@@ -383,8 +375,8 @@
           "zh-TW": "參與 C++/Python 3D 量測開發，團隊將 MVP 推進至工廠就緒的產線測試。"
         },
         "boundary": {
-          "en": "Team project. Scope spanned system design, camera integration, boundary-condition exploration, test specifications, and analysis with hardware collaborators.",
-          "zh-TW": "團隊專案。範圍涵蓋系統設計、相機整合、邊界條件探索、測試規格，以及與硬體夥伴的分析。"
+          "en": "Team project. It covered system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.",
+          "zh-TW": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
         }
       },
       "abTransformation": {
@@ -417,8 +409,8 @@
           ]
         },
         "failureConditions": {
-          "en": "If vibration or temperature moves the cameras beyond calibration tolerance, the measurement should be recalibrated, not trusted.",
-          "zh-TW": "若震動或溫度使相機偏離標定容差，量測結果應重新標定，而不是直接採信。"
+          "en": "If vibration or temperature moves a camera beyond calibration tolerance, recalibrate before trusting the measurement.",
+          "zh-TW": "震動或溫度若讓相機超出標定容差，先重新標定，再相信量測結果。"
         }
       },
       "mirrorDuel": [
@@ -438,8 +430,8 @@
             "zh-TW": "哪些是你做的，哪些是團隊做的？"
           },
           "defense": {
-            "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone. The exact split of individual tasks was not recorded, so I describe the project scope rather than claim sole ownership.",
-            "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到工廠就緒測試是團隊里程碑。個人分工沒有留下紀錄，所以我描述專案範圍，不宣稱獨自負責。"
+            "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone.",
+            "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到工廠就緒測試是團隊里程碑。"
           }
         }
       ],
@@ -452,8 +444,8 @@
             "zh-TW": "12 組立體相機如何產出一個可信的量測？"
           },
           "breakthrough": {
-            "en": "Calibration, stitching, and test specifications worked together so the system could enter factory testing.",
-            "zh-TW": "標定、拼接與測試規格相互配合，系統得以進入工廠測試。"
+            "en": "Calibration, stitching and test specifications had to agree before the line could enter factory testing.",
+            "zh-TW": "標定、拼接與測試規格必須彼此一致，產線才能進入工廠測試。"
           },
           "verifiedMoat": {
             "en": "The team advanced the MVP to factory-ready production testing.",
@@ -468,8 +460,8 @@
             "zh-TW": "軟體迭代與硬體調校如何保持同步？"
           },
           "breakthrough": {
-            "en": "Test specifications and result analysis gave hardware collaborators something concrete to tune against.",
-            "zh-TW": "測試規格與結果分析讓硬體夥伴有具體的調校依據。"
+            "en": "Test specifications and result analysis gave the hardware partners a concrete target to tune against.",
+            "zh-TW": "測試規格與結果分析，讓硬體夥伴有具體的調整目標。"
           },
           "verifiedMoat": {
             "en": "Reached the production-testing stage before product launch.",
@@ -480,38 +472,34 @@
           "en": "3D measurement, camera calibration, and factory testing",
           "zh-TW": "3D 量測、相機標定與工廠測試",
           "coreQuestion": {
-            "en": "What industrial computer-vision work has Blake done?",
-            "zh-TW": "Blake 做過哪些工業電腦視覺工作？"
+            "en": "What industrial computer-vision work have you done?",
+            "zh-TW": "你做過哪些工業電腦視覺工作？"
           },
           "breakthrough": {
-            "en": "C++/Python 3D measurement on a 12-stereo-pair line, plus earlier AOI and RealSense metrology roles.",
-            "zh-TW": "12 組立體相機產線的 C++/Python 3D 量測，以及先前的 AOI 與 RealSense 量測經歷。"
+            "en": "C++/Python 3D measurement on a 12-stereo-pair line, after earlier AOI and RealSense measurement roles.",
+            "zh-TW": "在 12 組立體相機產線上做 C++/Python 3D 量測；更早做過 AOI 與 RealSense 量測。"
           },
           "verifiedMoat": {
-            "en": "MVP to factory-ready production testing, as a team.",
-            "zh-TW": "與團隊一起把 MVP 推進至工廠就緒的產線測試。"
+            "en": "Production-line computer vision at three employers: AOI, RealSense measurement, and 3D measurement.",
+            "zh-TW": "在三家公司做過產線電腦視覺：AOI、RealSense 量測與 3D 量測。"
           }
         }
       },
       "en": {
-        "proofTitle": "Large FOV Stereo 3D Metrology",
+        "proofTitle": "3D measurement from 12 stereo camera pairs",
         "summary": "Contributed C++/Python 3D-measurement work to a {cameraPairs}-stereo-camera line; the team advanced the MVP to factory-ready production testing.",
         "result": "MVP to factory-ready testing",
         "scope": "Factory testing",
-        "details": [
-          "Scope spanned system design, camera integration, boundary-condition exploration, test specifications, and analysis with hardware collaborators."
-        ],
-        "boundary": "Stage reached: production line testing before product launch."
+        "details": [],
+        "boundary": "Team project covering system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners."
       },
       "zh-TW": {
-        "proofTitle": "高空大視野立體 3D 量測",
+        "proofTitle": "以 12 組立體相機做 3D 量測",
         "summary": "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至工廠就緒的產線測試。",
         "result": "MVP 推進至工廠就緒測試",
         "scope": "工廠產線測試",
-        "details": [
-          "範圍涵蓋系統設計、相機整合、邊界條件探索、測試規格，以及與硬體夥伴的分析。"
-        ],
-        "boundary": "階段：產品上市前的工廠產線測試。"
+        "details": [],
+        "boundary": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"
       }
     },
     {
@@ -525,20 +513,16 @@
       ],
       "en": {
         "summary": "Developed C# automated optical inspection algorithms for manufacturing lines.",
-        "details": [
-          "Mentored 2 engineers and collaborated with a cross-functional team of 10+ on integration milestones."
-        ],
-        "boundary": "Algorithm work for production-line automated optical inspection and quality checks.",
+        "details": [],
+        "boundary": "Mentored 2 engineers and worked with a cross-functional team of 10+ on integration milestones.",
         "proofTitle": "Optical inspection",
         "scope": "Manufacturing-line inspection",
         "result": "C# AOI inspection algorithms"
       },
       "zh-TW": {
         "summary": "開發 C# 自動光學檢測演算法，應用於製造產線。",
-        "details": [
-          "指導 2 位工程師，並與 10 人以上跨部門團隊推進整合里程碑。"
-        ],
-        "boundary": "產線自動光學檢測與品質檢查的演算法工作。",
+        "details": [],
+        "boundary": "指導兩位工程師，並與 10 人以上跨部門團隊推進整合里程碑。",
         "proofTitle": "光學檢測",
         "scope": "製造產線檢測",
         "result": "C# AOI 檢測演算法"
@@ -555,20 +539,16 @@
       ],
       "en": {
         "summary": "Worked on real-time stereo-camera 3D-measurement algorithms, including calibration and algorithm redesign.",
-        "details": [
-          "Calibrated Intel RealSense D415/D435 camera systems."
-        ],
-        "boundary": "Stereo-camera calibration and real-time 3D depth measurement.",
+        "details": [],
+        "boundary": "Calibrated Intel RealSense D415/D435 cameras.",
         "proofTitle": "Stereo 3D measurement",
         "scope": "Measurement accuracy",
         "result": "Real-time stereo 3D measurement"
       },
       "zh-TW": {
         "summary": "參與即時立體相機 3D 量測演算法，包括相機標定與演算法重新設計。",
-        "details": [
-          "校正 Intel RealSense D415 與 D435 立體相機系統。"
-        ],
-        "boundary": "立體相機標定與即時 3D 深度量測。",
+        "details": [],
+        "boundary": "標定 Intel RealSense D415/D435 相機。",
         "proofTitle": "立體視覺 3D 量測",
         "scope": "量測精度",
         "result": "即時立體 3D 量測"
@@ -584,12 +564,12 @@
         "MAT-CAREER"
       ],
       "en": {
-        "title": "Independent AI & Agent Infrastructure Engineering",
-        "text": "Personal projects: Agent Ticket Kanban, a state-machine task dispatcher (958/958 tests and a 146/146 mutation sweep, 2026-10-04), and windowphase, a context-injection CLI that used 69.5% fewer input tokens in a 28-invocation dogfood session."
+        "title": "Independent projects",
+        "text": "Agent Ticket Kanban, a state-machine task dispatcher with a 958-test suite, and windowphase, a context-injection CLI that cut input tokens by 69.5% in a 28-run trial."
       },
       "zh-TW": {
-        "title": "獨立 AI 系統與 Agent 架構工程研發",
-        "text": "個人專案：Agent Ticket Kanban 狀態機任務派發系統（2026-10-04 測試 958/958、mutation 146/146），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。"
+        "title": "獨立專案",
+        "text": "Agent Ticket Kanban 狀態機任務派發系統（958 項測試），以及 windowphase 上下文注入 CLI（28 次實測輸入 token 減少 69.5%）。"
       }
     },
     {
@@ -600,12 +580,12 @@
         "MAT-CAREER"
       ],
       "en": {
-        "title": "Cloud Architecture & Distributed Systems · Google Grow with Google Program",
-        "text": "Completed training in GCP cloud infrastructure, GKE Kubernetes container orchestration, microservices design, and weekly deep learning research papers."
+        "title": "Cloud study · Grow with Google program",
+        "text": "Studied GCP, Kubernetes on GKE, and microservice design; read deep learning papers weekly."
       },
       "zh-TW": {
-        "title": "雲端架構與分散式系統研習 · Google Grow with Google 計畫",
-        "text": "研習 GCP 雲端架構、GKE Kubernetes 容器編排、微服務設計，並參與每週深度學習論文研習。"
+        "title": "雲端學習 · Grow with Google 計畫",
+        "text": "學習 GCP、GKE 上的 Kubernetes 與微服務設計；每週閱讀深度學習論文。"
       }
     },
     {
@@ -616,12 +596,12 @@
         "MAT-CAREER"
       ],
       "en": {
-        "title": "Computer Science Foundations & Self-Directed Learning",
-        "text": "Completed Harvard CS50, trained for marathons and trail running, and co-founded a weekly deep learning paper study group."
+        "title": "Computer science self-study",
+        "text": "Completed Harvard CS50 and co-founded a weekly deep learning paper study group."
       },
       "zh-TW": {
-        "title": "計算機科學基礎與自主研習",
-        "text": "修習 CS50 課程，完成馬拉松與越野跑耐力訓練，並共同發起每週深度學習論文讀書會。"
+        "title": "電腦科學自學",
+        "text": "修完哈佛 CS50，並共同發起每週深度學習論文讀書會。"
       }
     }
   ],
@@ -634,61 +614,61 @@
       ],
       "triad": {
         "challenge": {
-          "en": "Preventing unbounded token spend while preserving complete citation provenance.",
-          "zh-TW": "在完整保留引證來源的前提下，防止多 Agent 研究綜述 Token 超支。"
+          "en": "A summary can run longer than the reader has time for, and cutting it down can drop citations.",
+          "zh-TW": "綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。"
         },
         "solution": {
-          "en": "TALK 1.8 budget gate blocks over-budget plans (6.0 > 5.0) and reroutes to T5 compact (4.6).",
-          "zh-TW": "TALK 1.8 預算閘門攔截超標方案（6.0 > 5.0），重導向至 T5 精簡綜述（4.6）。"
+          "en": "Built a gate that estimates reading time before generation, blocks plans over 5.0 minutes, and switches to a compact route (6.0 to 4.6 min).",
+          "zh-TW": "做了一道閘門：生成前估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線（6.0 降到 4.6 分鐘）。"
         },
         "boundary": {
-          "en": "6.0 to 4.6 is calculated TALK budget; not human reading time or wall-clock speedup.",
-          "zh-TW": "6.0 至 4.6 為計算型 TALK 預算，非真人閱讀時間或秒數加速。"
+          "en": "6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.",
+          "zh-TW": "6.0 至 4.6 分鐘是計算出的閱讀時間預算，不是實測閱讀時間，也不是執行加速。"
         }
       },
       "abTransformation": {
         "aInput": {
-          "en": "Open-ended research prompts causing combinatorial agent token explosion",
-          "zh-TW": "開放式搜尋提示詞引發多 Agent 遞迴檢索與 Token 組合爆炸"
+          "en": "Research questions produced reading plans longer than the reader had time for",
+          "zh-TW": "研究問題產生的閱讀計畫，比讀者有的時間還長"
         },
         "weakestLink": {
-          "en": "Unbounded dispatch graph without execution-time budget guardrail",
-          "zh-TW": "缺乏派發前計算預算評估與斷路機制"
+          "en": "No check on reading time before the summary was generated",
+          "zh-TW": "生成綜述之前，沒有檢查閱讀時間"
         },
         "bOutput": {
-          "en": "TALK 1.8 budget gate blocks overspend (6.0 > 5.0) and reroutes to 4.6",
-          "zh-TW": "TALK 1.8 預算閘門攔截超標方案（6.0 > 5.0），重導向至 4.6 精簡綜述"
+          "en": "The gate blocked the 6.0-min plan (limit 5.0) and switched to a 4.6-min route",
+          "zh-TW": "閘門攔下 6.0 分鐘的計畫（上限 5.0），改走 4.6 分鐘路線"
         }
       },
       "intentContract": {
         "strictInvariant": {
-          "en": "Calculated TALK budget must not exceed 5.0 ceiling; all citations must retain verifiable provenance to source papers.",
-          "zh-TW": "計算型 TALK 預算不可超過 5.0 上限；所有綜述引證必須保留至原論文之可驗證出處。"
+          "en": "Estimated reading time must not exceed the 5.0-minute limit; every citation keeps a verifiable link to its source paper.",
+          "zh-TW": "預估閱讀時間不可超過 5.0 分鐘上限；每條引證都保留可回查的原論文出處。"
         },
         "nonGoals": {
           "en": [
-            "Autonomous unbounded web search scraping",
-            "LLM summarization without citation verification"
+            "Open-ended web scraping",
+            "Summaries without citation checks"
           ],
           "zh-TW": [
-            "無邊界的網頁爬蟲與遞迴檢索",
-            "缺乏出處驗證的 LLM 摘要"
+            "不設限的網頁爬取",
+            "不檢查引證的摘要"
           ]
         },
         "failureConditions": {
-          "en": "When query complexity triggers a plan estimation > 5.0 TALK, execution is blocked at the gate and rerouted to T5 compact mode (4.6) to prevent unbudgeted token consumption.",
-          "zh-TW": "當查詢複雜度觸發預估花費 > 5.0 TALK 時，閘門即時攔截並重導向至 T5 精簡模式（4.6），防止未受控的 Token 消耗。"
+          "en": "A plan over 5.0 minutes stops before generation and switches to the compact route (4.6 minutes).",
+          "zh-TW": "超過 5.0 分鐘的計畫在生成前停下，改走精簡路線（4.6 分鐘）。"
         }
       },
       "mirrorDuel": [
         {
           "challenger": {
-            "en": "Why build a custom TALK budget gate rather than simply letting an LLM agent summarize with max_tokens set in the API call?",
-            "zh-TW": "為什麼要自訂 TALK 預算閘門，而不是單純在 API 呼叫中設定 max_tokens 讓 LLM 自己總結？"
+            "en": "Why gate on estimated reading time instead of capping output length?",
+            "zh-TW": "為什麼用預估閱讀時間把關，而不是限制輸出長度？"
           },
           "defense": {
-            "en": "API max_tokens is a blunt truncation mechanism. It cuts output mid-sentence and does not prevent wasteful multi-agent recursive exploration upstream. The TALK gate evaluates the execution graph prior to dispatch, enforcing token budget limits and synthesis routing before API calls occur.",
-            "zh-TW": "API 的 max_tokens 只是長度截斷機制，會在句子中途切斷，且無法防止上游多 Agent 遞迴檢索的 Token 浪費。TALK 閘門在派發前評估執行圖預算，在呼叫產生前限制 Token 預算並執行精簡重導向。"
+            "en": "An output-length cap cuts text mid-sentence and says nothing about whether the reader can finish it. The gate estimates reading minutes from each route's planned word count before anything is generated, and switches to a shorter route when the plan runs over.",
+            "zh-TW": "限制輸出長度會在句子中途截斷，也無法回答讀者讀不讀得完。閘門在生成前依各路線的預定字數估計閱讀分鐘，超過上限就改走較短的路線。"
           }
         },
         {
@@ -697,72 +677,72 @@
             "zh-TW": "如何證明 6.0 至 4.6 不只是隨意設定的數字？"
           },
           "defense": {
-            "en": "TALK 1.8 is an explicit cost model based on input token AST density and reasoning step weights. It is verified by JSON-LD receipts in the walkthrough artifact, and scoped as calculated budget rather than wall-clock seconds.",
-            "zh-TW": "TALK 1.8 是基於輸入 Token AST 密度與推理步權重的成本模型，在歷史流程展示中具備 JSON-LD 紀錄，並界定為計算預算而非真人碼錶時間。"
+            "en": "Both are reading minutes calculated from each route's planned word count. The 13 Sep delivery report records the 6.0-minute plan, the 5.0-minute limit and the 4.6-minute final route.",
+            "zh-TW": "兩者都是依各路線預定字數算出的閱讀分鐘。9 月 13 日的交付報告記錄了 6.0 分鐘的計畫、5.0 分鐘上限與 4.6 分鐘的最終路線。"
           }
         }
       ],
       "povHighlights": {
         "staff": {
-          "en": "Formal TALK contract and circuit-breaker preventing multi-agent combinatorial explosion",
-          "zh-TW": "形式化 TALK 契約與阻斷機制，避免多 Agent 組合爆炸",
+          "en": "Reading-time gate that blocks over-length plans before generation",
+          "zh-TW": "在生成前攔下超時計畫的閱讀時間閘門",
           "coreQuestion": {
-            "en": "How do we prevent cascading errors and exponential token budget explosion across multi-agent research synthesis?",
-            "zh-TW": "多 Agent 協同進行文獻綜述時，如何避免錯誤串聯傳播與 Token 指數級爆炸？"
+            "en": "How do you keep a multi-step research summary within the reader's time without dropping citations?",
+            "zh-TW": "多步驟的研究綜述，如何不超出讀者的時間，又不漏掉引證？"
           },
           "breakthrough": {
-            "en": "Formalized the TALK contract protocol with budget capping (6.0 to 4.6), AST token quotas, and paper citation verification.",
-            "zh-TW": "形式化 TALK 契約協議，設定計算預算上限（6.0 降至 4.6）、AST Token 配額管理與論文引證比對。"
+            "en": "Estimated reading minutes from each route's word count, capped plans at 5.0 minutes (6.0 rerouted to 4.6), and checked citations against the source papers.",
+            "zh-TW": "依各路線字數估計閱讀分鐘，計畫上限 5.0 分鐘（6.0 改走 4.6），並將引證與原論文比對。"
           },
           "verifiedMoat": {
-            "en": "Eliminates unconstrained LLM loops; verifies citation source provenance with SHA-256 hashes.",
-            "zh-TW": "消除未受控的 LLM 迴圈；所有引文來源均經由 SHA-256 雜湊值記錄與校驗。"
+            "en": "Over-length plans are blocked before generation; citation sources are recorded with SHA-256 hashes.",
+            "zh-TW": "超時計畫在生成前被攔下；引文來源以 SHA-256 雜湊值記錄。"
           }
         },
         "em": {
-          "en": "Deterministic budget capping (6.0 to 4.6) and structured technical briefing synthesis",
-          "zh-TW": "確定性預算收斂（6.0 至 4.6），結構化技術綜述整理",
+          "en": "Summaries a reader can check against the source paper",
+          "zh-TW": "讀者可以回頭對照原論文的綜述",
           "coreQuestion": {
-            "en": "How can an engineering team digest complex vision papers without subjective bias or manual exhaustion?",
-            "zh-TW": "研發團隊需要消化大量電腦視覺論文時，如何避免主觀偏見整理與低效人力消耗？"
+            "en": "How can a reader trust a generated summary of a paper?",
+            "zh-TW": "讀者要怎麼相信自動產生的論文綜述？"
           },
           "breakthrough": {
-            "en": "Created deterministic dual-track reading routes (briefing and deep proof) with automated ETH3D point-cloud inference validation.",
-            "zh-TW": "建立確定性雙軌閱讀路線（高階綜述與深度推導），結合 ETH3D 點雲推論驗證數據。"
+            "en": "Each claim keeps a citation to its section and table in the source paper; the short briefing and the deep-proof route share the same citations.",
+            "zh-TW": "每個論點都保留原論文的章節與表格出處；簡短導讀與深入推導兩條路線共用同一組引證。"
           },
           "verifiedMoat": {
-            "en": "Provides structured briefing and deep-proof routes with reproducible source verification across the team.",
-            "zh-TW": "建立高階綜述與深度推導閱讀路線，產出具備團隊級可重現的來源驗證紀錄。"
+            "en": "Paper evidence is kept separate from my own inference, and saved artifacts are recorded with SHA-256 hashes.",
+            "zh-TW": "論文證據與我的推論分開呈現；保存的成品以 SHA-256 雜湊值記錄。"
           }
         },
         "recruiter": {
-          "en": "Multi-agent literature synthesis, pre-dispatch token budget evaluation, and citation verification",
-          "zh-TW": "多 Agent 文獻綜述、派發前 Token 預算評估與引證來源校驗",
+          "en": "Research summaries sized to the reader's time, with citation checks",
+          "zh-TW": "依讀者時間調整篇幅的研究綜述，附引證檢查",
           "coreQuestion": {
-            "en": "How can a multi-agent literature synthesis system evaluate token budgets and verify citations before execution?",
-            "zh-TW": "多 Agent 文獻綜述系統如何在派發前評估 Token 預算，並確保論文引證可被校驗？"
+            "en": "How can a research summary tool check reading time and citations before it generates anything?",
+            "zh-TW": "研究綜述工具如何在生成前就檢查閱讀時間與引證？"
           },
           "breakthrough": {
-            "en": "Built pre-dispatch execution graph evaluation to cap token spend, paired with verifiable source extraction verified against paper benchmarks like ETH3D point-cloud derivation.",
-            "zh-TW": "建立派發前執行圖評估機制以限制 Token 消耗，並結合可校驗的引證抽取架構，對齊 ETH3D 點雲推論等論文實驗數據。"
+            "en": "Built a pre-generation check on estimated reading time, paired with citation extraction checked against paper results such as the ETH3D point-cloud comparison.",
+            "zh-TW": "建立生成前的閱讀時間檢查，並結合引證抽取，與 ETH3D 點雲比較等論文數據核對。"
           },
           "verifiedMoat": {
-            "en": "Enforces pre-dispatch budget gating (6.0 to 4.6 TALK) and separates paper evidence from engineering inference with verifiable SHA-256 artifacts.",
-            "zh-TW": "落實派發前預算閘門攔截（6.0 降至 4.6 TALK），並以 SHA-256 產物明確區分論文客觀數據與工程推論。"
+            "en": "Plans over the limit stop before generation, so the reader gets a summary they can finish.",
+            "zh-TW": "超過上限的計畫在生成前就停下，讀者拿到的是讀得完的綜述。"
           }
         }
       },
       "en": {
         "summary": "I built bilingual reading routes that turn the same research into a short briefing or a deeper explanation, while keeping sources and inferences distinct.",
-        "evidence": "Personal project · Historical walkthrough, 13 Sep 2026",
-        "boundary": "TALK 1.8 budget gate circuit breaker enforcing token ceilings and citation provenance.",
+        "evidence": "Personal project · 13 Sep 2026",
+        "boundary": "Reading-time gate (estimated from word count) and citation provenance checks.",
         "action": "Read the Study Atlas case",
         "walkthroughAction": "Try the budget-gate walkthrough"
       },
       "zh-TW": {
         "summary": "把同一份研究整理成中英雙語、不同深度的閱讀路線，保留來源與推論的區別。",
-        "evidence": "個人專案 · 2026-09-13 歷史流程展示",
-        "boundary": "TALK 1.8 預算閘門攔截機制，強制執行 Token 上限與論文引證溯源。",
+        "evidence": "個人專案 · 2026-09-13",
+        "boundary": "閱讀時間閘門（依字數估計）與引證溯源檢查。",
         "action": "閱讀 Study Atlas 介紹",
         "walkthroughAction": "操作預算檢查展示"
       }
@@ -775,134 +755,134 @@
       ],
       "triad": {
         "challenge": {
-          "en": "Preventing accidental verbatim transcript loss from automatic, destructive text rewriting on mobile devices.",
-          "zh-TW": "防止行動裝置端因自動化文字覆寫所造成的原始逐字稿遺失。"
+          "en": "Automatic cleanup that rewrites a transcript in place can silently lose what was actually said.",
+          "zh-TW": "自動清理若直接改寫逐字稿，可能在不知不覺中遺失原本說過的內容。"
         },
         "solution": {
-          "en": "Dual-track architecture: app-private scoped audio storage paired with non-destructive candidate diff review.",
-          "zh-TW": "雙軌保真架構：應用程式私有沙盒原始音訊唯讀保護與非破壞性候選修訂差分審閱。"
+          "en": "Kept the raw recording in app-private storage, never rewritten, and showed cleanup as a checkbox diff that applies only after you accept it.",
+          "zh-TW": "原始錄音存在 app 私有儲存區、從不改寫；清理以勾選式差異呈現，你確認後才套用。"
         },
         "boundary": {
-          "en": "Separates raw immutable audio from reviewable transcript cleanup under on-device processing.",
-          "zh-TW": "於裝置端處理流程中，隔離原始不可變音訊與可檢視之逐字稿建議。"
+          "en": "Android prototype; speech recognition runs on the device.",
+          "zh-TW": "Android 原型；語音辨識在裝置上執行。"
         }
       },
       "abTransformation": {
         "aInput": {
-          "en": "Speech noise and colloquial disfluencies triggering destructive in-place text rewriting",
-          "zh-TW": "語音雜訊與口語頓挫觸發破壞性原地文字覆寫，導致原始語意遺失"
+          "en": "Cleanup tools remove filler words by rewriting the transcript in place",
+          "zh-TW": "清理工具用直接改寫逐字稿的方式刪除贅詞"
         },
         "weakestLink": {
-          "en": "Coupled storage layer where automated cleanup directly mutates the raw verbatim transcript",
-          "zh-TW": "緊密耦合的儲存架構：自動化清理直接覆寫底層逐字稿原始事實"
+          "en": "Cleanup and the original transcript live in the same place, so cleanup overwrites it",
+          "zh-TW": "清理結果與原始逐字稿放在同一處，清理就會覆寫原文"
         },
         "bOutput": {
-          "en": "Dual-track architecture: byte-for-byte immutable raw audio storage paired with non-destructive candidate diff review",
-          "zh-TW": "雙軌保真架構：逐位元不可變原始音訊儲存與非破壞性候選修訂差分審閱"
+          "en": "Raw audio kept untouched; cleanup shown as suggestions you accept one by one",
+          "zh-TW": "原始錄音不動；清理以建議呈現，逐項確認"
         }
       },
       "intentContract": {
         "strictInvariant": {
-          "en": "Raw recorded audio bytes and initial verbatim transcripts must remain strictly immutable; cleanup edits exist only in a speculative candidate diff layer.",
-          "zh-TW": "原始錄音音訊與初版逐字稿維持唯讀不可變；所有語音清理與修飾僅保留於非破壞性候選差分層。"
+          "en": "The raw recording and first transcript are never rewritten; cleanup exists only as suggestions.",
+          "zh-TW": "原始錄音與第一版逐字稿不會被改寫；清理只以建議的形式存在。"
         },
         "nonGoals": {
           "en": [
-            "Automatic, unreviewed in-place destructive text replacement",
-            "Cloud-based voice telemetry or unencrypted audio offloading"
+            "Rewriting text automatically without review",
+            "Sending audio to the cloud"
           ],
           "zh-TW": [
-            "未經使用者審閱的自動破壞性原地文字覆寫",
-            "雲端音訊遙測或未加密之第三方音訊上傳"
+            "未經審閱就自動改寫文字",
+            "把錄音傳到雲端"
           ]
         },
         "failureConditions": {
-          "en": "If audio capture fails validation checks or storage integrity degrades, the recording is marked incomplete and blocked from ASR dispatch to prevent corrupt output.",
-          "zh-TW": "若音訊擷取未通過完整性檢查或儲存異常，錄音維持未完成狀態並禁止派發 ASR，防止損壞資料寫入。"
+          "en": "If a recording fails its integrity check, it is marked incomplete and not sent to speech recognition.",
+          "zh-TW": "錄音若未通過完整性檢查，會標為未完成，不送進語音辨識。"
         }
       },
       "mirrorDuel": [
         {
           "challenger": {
-            "en": "Why not let an automated AI pass directly rewrite the transcript into clean, polished prose in a single step?",
-            "zh-TW": "為什麼不讓 AI 在單一步驟中直接將逐字稿自動潤飾為流暢乾淨的最終成品？"
+            "en": "Why not let an AI rewrite the transcript into clean prose in one step?",
+            "zh-TW": "為什麼不讓 AI 一步把逐字稿改寫成乾淨的文字？"
           },
           "defense": {
-            "en": "Single-pass automated rewriting is inherently destructive. It routinely drops technical jargon, precise numerals, or verbal nuances with domain significance. Transcribe-for-X enforces a strict dual-track separation: the raw recording remains untouched ground truth, while cleanup suggestions are presented as granular visual diffs requiring explicit user acceptance.",
-            "zh-TW": "單步自動改寫具有破壞性，容易抹除關鍵技術術語、精確數據或具備領域意涵的語氣停頓。Transcribe-for-X 採用雙軌隔離架構：原始錄音作為唯讀真實基底，所有清理建議均以細粒度視覺差分呈現，需經使用者確認方可套用。"
+            "en": "A one-step rewrite can drop technical terms, exact numbers and meaningful pauses without anyone noticing. Here the raw recording stays as it was, and each cleanup suggestion needs your acceptance before it is applied.",
+            "zh-TW": "一步到位的改寫可能悄悄漏掉技術術語、精確數字或有意義的停頓。這裡原始錄音保持原樣，每個清理建議都要你確認後才套用。"
           }
         },
         {
           "challenger": {
-            "en": "How does the architecture safeguard data privacy and integrity on mobile devices?",
-            "zh-TW": "該架構如何在行動裝置端確保資料隱私與儲存完整性？"
+            "en": "How does the app keep audio private on the phone?",
+            "zh-TW": "這個 app 如何在手機上保護錄音隱私？"
           },
           "defense": {
-            "en": "Audio files are isolated within Android's app-private scoped storage sandbox, inaccessible to third-party applications. Core speech recognition runs via on-device models with zero network transmission, eliminating external data leakage.",
-            "zh-TW": "音訊檔案隔離於 Android 應用程式私有沙盒儲存（Scoped Storage），第三方 App 無法存取；核心語音辨識全程於裝置端離線推論，無對外網路連線，從架構端防止資料外洩。"
+            "en": "Audio files sit in Android's app-private storage, which other apps cannot read. Speech recognition runs on the device, so audio is not sent over the network.",
+            "zh-TW": "音訊檔存在 Android 的 app 私有儲存區，其他 app 讀不到；語音辨識在裝置上執行，音訊不經網路傳出。"
           }
         }
       ],
       "povHighlights": {
         "staff": {
-          "en": "Immutable dual-track storage architecture for verbatim audio integrity",
-          "zh-TW": "不可變雙軌儲存架構，確保逐字音訊原始事實保真",
+          "en": "Raw audio kept separate from cleanup",
+          "zh-TW": "原始錄音與清理結果分開保存",
           "coreQuestion": {
-            "en": "How do we architect on-device voice processing that guarantees zero accidental loss of original audio evidence?",
-            "zh-TW": "如何設計裝置端語音處理架構，保證不發生原始錄音意外遺失？"
+            "en": "How do you clean up a transcript without risking the original recording?",
+            "zh-TW": "要怎麼清理逐字稿，又不冒險動到原始錄音？"
           },
           "breakthrough": {
-            "en": "Engineered an immutable dual-track storage pipeline separating the raw audio stream from speculative transcript candidate overlays.",
-            "zh-TW": "設計不可變雙軌儲存管線，將原始音訊資料流與推測性逐字稿修訂層隔離。"
+            "en": "Stored the raw audio and first transcript apart from the cleanup suggestions.",
+            "zh-TW": "把原始錄音與第一版逐字稿，和清理建議分開存放。"
           },
           "verifiedMoat": {
-            "en": "Enforces byte-level audio immutability and non-destructive diff review across on-device workflows.",
-            "zh-TW": "落實逐位元音訊不可變性與非破壞性差分審閱機制，消除語音轉文字中的覆寫資料遺失風險。"
+            "en": "Cleanup never writes over the raw recording.",
+            "zh-TW": "清理不會覆寫原始錄音。"
           }
         },
         "em": {
-          "en": "Granular visual diff review eliminating transcript revision errors",
-          "zh-TW": "細粒度視覺差分審閱，消除逐字稿修訂校驗錯誤",
+          "en": "Checkbox review of each suggested edit",
+          "zh-TW": "逐項勾選審閱每個修改建議",
           "coreQuestion": {
-            "en": "How can users rapidly clean disfluent transcripts without losing trust in transcription fidelity?",
-            "zh-TW": "如何讓使用者快速清理口語贅詞，同時對轉錄文字的事實保真度保持高度信任？"
+            "en": "How can someone clean up a messy transcript quickly and still trust it?",
+            "zh-TW": "要怎麼快速整理凌亂的逐字稿，又能信任結果？"
           },
           "breakthrough": {
-            "en": "Implemented granular checkbox review overlays that highlight suggested removals while keeping the ground-truth text immediately accessible.",
-            "zh-TW": "實現細粒度核取審閱機制，標註建議刪除的贅字，同時隨時可比對原始文本。"
+            "en": "Suggested removals are highlighted with checkboxes, and the original text stays one tap away.",
+            "zh-TW": "建議刪除的字句以勾選框標出，原始文字隨時可以對照。"
           },
           "verifiedMoat": {
-            "en": "Replaces opaque automated rewrites with transparent review, ensuring user consent for all text modifications.",
-            "zh-TW": "以透明審閱取代黑箱自動改寫，確保每一處文字修改均獲得使用者顯式確認。"
+            "en": "Every text change is one the user accepted.",
+            "zh-TW": "每一處文字修改都經過使用者確認。"
           }
         },
         "recruiter": {
-          "en": "Android Scoped Storage isolation, immutable audio, and reviewable diffs",
-          "zh-TW": "Android 專屬沙盒儲存隔離、不可變音訊與差分審閱架構",
+          "en": "On-device Android prototype with reviewable cleanup",
+          "zh-TW": "可審閱清理結果的 Android 裝置端原型",
           "coreQuestion": {
-            "en": "How does the on-device transcription architecture isolate sensitive voice data and prevent destructive overwrites?",
-            "zh-TW": "裝置端語音辨識架構如何隔離敏感錄音資料，並防止自動化改寫破壞原始逐字稿？"
+            "en": "How does the app keep voice data private and the original transcript intact?",
+            "zh-TW": "這個 app 如何保護語音資料，並保留原始逐字稿？"
           },
           "breakthrough": {
-            "en": "Combined Android Scoped Storage isolation with an immutable raw audio repository, ensuring AI suggestions require explicit user approval before applying changes.",
-            "zh-TW": "結合 Android Scoped Storage 沙盒隔離與不可變原始音訊儲存，確保 AI 修訂建議必須取得使用者確認，不直接覆寫原始逐字稿。"
+            "en": "App-private storage for the audio, on-device speech recognition, and cleanup that needs explicit approval.",
+            "zh-TW": "音訊放在 app 私有儲存區，語音辨識在裝置上執行，清理需要明確確認。"
           },
           "verifiedMoat": {
-            "en": "Provides on-device offline speech recognition with verifiable SHA-256 audio manifests and granular candidate diff review.",
-            "zh-TW": "提供裝置端離線語音辨識，具備 SHA-256 音訊校驗清單與細粒度候選差分審閱機制。"
+            "en": "Audio is checked with a SHA-256 hash before speech recognition runs.",
+            "zh-TW": "語音辨識前，以 SHA-256 雜湊值檢查音訊。"
           }
         }
       },
       "en": {
-        "summary": "On-device Android architecture pairing immutable scoped audio storage with user-approved candidate diff cleanup.",
+        "summary": "On-device Android prototype: the raw recording is never rewritten, and cleanup applies only after you accept it.",
         "evidence": "Personal project · Android prototype",
-        "boundary": "On-device Android architecture prioritizing immutable audio integrity and non-destructive transcript cleanup.",
+        "boundary": "Android prototype; raw audio is kept as recorded and cleanup is reviewable.",
         "action": "Read the source-to-text workflow"
       },
       "zh-TW": {
-        "summary": "Android 裝置端架構：整合私有沙盒音訊唯讀保護與使用者顯式確認之候選差分清理。",
+        "summary": "Android 裝置端原型：原始錄音不會被改寫，清理建議經你確認才套用。",
         "evidence": "個人專案 · Android 原型",
-        "boundary": "Android 裝置端架構，以來源音訊不可變性與無損逐字稿清理為核心規範。",
+        "boundary": "Android 原型；原始錄音保持原樣，清理結果可以審閱。",
         "action": "查看錄音到文字的流程"
       }
     },
@@ -913,13 +893,13 @@
         "MAT-SHOWCASE"
       ],
       "en": {
-        "summary": "Plan when to start a five-hour usage window around a workday, and inspect the schedule before any live action.",
+        "summary": "A CLI that plans when to start a five-hour usage window around your workday, and shows the schedule before anything runs.",
         "evidence": "Personal project · Calculated planner",
         "boundary": "Deterministic usage-window scheduling CLI with explicit dry-run command preview.",
         "action": "Read the planner case"
       },
       "zh-TW": {
-        "summary": "依工作日規劃五小時使用視窗的啟動時機，先檢查排程，再決定是否執行。",
+        "summary": "依工作日規劃五小時使用視窗何時開始的 CLI；執行前先顯示排程。",
         "evidence": "個人專案 · 計算型 planner",
         "boundary": "確定性使用視窗排程 CLI 工具，執行前提供明確的 dry-run 預覽。",
         "action": "查看 planner 介紹"
@@ -952,11 +932,11 @@
       ],
       "en": {
         "title": "Weekly AI-paper study group",
-        "text": "Meet weekly with former LIPS colleagues to analyze machine learning theory and evaluate recent research papers."
+        "text": "Weekly discussions of recent machine learning papers with former LIPS colleagues."
       },
       "zh-TW": {
         "title": "每週 AI 論文讀書會",
-        "text": "每週與前 LIPS 同事研讀機器學習理論，並討論近期研究論文。"
+        "text": "每週與前 LIPS 同事討論近期的機器學習論文。"
       }
     }
   ],
@@ -1001,7 +981,7 @@
         "issuer": "Google · Coursera"
       },
       "zh-TW": {
-        "title": "Google 資安專業證書（Google Cybersecurity Professional Certificate）",
+        "title": "Google 資安專業證書",
         "issuer": "Google · Coursera"
       }
     }
@@ -1020,7 +1000,7 @@
       "proofId": "utechzone"
     },
     {
-      "label": "Workflow gates · Inspectable artifacts",
+      "label": "AI agent workflows · Automated tests",
       "projectId": "study-atlas"
     }
   ]

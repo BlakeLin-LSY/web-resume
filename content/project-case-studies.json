@@ -151,7 +151,7 @@
               "id": "rejection",
               "label": "Budget rejection",
               "heading": "Stop the over-budget plan before accepting the delivery",
-              "evidence": "Reported constraint failure · pre-deployment enforcement",
+              "evidence": "Reported constraint failure · stopped before delivery",
               "paragraphs": [
                 "6.0 exceeds 5.0, so the plan cannot satisfy the T5 planned-budget constraint. The report attributes this rejection to canonical-build.",
                 "The rejection display below reflects the historical constraint gate blocking over-budget deliveries prior to release."
@@ -249,7 +249,7 @@
               "evidence": "歷史約束門檻紀錄 · 部署前熔斷攔截",
               "paragraphs": [
                 "6.0 超過 5.0，所以方案無法滿足 T5 planned-budget constraint。Report 記載由 canonical-build 偵測並拒絕這個超標方案。",
-                "下方的拒絕展示重現了交付前約束閘門之攔截紀錄，確保超標方案不會直接上線。"
+                "下方重現交付前閘門攔下超標方案的紀錄；超標方案沒有被交付。"
               ],
               "budget": {
                 "minutes": 6.0,

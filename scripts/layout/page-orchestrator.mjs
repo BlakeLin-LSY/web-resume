@@ -23,91 +23,8 @@ export const period = (start, end, language) => {
   return `${date(start)} – ${date(end)}`;
 };
 
-export const fallbackTriads = {
-  dynasafe: {
-    challenge: {
-      en: "Diagnosed a data-format loader bottleneck in a PhysicsNeMo training demo.",
-      "zh-TW": "定位 PhysicsNeMo 訓練範例中的資料格式載入瓶頸。"
-    },
-    solution: {
-      en: "Specified pipeline optimization specs, designed asynchronous ingestion, and directed the loader refactoring.",
-      "zh-TW": "確立管線最佳化規範、設計非同步資料載入架構，並主導資料載入器管線重構。"
-    },
-    boundary: {
-      en: "Focused on data-ingestion profiling, I/O bottleneck resolution, and multi-threaded dataloader pipeline refactoring.",
-      "zh-TW": "專注於資料載入效能分析、I/O 瓶頸消除與多執行緒資料載入管線重構。"
-    }
-  },
-  metgauge: {
-    challenge: {
-      en: "Scaling 3D optical metrology to high mounting heights with large FOV image stitching across 12 stereo pairs.",
-      "zh-TW": "將 3D 光學計量擴展至高安裝高度與大視野（FOV）影像拼接，涵蓋 12 組立體相機。"
-    },
-    solution: {
-      en: "Engineered multi-camera stereo calibration algorithms, large FOV image stitching, and guided MVP prototyping to live production line testing.",
-      "zh-TW": "主導多相機立體標定校正演算法與大視野影像拼接管線，將量測原型（MVP）推進至產線實機測試。"
-    },
-    boundary: {
-      en: "Focused on camera calibration, stereo algorithm design, high-height FOV stitching, and factory pre-launch testing.",
-      "zh-TW": "專注於相機標定校正、立體視覺演算法設計、高空大視野拼接與工廠上市前測試。"
-    }
-  },
-  "study-atlas": {
-    challenge: {
-      en: "Preventing unbounded token spend while preserving complete citation provenance.",
-      "zh-TW": "在完整保留引證來源的前提下，防止多 Agent 研究綜述 Token 超支。"
-    },
-    solution: {
-      en: "Enforced pre-dispatch TALK 1.8 circuit breaker and structured claim-source attribution.",
-      "zh-TW": "實施派發前 TALK 1.8 預算斷路機制，並嚴格結構化主張與出處溯源歸屬。"
-    },
-    boundary: {
-      en: "Applied static graph-budget evaluation before multi-agent execution, verifying ETH3D synthesis outputs.",
-      "zh-TW": "在多 Agent 執行前落實靜態圖預算評估，並完成 ETH3D 綜述成果驗證。"
-    }
-  },
-  "transcribe-for-x": {
-    challenge: {
-      en: "Building a user-controlled on-device transcription pipeline without vendor lock-in.",
-      "zh-TW": "打造使用者可自主控制的裝置端語音轉文字管線，避免受特定廠商綁定。"
-    },
-    solution: {
-      en: "Engineered Scoped Storage isolation, immutable raw audio storage, and granular diff review.",
-      "zh-TW": "實作 Scoped Storage 隔離沙盒、原始音訊唯讀保存機制與細粒度差分審閱流程。"
-    },
-    boundary: {
-      en: "Enforced strict local data sovereignty: external AI suggestions cannot overwrite original transcripts.",
-      "zh-TW": "嚴格貫徹在地資料主權：外部 AI 推論建議絕不覆寫使用者原始逐字稿。"
-    }
-  }
-};
-
-export const proofReceipts = {
-  metgauge: {
-    id: "metgauge",
-    sealHash: "a794b1c38e920d41e7f654a9382170c4b281f692305a4176d8e20984f9321c8b",
-    invariantRule: {
-      en: "Stereo 3D measurement geometry across large FOV stitched frames mathematically consistent with physical calibration",
-      "zh-TW": "大視野拼接影像之立體 3D 量測幾何與實體標定靶標維持嚴格數學一致性"
-    },
-    verificationScope: {
-      en: "Industrial Automation Line · Multi-Camera Calibration & Large FOV Stitching",
-      "zh-TW": "工業自動化產線 · 多相機標定與大視野影像拼接"
-    }
-  },
-  "study-atlas": {
-    id: "study-atlas",
-    sealHash: "0f5e66c74dbd8762f2a90936d238fc72d9939db6396d68d49703645834eeb0d5",
-    invariantRule: {
-      en: "TALK budget <= 5.0 (Calculated budget circuit breaker triggered, 6.0 blocked, 4.6 executed)",
-      "zh-TW": "TALK 預算 <= 5.0（觸發計算預算熔斷，超標 6.0 阻斷，重導向 4.6 執行）"
-    },
-    verificationScope: {
-      en: "Multi-Agent Synthesis · VGGT Monograph Proof Leaf Seal",
-      "zh-TW": "多 Agent 綜述生成 · VGGT 專論數學引證數位封籤"
-    }
-  },
-};
+// Every rendered case carries its own triad in content/data; no fallback copy is kept here.
+export const fallbackTriads = {};
 
 export function renderPovBadges(item, language, copy) {
   if (!item || !item.povHighlights) return "";
@@ -119,21 +36,23 @@ export function renderPovBadges(item, language, copy) {
     {
       id: "staff",
       pill: isEn ? "ARCHITECT PERSPECTIVE" : "系統架構師視角",
-      title: isEn ? "Low-Level Primitives & Critical Invariants" : "底層工程拓撲與嚴格不變量"
+      title: isEn ? "How it works" : "運作方式"
     },
     {
       id: "em",
       pill: isEn ? "ENG LEAD PERSPECTIVE" : "工程主管視角",
-      title: isEn ? "Delivery Velocity & Production Resilience" : "交付吞吐量與生產可靠度"
+      title: isEn ? "How it was delivered" : "交付方式"
     },
     {
       id: "recruiter",
       pill: isEn ? "CTO / FOUNDER PERSPECTIVE" : "CTO / 創辦人視角",
-      title: isEn ? "Scope, ROI & Technical Moat" : "資本效益與技術護城河"
+      title: isEn ? "Scope and value" : "範圍與價值"
     }
   ];
 
-  return `<div class="resume-pov-stack resume-human-view">
+  return `<details class="resume-duel-drawer resume-human-view" data-pov-drawer>
+  <summary class="resume-duel-summary"><span class="resume-duel-summary-content"><span class="resume-duel-label">${isEn ? "Three reviewer perspectives" : "三種審查視角"}</span><span class="resume-duel-pill">${e([copy[language].lensStaffShort, copy[language].lensEmShort, copy[language].lensRecruiterShort].join(" · "))}</span></span></summary>
+  <div class="resume-pov-stack">
     ${roles.map(r => {
       const data = povs[r.id];
       if (!data) return "";
@@ -149,21 +68,22 @@ export function renderPovBadges(item, language, copy) {
         </div>
         ${q ? `<div class="resume-pov-grid">
           <div class="resume-pov-col resume-pov-probe">
-            <span class="resume-pov-section-label">${e(copy[language].lensCoreQuestion || (isEn ? "Core Probe" : "審查核心叩問"))}</span>
+            <span class="resume-pov-section-label">${e(copy[language].lensCoreQuestion || (isEn ? "Core question" : "核心問題"))}</span>
             <p class="resume-pov-desc">${e(q)}</p>
           </div>
           <div class="resume-pov-col resume-pov-solution">
-            <span class="resume-pov-section-label">${e(copy[language].lensBreakthrough || (isEn ? "Engineering Breakthrough" : "攻堅突破機制"))}</span>
+            <span class="resume-pov-section-label">${e(copy[language].lensBreakthrough || (isEn ? "Approach" : "做法"))}</span>
             <p class="resume-pov-desc">${e(b)}</p>
           </div>
           <div class="resume-pov-col resume-pov-moat">
-            <span class="resume-pov-section-label">${e(copy[language].lensVerifiedMoat || (isEn ? "Verified Moat" : "量化驗證壁壘"))}</span>
+            <span class="resume-pov-section-label">${e(copy[language].lensVerifiedMoat || (isEn ? "Result" : "結果"))}</span>
             <p class="resume-pov-desc">${e(m)}</p>
           </div>
         </div>` : `<p class="resume-pov-text">${e(text)}</p>`}
       </div>`;
     }).join("")}
-  </div>`;
+  </div>
+</details>`;
 }
 
 export function renderAbRibbon(item, language, copy) {
@@ -172,7 +92,7 @@ export function renderAbRibbon(item, language, copy) {
   const isEn = language === "en";
   const ab = item.abTransformation;
   const labelA = copy[language].ribbonLabelA || (isEn ? "A: PROBLEM" : "A: 問題定義");
-  const labelLink = copy[language].ribbonLabelLink || (isEn ? "X: CRITICAL LINK" : "X: 關鍵弱鏈");
+  const labelLink = copy[language].ribbonLabelLink || (isEn ? "KEY LINK" : "關鍵環節");
   const labelB = copy[language].ribbonLabelB || (isEn ? "B: VALUE" : "B: 確定價值");
 
   return `<div class="resume-ab-ribbon resume-human-view">
@@ -224,7 +144,6 @@ export function orchestrateResumePage({
       career,
       triads,
       fallbackTriads,
-      proofReceipts,
       copy,
       language: lang,
       metric,
@@ -238,7 +157,6 @@ export function orchestrateResumePage({
       blurbs,
       triads,
       fallbackTriads,
-      proofReceipts,
       copy,
       language: lang,
       caseHref,

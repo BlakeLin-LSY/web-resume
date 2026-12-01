@@ -3,14 +3,12 @@ import { renderPipelineSvg } from "../generators/components/svg-pipeline.mjs";
 import { renderTopologySvg } from "../generators/components/svg-topology.mjs";
 import { renderIntentContract } from "../generators/components/intent-contract.mjs";
 import { renderArchitectureDuel } from "../generators/components/architecture-duel.mjs";
-import { renderProofReceipt } from "../generators/components/proof-receipt.mjs";
 
 export function renderFlagshipProofModule({
   profile,
   career,
   triads,
   fallbackTriads,
-  proofReceipts,
   copy,
   language,
   metric,
@@ -23,9 +21,9 @@ export function renderFlagshipProofModule({
 
   const lensSelector = `<div class="resume-lens-selector" role="group" aria-label="${e(copy[language].lensLabel)}">
     <button type="button" data-resume-lens="all" aria-pressed="true" title="${e(copy[language].lensAll)}">${isEn ? "All" : "全視角"}</button>
-    <button type="button" data-resume-lens="staff" aria-pressed="false" title="${e(copy[language].lensStaff)} — ${e(copy[language].lensStaffDesc)}">${e(copy[language].lensStaffShort)}</button>
-    <button type="button" data-resume-lens="em" aria-pressed="false" title="${e(copy[language].lensEm)} — ${e(copy[language].lensEmDesc)}">${e(copy[language].lensEmShort)}</button>
-    <button type="button" data-resume-lens="recruiter" aria-pressed="false" title="${e(copy[language].lensRecruiter)} — ${e(copy[language].lensRecruiterDesc)}">${e(copy[language].lensRecruiterShort)}</button>
+    <button type="button" data-resume-lens="staff" aria-pressed="false" title="${e(copy[language].lensStaff)}: ${e(copy[language].lensStaffDesc)}">${e(copy[language].lensStaffShort)}</button>
+    <button type="button" data-resume-lens="em" aria-pressed="false" title="${e(copy[language].lensEm)}: ${e(copy[language].lensEmDesc)}">${e(copy[language].lensEmShort)}</button>
+    <button type="button" data-resume-lens="recruiter" aria-pressed="false" title="${e(copy[language].lensRecruiter)}: ${e(copy[language].lensRecruiterDesc)}">${e(copy[language].lensRecruiterShort)}</button>
   </div>`;
 
   const proofCards = profile.entry.proofIds.map(id => {
@@ -38,7 +36,6 @@ export function renderFlagshipProofModule({
     const pov = renderPovBadges(item, language, copy);
     const contract = renderIntentContract(item.intentContract, language, copy);
     const duel = renderArchitectureDuel(item.mirrorDuel, language, copy);
-    const receipt = proofReceipts[id] ? renderProofReceipt(proofReceipts[id], language) : "";
 
     return `<article class="resume-focal-block" data-proof-id="${id}">
       <div class="resume-block-header">
@@ -52,22 +49,21 @@ export function renderFlagshipProofModule({
       <div class="resume-stage-box">${visual}</div>
       <div class="resume-triad-grid resume-human-view">
         <div class="resume-triad-item">
-          <span class="resume-triad-label">${isEn ? "BOTTLENECK · Root Cause" : "BOTTLENECK · 核心瓶頸"}</span>
+          <span class="resume-triad-label">${isEn ? "Problem" : "問題"}</span>
           <p class="resume-triad-text">${e(triad.challenge[language])}</p>
         </div>
         <div class="resume-triad-item">
-          <span class="resume-triad-label">${isEn ? "ARCHITECTURE · Mechanism" : "ARCHITECTURE · 實作機制"}</span>
+          <span class="resume-triad-label">${isEn ? "What I did" : "做法"}</span>
           <p class="resume-triad-text">${e(triad.solution[language])}</p>
         </div>
         <div class="resume-triad-item">
-          <span class="resume-triad-label">${isEn ? "VERIFIED BOUNDARY · Scope" : "VERIFIED BOUNDARY · 驗證邊界"}</span>
+          <span class="resume-triad-label">${isEn ? "Scope" : "範圍"}</span>
           <p class="resume-triad-text">${e(triad.boundary[language])}</p>
         </div>
       </div>
       ${pov}
       ${contract}
       ${duel}
-      ${receipt}
     </article>`;
   }).join("");
 

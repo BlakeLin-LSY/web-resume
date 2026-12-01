@@ -24,11 +24,11 @@
     ],
     "en": {
       "title": "Weekly AI-paper study group",
-      "text": "Meet weekly with former LIPS colleagues to analyze machine learning theory and evaluate recent research papers."
+      "text": "Weekly discussions of recent machine learning papers with former LIPS colleagues."
     },
     "zh-TW": {
       "title": "每週 AI 論文讀書會",
-      "text": "每週與前 LIPS 同事研讀機器學習理論，並討論近期研究論文。"
+      "text": "每週與前 LIPS 同事討論近期的機器學習論文。"
     }
   }
 ]

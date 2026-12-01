@@ -16,9 +16,9 @@
       "Profiling · Stereo camera calibration · Large FOV stitching · Test design"
     ],
     "candidateLabel": "Local review candidate",
-    "atlas": "Engineered an automated research reader compiling papers into bilingual (EN/ZH) knowledge cards with dual reading tracks; implemented validation pipelines to reject over-budget plans prior to delivery.",
-    "tfx": "Engineered an on-device Android speech prototype with cryptographic audio verification before local ASR dispatch, keeping raw immutable audio separate from non-destructive transcript cleanup.",
-    "summary": "Software and algorithm engineer with 3+ years of production experience in computer vision and hardware-software integration. Recent work: diagnosing ML training bottlenecks and building AI-agent workflows with explicit checks.",
+    "atlas": "Research reader that estimates reading time from word count before generating a summary, and switches to a shorter plan when a plan exceeds 5.0 minutes.",
+    "tfx": "Android prototype that keeps the raw recording unchanged and shows transcript cleanup as suggestions you accept one by one; speech recognition runs on the device.",
+    "summary": "Software and algorithm engineer with 3+ years of production experience in computer vision and hardware-software integration. Recent work: finding why ML training was slow, and building AI-agent workflows where I review and accept every change.",
     "professionalBullets": {
       "dynasafe": [
         "Traced GPU idle time in a PhysicsNeMo CFD training workflow to its data-format loader, set the optimization direction, and reviewed a Claude-assisted rewrite; training time dropped.",
@@ -48,9 +48,9 @@
       "效能分析 · 立體相機標定 · 大視野拼接 · 測試設計"
     ],
     "candidateLabel": "本機待審候選稿",
-    "atlas": "開發雙語研究導讀工具，將學術論文編譯為中英雙語卡片，提供簡明與深入雙路線；建立預算檢查機制，在交付前自動攔截超額方案。",
-    "tfx": "開發 Android 裝置端語音辨識原型，於語音辨識前驗證音訊完整性；原始不可變音訊與清理建議分開保留，實現無損審核機制。",
-    "summary": "具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師。近期工作：診斷 ML 訓練瓶頸，以及建立帶明確檢查的 AI agent 工作流程。",
+    "atlas": "研究導讀工具：生成綜述前依字數估計閱讀時間，超過 5.0 分鐘就改走較短的計畫。",
+    "tfx": "Android 原型：原始錄音不改寫，逐字稿清理以建議呈現、逐項確認後才套用；語音辨識在裝置上執行。",
+    "summary": "具 3 年以上電腦視覺與軟硬體整合量產經驗的軟體演算法工程師。近期工作：找出 ML 訓練變慢的原因，以及建立由我審查並驗收每次修改的 AI agent 工作流程。",
     "professionalBullets": {
       "dynasafe": [
         "把 PhysicsNeMo CFD 訓練流程的 GPU 閒置追到資料格式載入器，決定最佳化方向並審查 Claude 協助完成的改寫，訓練耗時下降。",

@@ -17,8 +17,8 @@
       "zh-TW": "釐清 OpenFOAM 資料生成的依賴，把瓶頸定位到範例的資料格式載入器，決定最佳化方向，並審查 Claude 協助完成的載入器改寫。"
     },
     "boundary": {
-      "en": "Changed how training data was loaded; the OpenFOAM solver and model architecture were left as they were.",
-      "zh-TW": "改的是訓練資料的載入方式；OpenFOAM 求解器與模型架構維持原樣。"
+      "en": "Changed only how training data was loaded. The OpenFOAM solver and the model stayed as they were.",
+      "zh-TW": "只改了訓練資料的載入方式；OpenFOAM 求解器與模型維持原樣。"
     }
   },
   "abTransformation": {
@@ -31,8 +31,8 @@
       "zh-TW": "範例中模擬資料格式的載入器"
     },
     "bOutput": {
-      "en": "Shorter overall training and data-streaming time, with less GPU idle time",
-      "zh-TW": "整體訓練與資料串流耗時縮短，GPU 閒置減少"
+      "en": "Training and data streaming took less time, and the GPU waited less",
+      "zh-TW": "訓練與資料串流耗時縮短，GPU 等待變少"
     }
   },
   "intentContract": {
@@ -51,8 +51,8 @@
       ]
     },
     "failureConditions": {
-      "en": "If the simulation's initial-to-final states are not physically plausible, training speed is irrelevant; that check comes first, and a heat-flow specialist should confirm the data.",
-      "zh-TW": "若模擬從初始到終止狀態不符合物理常理，訓練再快也沒有意義；這項檢查優先，資料正確性應由熱流專家確認。"
+      "en": "If the simulation's start and end states are not physically plausible, training speed does not matter. Check that first, and have a heat-flow specialist confirm the data.",
+      "zh-TW": "模擬的起始與結束狀態若不合物理常理，訓練再快也沒有意義。先檢查這一點，再請熱流專家確認資料。"
     }
   },
   "mirrorDuel": [
@@ -72,8 +72,8 @@
         "zh-TW": "載入器是 Claude agent 改寫的，那你做了什麼？"
       },
       "defense": {
-        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also raised with several managers, up to the CTO, that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
-        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向多位主管（包括 CTO 層級）提出，模型可信之前，模擬資料需要熱流專家確認。"
+        "en": "I defined the scope, found which stage was slow, chose the direction, and checked that training time and GPU idle time actually dropped. I also flagged to management that the simulation data needed review by a heat-flow specialist before the model could be trusted.",
+        "zh-TW": "我界定範圍、找出慢在哪一段、決定方向，並確認訓練時間與 GPU 閒置確實下降。我也向主管提出，模型可信之前，模擬資料需要熱流專家確認。"
       }
     }
   ],
@@ -102,8 +102,8 @@
         "zh-TW": "使用 AI coding agent 時，如何仍掌握結果？"
       },
       "breakthrough": {
-        "en": "Kept problem definition, direction, and acceptance with the engineer; the agent made the code change.",
-        "zh-TW": "問題定義、方向與驗收由工程師負責，程式修改由 agent 執行。"
+        "en": "I kept problem definition, direction and acceptance; the agent made the code change.",
+        "zh-TW": "問題定義、方向與驗收由我負責；程式修改由 agent 執行。"
       },
       "verifiedMoat": {
         "en": "Raised the data-validation risk to management instead of reporting a fast model as a finished one.",
@@ -114,8 +114,8 @@
       "en": "Physics background applied to an unfamiliar ML domain",
       "zh-TW": "物理背景應用於陌生的 ML 領域",
       "coreQuestion": {
-        "en": "How quickly can Blake become useful in an unfamiliar domain?",
-        "zh-TW": "Blake 進入陌生領域後，多快能有產出？"
+        "en": "How quickly can you become useful in an unfamiliar domain?",
+        "zh-TW": "進入陌生領域後，你多快能有產出？"
       },
       "breakthrough": {
         "en": "Learned OpenFOAM data generation and PhysicsNeMo training, then built and adapted a Morpheus PCAP anomaly workflow, each within about a month.",

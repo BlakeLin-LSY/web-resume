@@ -16,24 +16,24 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
           <a class="resume-button resume-button-secondary" href="#professional-proof">${isEn ? "Explore Work" : "查看工程實績"}</a>
         </div>
       </div>
-      <div class="resume-hero-right resume-impact-rail" aria-label="${isEn ? "Selected work" : "代表成果"}">
+      <div class="resume-hero-right resume-impact-rail" aria-label="${isEn ? "What I bring" : "我能帶來的"}">
         <div class="resume-rail-header">
-          <span class="resume-rail-kicker">${isEn ? "SELECTED WORK" : "代表成果"}</span>
+          <span class="resume-rail-kicker">${isEn ? "WHAT I BRING" : "我能帶來的"}</span>
         </div>
         <div class="resume-rail-card">
           <span class="resume-rail-num">GPU idle</span>
-          <span class="resume-rail-title">${isEn ? "ML Training Bottleneck" : "ML 訓練瓶頸診斷"}</span>
-          <p class="resume-rail-desc">${isEn ? "Traced GPU idle time to the data-format loader and directed a Claude-assisted rewrite; training time dropped (DynaSafe)." : "把 GPU 閒置追到資料格式載入器，主導 Claude 協助的改寫，訓練耗時下降 (DynaSafe)。"}</p>
+          <span class="resume-rail-title">${isEn ? "I find the real bottleneck" : "找出真正的瓶頸"}</span>
+          <p class="resume-rail-desc">${isEn ? "A slow PhysicsNeMo training run looked like a GPU problem. The GPU was waiting on the data loader; I traced it there, set the direction for the rewrite and checked the result (DynaSafe)." : "PhysicsNeMo 訓練慢，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段，決定改寫方向並驗收結果（DynaSafe）。"}</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">C# AOI</span>
-          <span class="resume-rail-title">${isEn ? "Production-Line Inspection" : "產線光學檢測"}</span>
-          <p class="resume-rail-desc">${isEn ? "Automated optical inspection algorithms for manufacturing-line quality checks (UTECHZONE)." : "製造產線品質檢查的自動光學檢測演算法 (UTECHZONE)。"}</p>
+          <span class="resume-rail-num">${isEn ? "12 pairs" : "12 組"}</span>
+          <span class="resume-rail-title">${isEn ? "Computer vision that reached the factory" : "走進工廠的電腦視覺"}</span>
+          <p class="resume-rail-desc">${isEn ? "I contributed C++/Python 3D measurement to a team that took a 12-stereo-pair line from MVP to factory-ready testing (MetGauge)." : "我參與 C++/Python 3D 量測，團隊把 12 組立體相機產線從 MVP 推進到工廠測試（MetGauge）。"}</p>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">12 pairs</span>
-          <span class="resume-rail-title">${isEn ? "Stereo 3D Metrology" : "大視野立體 3D 量測"}</span>
-          <p class="resume-rail-desc">${isEn ? "Team-built 12-stereo-pair 3D measurement line, advanced from MVP to factory-ready testing (MetGauge); RealSense metrology (LIPS)." : "團隊開發的 12 組立體相機 3D 量測產線，從 MVP 推進至工廠就緒測試 (MetGauge)；RealSense 量測 (LIPS)。"}</p>
+          <span class="resume-rail-num">69.5%</span>
+          <span class="resume-rail-title">${isEn ? "I direct AI agents and accept their output" : "我指揮 AI agent，並驗收產出"}</span>
+          <p class="resume-rail-desc">${isEn ? "At DynaSafe a Claude agent rewrote the loader; I set the scope and direction and checked the result. Side project: my CLI windowphase cut input tokens by 69.5% in a 28-run trial." : "在 DynaSafe，Claude agent 改寫載入器，範圍、方向與驗收由我負責。個人專案：我的 CLI 工具 windowphase 在 28 次實測中減少 69.5% 輸入 token。"}</p>
         </div>
       </div>
     </div>

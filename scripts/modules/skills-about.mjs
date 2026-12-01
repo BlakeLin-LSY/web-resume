@@ -45,7 +45,7 @@ export function renderSkillsAboutModule({
       <summary>${localize(lang => e(copy[lang].skillsHeading), "span")}</summary>
       <ul class="resume-skills">${skills}</ul>
     </details>
-    <details class="resume-detail" id="education">
+    <details class="resume-detail" id="education" open>
       <summary>${localize(lang => e(copy[lang].educationHeading), "span")}</summary>
       ${education}
       ${certifications}

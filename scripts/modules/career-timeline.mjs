@@ -21,10 +21,10 @@ export function renderCareerTimelineModule({
         </div>
         <p>${e(summary(item, lang))}${item.metric ? ` <strong>${e(metric(item, lang))}${lang === "en" ? "." : "。"}</strong>` : ""}</p>
         <p class="resume-note">${e(item[lang].boundary)}</p>
-        <details>
+        ${item[lang].details.length ? `<details>
           <summary>${e(copy[lang].careerDetail)}</summary>
           <ul>${item[lang].details.map(text => `<li>${e(text)}</li>`).join("")}</ul>
-        </details>
+        </details>` : ""}
       `)}
     </article>`
   ]).concat(profile.careerBreaks.map(item => [

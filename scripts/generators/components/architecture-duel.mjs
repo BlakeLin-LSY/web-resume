@@ -9,10 +9,10 @@ export function renderArchitectureDuel(duelList, language, copy) {
   const e = escapeHtml;
   const isEn = language === "en";
 
-  const toggleLabel = copy?.duelHeading || (isEn ? "Architecture Trade-offs & Review" : "架構取捨與設計審查");
-  const countLabel = isEn ? `${duelList.length} Technical Decisions` : `${duelList.length} 項核心決策`;
-  const challengerRole = copy?.duelChallenger || (isEn ? "Design Challenge & Context" : "設計挑戰與考量");
-  const defenseRole = copy?.duelDefense || (isEn ? "Architecture Decision & Trade-off" : "架構決策與權衡");
+  const toggleLabel = copy?.duelHeading || (isEn ? "Design trade-offs" : "設計取捨");
+  const countLabel = isEn ? `${duelList.length} questions` : `${duelList.length} 個問題`;
+  const challengerRole = copy?.duelChallenger || (isEn ? "Question" : "問題");
+  const defenseRole = copy?.duelDefense || (isEn ? "Answer" : "回答");
 
   const exchanges = duelList.map(item => {
     const q = item.challenger[language] || item.challenger.en;

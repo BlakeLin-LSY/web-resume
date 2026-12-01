@@ -33,7 +33,7 @@ function updateCaseLinks(){document.querySelectorAll('[data-resume-case], [data-
 function resolvedDark(){return theme==='dark'||(theme==='auto'&&systemDark.matches);}
 function setTheme(value,persist){theme=value;root.dataset.readingTheme=theme;root.style.colorScheme=resolvedDark()?'dark':'light';themeButton.setAttribute('aria-label',data.copy[language][resolvedDark()?'themeLight':'themeDark']);updateCaseLinks();if(persist){savePreference('resume-theme',theme);updateQuery();}}
 function setMode(value,persist){mode=value;root.dataset.readingMode=mode;modeButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.resumeMode===value)));if(persist){savePreference('resume-reading-mode',mode);updateQuery();}}
-function setLens(value,persist){lens=value;root.dataset.resumeLens=lens;lensButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.resumeLens===value)));if(persist){savePreference('resume-lens',lens);updateQuery();}}
+function setLens(value,persist){lens=value;root.dataset.resumeLens=lens;if(value!=='all'&&persist)document.querySelectorAll('[data-pov-drawer]').forEach(d=>d.open=true);lensButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.resumeLens===value)));if(persist){savePreference('resume-lens',lens);updateQuery();}}
 function setLanguage(value,persist){
   const sections=[...document.querySelectorAll('.resume-main > section')];
   const current=sections.filter(section=>section.getBoundingClientRect().top<=header.getBoundingClientRect().bottom+120).pop();
