@@ -89,7 +89,7 @@ export function renderPipelineSvg(options = {}, language = "en") {
 
         <g class="resume-connector">
           <line x1="190" y1="116" x2="239" y2="116" class="resume-flow-line" marker-end="url(#${arrowDynaId})"/>
-          <text x="215" y="110" class="resume-flow-label resume-stat-green" text-anchor="middle">${e(l(lane2?.connector1?.label || (isEn ? "reviewed" : "審查")))}</text>
+          <text x="215" y="110" class="resume-flow-label resume-stat-green" text-anchor="middle">${e(l(lane2?.connector1?.label || (isEn ? "checked" : "審查")))}</text>
         </g>
 
         <g class="resume-node-group">

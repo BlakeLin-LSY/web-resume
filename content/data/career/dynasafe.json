@@ -129,26 +129,24 @@
   },
   "en": {
     "proofTitle": "Training data-path diagnosis",
-    "summary": "Traced GPU idle time in a PhysicsNeMo CFD training workflow to its data-format loader, set the optimization direction, and reviewed a Claude-assisted rewrite.",
+    "summary": "Traced GPU idle time in a PhysicsNeMo training run to its data loader; reviewed a Claude-assisted rewrite.",
     "result": "GPU idle time traced to the loader",
     "scope": "Model training",
     "details": [
-      "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input.",
       "Ran and adapted PhysicsNeMo training for an OpenFOAM data-center heat-flow use case.",
       "Raised that the simulation data needed review by a heat-flow specialist before the model could be trusted."
     ],
-    "boundary": "The agent made the code change; problem definition, direction, and acceptance were mine."
+    "boundary": "Built and adapted an Nvidia Morpheus network-anomaly workflow using real PCAP input."
   },
   "zh-TW": {
     "proofTitle": "訓練資料路徑診斷",
-    "summary": "把 PhysicsNeMo CFD 訓練流程的 GPU 閒置追到資料格式載入器，決定最佳化方向，並審查 Claude 協助完成的改寫。",
+    "summary": "把 PhysicsNeMo 訓練的 GPU 閒置追到資料載入器，並審查 Claude 協助完成的改寫。",
     "result": "GPU 閒置定位到資料載入器",
     "scope": "模型訓練",
     "details": [
-      "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。",
       "針對 OpenFOAM 資料中心熱流案例，執行並調整 PhysicsNeMo 訓練流程。",
       "提出模型可信之前，模擬資料需要熱流專家確認。"
     ],
-    "boundary": "程式修改由 agent 執行；問題定義、方向與驗收由我負責。"
+    "boundary": "使用真實 PCAP 封包輸入，建立並調整 Nvidia Morpheus 網路異常偵測流程。"
   }
 }

@@ -16,8 +16,8 @@
       "zh-TW": "在高安裝高度下，以 12 組立體相機拼接大視野進行 3D 量測。"
     },
     "solution": {
-      "en": "Contributed C++/Python 3D-measurement work to the team that advanced the MVP to factory-ready production testing.",
-      "zh-TW": "參與 C++/Python 3D 量測開發，團隊將 MVP 推進至工廠就緒的產線測試。"
+      "en": "Contributed C++/Python 3D-measurement work to the 12-pair line.",
+      "zh-TW": "參與 12 組立體相機產線的 C++/Python 3D 量測開發。"
     },
     "boundary": {
       "en": "Team project. It covered system design, camera integration, boundary-condition tests, test specifications, and analysis with hardware partners.",
@@ -76,7 +76,7 @@
       },
       "defense": {
         "en": "I contributed C++/Python measurement work within a cross-functional team; the advance from MVP to factory-ready testing was a team milestone.",
-        "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到工廠就緒測試是團隊里程碑。"
+        "zh-TW": "我在跨部門團隊中負責 C++/Python 量測相關工作；從 MVP 到可在工廠測試的階段是團隊里程碑。"
       }
     }
   ],
@@ -94,7 +94,7 @@
       },
       "verifiedMoat": {
         "en": "The team advanced the MVP to factory-ready production testing.",
-        "zh-TW": "團隊將 MVP 推進至工廠就緒的產線測試。"
+        "zh-TW": "團隊將 MVP 推進至可在工廠測試的階段。"
       }
     },
     "em": {
@@ -140,8 +140,8 @@
   },
   "zh-TW": {
     "proofTitle": "以 12 組立體相機做 3D 量測",
-    "summary": "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至工廠就緒的產線測試。",
-    "result": "MVP 推進至工廠就緒測試",
+    "summary": "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至可在工廠測試的階段。",
+    "result": "MVP 推進至可在工廠測試的階段",
     "scope": "工廠產線測試",
     "details": [],
     "boundary": "團隊專案，涵蓋系統設計、相機整合、邊界條件測試、測試規格，以及與硬體夥伴的分析。"

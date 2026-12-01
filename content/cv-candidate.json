@@ -57,7 +57,7 @@
         "以真實 PCAP 封包建立並調整 Nvidia Morpheus 網路異常偵測流程；將 PhysicsNeMo 應用於 OpenFOAM 熱流案例。"
       ],
       "metgauge": [
-        "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進至工廠就緒的產線測試。",
+        "參與 {cameraPairs} 組立體相機產線的 C++/Python 3D 量測開發；團隊將 MVP 推進到可在工廠測試的階段。",
         "專案範圍涵蓋相機整合、大視野拼接、測試規格，以及與硬體夥伴的分析。"
       ],
       "utechzone": [

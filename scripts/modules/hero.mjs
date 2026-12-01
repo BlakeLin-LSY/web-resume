@@ -21,7 +21,7 @@ export function renderHeroModule({ profile, copy, cvAction, localize, language }
           <span class="resume-rail-kicker">${isEn ? "WHAT I BRING" : "我能帶來的"}</span>
         </div>
         <div class="resume-rail-card">
-          <span class="resume-rail-num">GPU idle</span>
+          <span class="resume-rail-num">${isEn ? "GPU waiting on data" : "GPU 閒置"}</span>
           <span class="resume-rail-title">${isEn ? "I find the real bottleneck" : "找出真正的瓶頸"}</span>
           <p class="resume-rail-desc">${isEn ? "A slow PhysicsNeMo training run looked like a GPU problem. The GPU was waiting on the data loader; I traced it there, set the direction for the rewrite and checked the result (DynaSafe)." : "PhysicsNeMo 訓練慢，看似是 GPU 的問題；其實 GPU 在等資料載入器。我追到這一段，決定改寫方向並驗收結果（DynaSafe）。"}</p>
         </div>

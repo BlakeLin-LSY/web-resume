@@ -10,8 +10,8 @@
       "zh-TW": "綜述可能超過讀者有的時間，而刪減內容又可能弄丟引證。"
     },
     "solution": {
-      "en": "Built a gate that estimates reading time before generation, blocks plans over 5.0 minutes, and switches to a compact route (6.0 to 4.6 min).",
-      "zh-TW": "做了一道閘門：生成前估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線（6.0 降到 4.6 分鐘）。"
+      "en": "Built a gate that estimates reading time from word count before generation, blocks plans over 5.0 minutes, and switches to a compact route.",
+      "zh-TW": "做了一道閘門：生成前依字數估計閱讀時間，攔下超過 5.0 分鐘的計畫，改走精簡路線。"
     },
     "boundary": {
       "en": "6.0 to 4.6 min is a calculated reading-time budget, not measured reading time or a wall-clock speedup.",
@@ -34,17 +34,15 @@
   },
   "intentContract": {
     "strictInvariant": {
-      "en": "Estimated reading time must not exceed the 5.0-minute limit; every citation keeps a verifiable link to its source paper.",
-      "zh-TW": "預估閱讀時間不可超過 5.0 分鐘上限；每條引證都保留可回查的原論文出處。"
+      "en": "Every citation links to its source paper.",
+      "zh-TW": "每條引證都連回原論文。"
     },
     "nonGoals": {
       "en": [
-        "Open-ended web scraping",
-        "Summaries without citation checks"
+        "Open-ended web scraping"
       ],
       "zh-TW": [
-        "不設限的網頁爬取",
-        "不檢查引證的摘要"
+        "不設限的網頁爬取"
       ]
     },
     "failureConditions": {
@@ -61,16 +59,6 @@
       "defense": {
         "en": "An output-length cap cuts text mid-sentence and says nothing about whether the reader can finish it. The gate estimates reading minutes from each route's planned word count before anything is generated, and switches to a shorter route when the plan runs over.",
         "zh-TW": "限制輸出長度會在句子中途截斷，也無法回答讀者讀不讀得完。閘門在生成前依各路線的預定字數估計閱讀分鐘，超過上限就改走較短的路線。"
-      }
-    },
-    {
-      "challenger": {
-        "en": "How do you prove that 6.0 to 4.6 is not an arbitrary number?",
-        "zh-TW": "如何證明 6.0 至 4.6 不只是隨意設定的數字？"
-      },
-      "defense": {
-        "en": "Both are reading minutes calculated from each route's planned word count. The 13 Sep delivery report records the 6.0-minute plan, the 5.0-minute limit and the 4.6-minute final route.",
-        "zh-TW": "兩者都是依各路線預定字數算出的閱讀分鐘。9 月 13 日的交付報告記錄了 6.0 分鐘的計畫、5.0 分鐘上限與 4.6 分鐘的最終路線。"
       }
     }
   ],
