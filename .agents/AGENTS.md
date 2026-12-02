@@ -109,7 +109,7 @@ cd app && npm run build
 
 ## 6. 交叉審查流程
 
-**何時跑（owner 2026-12-02 決定）**：平常每次改動只靠 build（Gate 9）、`check-rendered-svg.mjs` 與 `validate-cv-candidates.py`。**每次 push 上線新版之前**，都要跑一次完整的 workflow：
+**何時跑（owner 2026-12-02 決定）**：平常每次改動只靠 build（Gate 9）、`check-rendered-svg.mjs` 與 `validate-cv-candidates.py`。push 前另外在 `app/` 跑一次 CI 的 `node ../scripts/invariants/test-data-loader-cli.mjs`：它會把 repo 複製到暫存目錄再跑全部 gate，所以 gate 新讀一個資料夾而 fixture 沒複製時，只有它會變紅（2026-12-02 deploy run 46784764612 就是這樣失敗的）。**每次 push 上線新版之前**，都要跑一次完整的 workflow：
 
 ```
 Workflow({ name: "reader-cross-review", args: { url, builtHtml, rulesFile, checkCommands, knownIssues, cvPaths } })
