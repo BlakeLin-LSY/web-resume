@@ -14,6 +14,7 @@ try {
   await cp(resolve(repoRoot, "content"), resolve(tempRoot, "content"), { recursive: true });
   await cp(resolve(repoRoot, "scripts"), resolve(tempRoot, "scripts"), { recursive: true });
   await cp(resolve(repoRoot, "app/public"), resolve(tempRoot, "app/public"), { recursive: true });
+  await cp(resolve(repoRoot, "app/app"), resolve(tempRoot, "app/app"), { recursive: true });
   const loaderPath = resolve(tempRoot, "scripts/lib/data-loader.mjs");
 
   const copyPath = resolve(tempRoot, "content/data/i18n/en.json");
